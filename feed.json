@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-26T16:00:09.434702+00:00",
-  "count": 89,
+  "generated": "2026-11-29T14:44:56.021210+00:00",
+  "count": 87,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -818,6 +818,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42987753",
+      "title": "Respiratory syncytial virus (RSV) in Saudi Arabian children: Epidemiological burden, seasonality, and the evolving landscape of prevention.",
+      "abstract": "Respiratory syncytial virus (RSV) is a major cause of pediatric respiratory disease in Saudi Arabia, particularly among infants during the first six months of life. Saudi studies report RSV detection in approximately 20-26% of hospitalized children with respiratory illness, although estimates vary by population, setting, diagnostic method, and study period. RSV contributes substantially to hospitalization, intensive care admission, mechanical ventilation, and healthcare costs. Circulation is generally seasonal, from autumn to early spring, peaking in December and January, with regional variation and post-COVID-19 shifts. Both RSV-A and RSV-B circulate, highlighting the need for ongoing molecular surveillance. Prevention has historically relied on palivizumab for selected high-risk infants. Emerging strategies, including nirsevimab and maternal prefusion F vaccination, show substantial international effectiveness, although Saudi-specific effectiveness data remain unavailable. Broader infant prevention, strengthened surveillance, locally defined seasonal timing, real-world effectiveness studies, molecular monitoring, and comprehensive economic evaluation are therefore strongly warran",
+      "source": "Journal of infection and public health",
+      "authors": "Basabrain Ammar A, Alkinani Alaa M, Alabdali Nedaa A, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987753/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42963150",
       "title": "The Pharmacologic Management of Cardiac Arrest.",
       "abstract": "The effectiveness of pharmacologic management of cardiac arrest patients is widely debated; however, several studies published in the past 5 years have begun to clarify some of these issues. This article covers the current state of evidence for the effectiveness of the vasopressor epinephrine and the combination of vasopressin-steroids-epinephrine and antiarrhythmic medications amiodarone and lidocaine and reviews the role of other medications such as calcium, sodium bicarbonate, magnesium, and atropine in cardiac arrest care. We additionally review the role of β-blockers for refractory pulseless ventricular tachycardia/ventricular fibrillation and thrombolytics in undifferentiated cardiac arrest and suspected fatal pulmonary embolism.",
@@ -940,6 +955,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42762810",
+      "title": "Mitochondrial metabolic reprogramming and neutrophil extracellular traps (NETs) dynamic balance: Dual-axis regulatory mechanisms and therapeutic prospects for acute lung injury repair.",
+      "abstract": "Acute lung injury (ALI) and its severe form, acute respiratory distress syndrome (ARDS), are common critical illnesses, with few effective therapies targeting their core pathological mechanisms. Current research confirms that mitochondrial dysfunction and excessive formation of neutrophil extracellular traps (NETs) play important roles in the occurrence and progression of ALI. Mitochondrial metabolic abnormalities can increase reactive oxygen species (ROS) production and promote mitochondrial deoxyribonucleic acid (mtDNA) liberation, both of which may participate in the initiation and amplification of NETs. Meanwhile, neutrophil extracellular trap (NET) components, such as neutrophil elastase (NE) and myeloperoxidase (MPO), may further disturb mitochondrial homeostasis in pulmonary structural cells, thereby aggravating inflammatory responses and tissue injury. Increasing evidence suggests bidirectional interactions between mitochondrial abnormalities and excessive NET formation, although the NET-to-mitochondrial arm remains less directly established in ALI. Based on this understanding, recent studies have begun to focus on therapeutic strategies that simultaneously regulate mitocho",
+      "source": "Current opinion in pharmacology",
+      "authors": "Yuan Yi, Lai Yuting, Ruan Ling, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42762810/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42757498",
       "title": "Management of shock phenotypes after cardiac arrest: beyond cardiogenic shock.",
       "abstract": "Postcardiac-arrest circulatory failure is commonly labeled cardiogenic shock, although its physiology is heterogeneous, dynamic, and frequently mixed. This review examines recent evidence and proposes a treatment-oriented framework. Hypotension, hyperlactatemia, vasopressor dependence, and myocardial dysfunction do not establish ongoing shock after cardiac arrest or identify its mechanism. Recent studies demonstrate clinically important discordance between arterial pressure, cardiac output, filling pressures, oxygen transport, metabolic recovery, and prognosis. Four primary hemodynamic phenotypes are proposed: vasoplegic-inflammatory shock; myocardial dysfunction and low-flow shock; hypovolemia; and right ventricular and pulmonary vascular dysfunction. Mixed shock is an overlap group, whereas reversible metabolic pseudoshock describes arrest-related hyperlactatemia that resolves without persistent hemodynamic compromise. Repeated multimodal assessment should determine whether circulatory dysfunction is resolving or persisting and identify the dominant mechanism. Treatment, advanced monitoring, and mechanical circulatory support should then be individualized, with neurological uncer",
@@ -952,37 +982,6 @@
       "date": "2026 Dec 01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42757498/",
       "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42710328",
-      "title": "Comparison of subanaesthetic ketamine and lidocaine as adjuvants to propofol-based total intravenous anesthesia on propofol requirement during emergency decompressive craniectomy for traumatic brain injury: a prospective, double-blind, three-arm randomized controlled trial.",
-      "abstract": "Prevention of secondary brain injury remains a key objective during emergency decompressive craniectomy for traumatic brain injury (TBI). Propofol-based total intravenous anesthesia (TIVA) is widely used in TBI because of its favorable cerebral physiological effects but may cause dose-dependent hypotension and compromise cerebral perfusion. Ketamine and lidocaine have been proposed as adjuncts that may reduce anesthetic requirements while preserving intracranial homeostasis. This study compared the effects of ketamine and lidocaine versus placebo on propofol consumption and perioperative intracranial pressure (ICP), cerebral perfusion pressure (CPP), and brain relaxation during TIVA in patients undergoing emergency decompressive craniectomy for TBI. In this prospective, double-blind, three-arm randomized controlled trial, 150 adults undergoing emergency decompressive craniectomy for traumatic acute subdural hematoma were randomized to receive adjunctive ketamine (0.5 mg/kg/h), lidocaine (2 mg/kg/h), or placebo during propofol-based TIVA. Propofol was administered using target-controlled infusion (TCI) to maintain mean arterial pressure within 20% of baseline. The primary outcome wa",
-      "source": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
-      "authors": "Ramadurai Rajasekar, Swaminathan Srinivasan, Bidkar Prasanna Udupi, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Randomized Controlled Trial",
-        "Comparative Study"
-      ],
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42710328/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42669183",
-      "title": "Albumin and the kidney, a friend or foe.",
-      "abstract": "Albumin preparations are the most common colloids used in critically ill patients worldwide. This review is to provide the physiological rationale and evidence for benefits and harms in different clinical settings. There is a strong physiological rationale for intravenous albumin administration in critically ill patients. Iso-oncotic and hyperoncotic albumin have both been used for volume resuscitation and to maintain effective plasma volume at an optimal fluid balance. This practice, however, has not proven to be superior to using crystalloids or balanced solutions with no significant reduction in kidney injury or time on vasopressors. In patients with septic shock and hypoalbuminaemia, albeit limitations, subgroup analysis of a randomized trial suggested reduced mortality with albumin supplementation. Similarly, guidelines strongly recommend the use of albumin in hepatic-induced kidney injury and hepatorenal syndrome. Albumin also improved diuresis when combined with diuretics and may improve intradialytic hypotension. Conversely, hyperoncotic albumin infusion increased the risk of kidney injury and red cell transfusion in high-risk cardiac surgery. Hyperoncotic, and albumin admi",
-      "source": "Current opinion in critical care",
-      "authors": "Shehabi Yahya, Balachandran Mayurathan, Glassford Neil",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42669183/",
-      "category": "Guideline / Consensus",
       "highlighted": false
     },
     {
@@ -1293,30 +1292,6 @@
       "pub_types": [],
       "date": "2026 Nov 26",
       "url": "https://link.springer.com/article/10.1007/s00134-026-08678-x",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08636_7",
-      "title": "Subphenotyping and precision medicine approaches to ARDS",
-      "abstract": "Abstract",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Nov 23",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08636-7",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2854584",
-      "title": "Critically Ill Neonates and Secondary Genomic Findings",
-      "abstract": "This Perspective discusses whether secondary genomic findings in the clinical context of diagnostic genomic sequencing tests should be sought and reported.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Nov 24",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2854584",
       "category": "Research Article",
       "highlighted": false
     }
