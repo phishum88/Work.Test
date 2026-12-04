@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T17:46:10.082875+00:00",
-  "count": 64,
+  "generated": "2026-12-04T06:34:37.942210+00:00",
+  "count": 88,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -329,6 +329,20 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42076833",
+      "title": "Management of Suspected Heparin Resistance Among Patients in the Cardiac Intensive Care Setting.",
+      "abstract": "Heparin resistance (HR) poses the risk for significant complications, as subtherapeutic anticoagulation may lead to thrombotic events; however, there remains a lack of guidance on standardized management strategies in cardiac intensive care unit (CICU) patients and those with mechanical circulatory support (MCS) devices. The purpose of this study is to describe current management strategies for patients with suspected HR and provide insights into its definition among critically ill cardiac patients. This retrospective study evaluated intensive care unit (ICU) patients receiving greater than or equal to 25 units/kg/h of unfractionated heparin (UFH) that failed to achieve 2 consecutive therapeutic activated partial thromboplastin time (aPTT) values. The primary outcome was incidence of patients transitioned to a direct thrombin inhibitor (DTI). Secondary outcomes included major bleeding, thrombosis, and antithrombin III supplementation. A subgroup analysis compared anticoagulation characteristics by agent (UFH vs. DTI), including anticoagulant infusion volume, and time to goal aPTT. Of 76 patients receiving titratable UFH, 62 (81.6%) met inclusion criteria. Transition to a DTI occurr",
+      "source": "The Annals of pharmacotherapy",
+      "authors": "Tam Anna E, Donahue Kevin R, Abdulla Aliya, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42076833/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42487353",
       "title": "Training of trainers on medical education reforms: a prospective multicenter French survey among intensivists.",
       "abstract": "The recent reform of the second cycle of medical education in France introduced competency-based medical education (CBME) with the incorporation of several pedagogical modalities into undergraduate training and assessment, including objective structured clinical examinations (OSCEs), simulation-based teaching (SBT), and clinical reasoning (CR) instruction throughout the academic year. While these tools are central to preparing competent practitioners, their effective implementation depends on adequately trained educators. We hypothesized that training would be insufficient, notably in the recently introduced pedagogical modalities. We conducted a national, cross-sectional survey (June-September 2023) to assess the level and adequacy of training of board-certified physicians practicing in critical care and involved in undergraduate teaching. An anonymous online questionnaire collected demographic data, teaching frequency, training characteristics, perceived adequacy and usefulness of training, preparedness, and barriers. The responses were analyzed descriptively and comparatively. Among the 151 eligible respondents (72% male, median age 41 years, 70% working in teaching hospitals, a",
@@ -354,20 +368,6 @@
       ],
       "date": "2026 Dec 31",
       "url": "https://pubmed.ncbi.nlm.nih.gov/41864830/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43080077",
-      "title": "Effect of Spatial Distance From the Crash Scene to a Critical Care Center on Traffic Fatality Rates in Japan.",
-      "abstract": "To evaluate the association between spatial distance from the traffic-crash scene to the nearest critical care center and traffic-crash fatality in Japan. Using National Police Agency Traffic Accident Statistics Open Data for 2022-2024, we calculated the great-circle distance from each crash site to the nearest of 312 critical care centers, stratified crashes into 1-km bands, and grouped crashes into < 5 km, 5-15 km, and ≥ 15 km categories to compare fatality rate, crash type, roadway configuration, and time of day. Fatality rate rose approximately linearly with distance: 0.50% (< 5 km), 0.92% (5-15 km), and 2.29% (≥ 15 km), a 7.1-fold increase beyond 30 km versus the 0-1 km band. Crashes < 5 km were predominantly intersection- and pedestrian-related, whereas crashes ≥ 15 km were disproportionately single-lane, straight-road and single-vehicle events. Spatial distance to the nearest critical care center was strongly and consistently associated with traffic-crash fatality in Japan, reflecting systematic distance-related differences in crash patterns. Because this was an ecological, unadjusted analysis using great-circle distance as a proxy for transport time, an independent causal e",
-      "source": "The Tokai journal of experimental and clinical medicine",
-      "authors": "Iizuka Shinichi, Morita Seiji, Tsuchiya Asuka, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Dec 20",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080077/",
       "category": "Research Article",
       "highlighted": false
     },
@@ -402,6 +402,34 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43126583",
+      "title": "Discontinuation of Kidney-Protective Medication After Acute Kidney Injury Among Intensive Care Unit Patients in Denmark.",
+      "abstract": "Intensive care unit (ICU) patients with acute kidney injury (AKI) have an increased risk of cardiovascular disease and chronic kidney disease. Clinicians often withhold kidney-protective medications, including renin-angiotensin system inhibitors (RASi), sodium-glucose cotransporter 2 inhibitors (SGLT2i), and statins, during ICU admission. However, the extent to which these medications remain discontinued after hospital discharge is not well described. Therefore, we aimed to describe discontinuation of RASi, SGLT2i, and statins among ICU survivors with AKI in Denmark from 2018 to 2025, using ICU survivors without AKI as a descriptive reference group. We identified adult ICU patients with and without laboratory-confirmed AKI using Danish national health registries. We assessed discontinuation among patients alive 1 year after hospital discharge and who had used RASi, SGLT2i, or statins before hospital admission. Discontinuation was defined as no filled prescription for the respective medication from hospital discharge through 1 year after discharge. We estimated the proportion of patients with AKI who discontinued treatment and compared this to patients without AKI using binary regre",
+      "source": "Acta anaesthesiologica Scandinavica",
+      "authors": "Christiansen Søren H, Gammelager Henrik, Celi Leo A, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126583/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43116843",
+      "title": "A Nursing-Led Quality Improvement Initiative to Reduce Unplanned Extubations in the Neonatal Intensive Care Unit.",
+      "abstract": "Unplanned extubations (UEs) are common adverse events in the neonatal intensive care unit associated with increased morbidity and resource utilization. Standardized nursing practice is central to airway securement and UE prevention. At the project site, rates of UEs were persistently elevated at 3.4 per 100 ventilator days. The Model for Improvement methodology was used for the implementation of interventions. Interventions included the development of an apparent cause analysis form, staff education, standardization of endotracheal tube depth, and the creation of a protocol for high-risk situations. Data from 184 newborns were included in this initiative. UEs reduced from 3.4 to 1.6 UEs per 100 ventilator days (53% decrease). Balancing measures, including intubation days, radiation exposure, and bronchopulmonary dysplasia severity among intubated infants born at <33 weeks' gestational age, remained stable. Standardizing nursing practice reduced UEs without impacting key respiratory outcomes or radiation exposure.",
+      "source": "Journal of nursing care quality",
+      "authors": "Minga Amanda, Norman Jeremy, Jay Andrew, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116843/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43084738",
       "title": "Weekly Multidisciplinary Intensive Care Unit Debriefings Provide Effective Support for Intensive Care Unit Nurses.",
       "abstract": "Nursing burnout is a rising crisis, characterized by emotional exhaustion, depersonalization, and a diminished sense of accomplishment. Primary drivers include chronic staffing shortages, high-intensity workloads, interpersonal conflict, and inadequate resources to tackle work-related issues. In 2016, we launched daily multidisciplinary debriefings to mitigate the effects of such issues in our 18-bed intensive care unit (ICU). It was very effective, but daily meetings were perceived to be burdensome from a workload perspective. Safety restrictions during the coronavirus disease (2019-2020) pandemic and logistical challenges thereafter forced a suspension of debriefing meetings. To address continued needs, we resumed these operational debriefings in June 2025, electing to hold them on a weekly rather than daily basis. To assess the efficacy and impact of weekly multidisciplinary operational debriefings on ICU staff. Study if once-weekly multidisciplinary operational debriefings provide an effective support system for ICU nurses and are as effective as daily debriefings. Time and schedule permitting, operational debriefing meetings were held in the ICU at least once a week at a mutua",
@@ -422,12 +450,11 @@
       "source": "Dimensions of critical care nursing : DCCN",
       "authors": "Li Mingzhen, Lan Yanping, Li Jie, et al.",
       "pub_types": [
-        "Journal Article",
-        "Review"
+        "Journal Article"
       ],
       "date": "",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43084737/",
-      "category": "Review",
+      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -618,18 +645,354 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43003538",
-      "title": "Moral Distress, Burnout, and the Intensive Care Unit Environment.",
-      "abstract": "This article examines the relationship between moral distress and burnout among intensive care unit (ICU) clinicians and argues that moral distress acts as a precursor to burnout. Moral distress arises when clinicians cannot act according to ethical obligations due to systemic constraints, leading to cumulative moral residue. In high-intensity ICU environments, this distress is driven by nonbeneficial treatment, poor communication, and resource limitations. Over time, unresolved moral distress contributes to chronic workplace stress and burnout. The authors emphasize that system-level interventions, particularly ethics consultation and organizational change, are essential to address root causes and improve clinician well-being and patient care.",
-      "source": "Critical care clinics",
-      "authors": "Epstein Elizabeth G, Bourne Dawn, Taylor Julia F",
+      "id": "pmid_43068288",
+      "title": "Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.",
+      "abstract": "Critically ill adults frequently cannot consent to research because of sedation, delirium, shock or mechanical ventilation, yet safe intensive care depends on evidence generated in this population; several treatments once regarded as standard care proved harmful when finally tested in randomised trials. The ethical framework for enrolling adults who lack decision-making capacity is national-the National Health and Medical Research Council National Statement on Ethical Conduct in Human Research (2025), in effect since 23 June 2026-but legal authority for substitute consent is conferred by eight state and territory statutes that differ in terminology, in decision-maker hierarchies, in whether they address research at all, and whether they permit enrolment in an emergency. Mapping four representative study archetypes across all eight jurisdictions shows that the lawful basis for enrolling the same patient shifts with study design as much as with geography; differing statutory definitions, tribunal involvement and the transition to the 2025 National Statement produce material and avoidable inconsistency. Contemporary Australian intensive care trials show that practice has converged on ",
+      "source": "Critical care and resuscitation : journal of the Australasian Academy of Critical Care Medicine",
+      "authors": "Bihari Shailesh, Galluccio Steven, McIntyre JoAnne, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Mar",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068288/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43061996",
+      "title": "Kidney effects of inhaled nitric oxide in critically ill patients: from pathophysiological considerations to clinical implications.",
+      "abstract": "Inhaled nitric oxide is widely used as a selective pulmonary vasodilator in critical care, yet its renal effects remain controversial. While existing reviews mostly focus on indications for inhaled nitric oxide and its impact on outcomes, limited data exist on its renal effects, since it was thought to act only locally in the lungs. This review examine the clinical evidence regarding kidney outcomes associated with inhaled nitric oxide across major indications and provide an integrated mechanistic analysis of nitric oxide signaling in renal physiology and pathophysiology. Nitric oxide is produced by nitric oxide synthases using L-arginine as a substrate. It acts as a smooth muscle relaxation factor and ultimately causes vasodilation through its effect on cyclic guanosine monophosphate. Nitric oxide plays a pivotal role in renal hemodynamic regulation, glomerular filtration, tubular function, and microcirculatory homeostasis. The net renal effect of inhaled nitric oxide likely reflects the balance between improved nitric oxide signaling and oxidative stress generation. Available clinical data suggest that the renal impact of inhaled nitric oxide is context-dependent. In acute respir",
+      "source": "Medical gas research",
+      "authors": "Robert Arnaud, Gonze Aurélien, Bulpa Pierre, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43061996/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42447972",
+      "title": "Short-chain fatty acid metabolism in acute lung injury and intervention strategies from traditional Chinese medicine.",
+      "abstract": "Acute lung injury (ALI) and acute respiratory distress syndrome (ARDS) are severe conditions associated with high mortality rates and limited treatment options. Short-chain fatty acids (SCFAs) serve as central immunomodulatory metabolites mediate the crosstalk between the gut and lung. Traditional Chinese medicine (TCM), with its holistic approach, shows promise in restoring gut-lung balance and alleviating respiratory inflammation by modulating gut microbiota and SCFA metabolism. To elucidate the protective role and mechanism of SCFAs in ALI and ARDS via the gut-lung axis. Meanwhile, to evaluate the therapeutic potential of TCM in treating ALI by modulating the gut microbiota and enhancing SCFA production. A comprehensive literature search was conducted across PubMed, Ovid-Embase, Web of Science, and CNKI databases (2010-2025). Keywords included \"short-chain fatty acid\", \"gut microbes\", \"acute lung injury\", \"traditional Chinese medicine\", and related terms. The search focused on preclinical and mechanistic studies investigating SCFA signaling, gut microbiota remodeling, and the therapeutic effects of herbal compounds or their active constituents in ALI/ARDS models. This review ide",
+      "source": "Journal of ethnopharmacology",
+      "authors": "Zhao Bing, Li Rongrong, Chen Dandan, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42447972/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43068852",
+      "title": "Effects of Iloprost on Nitric Oxide Biomarkers in Patients With Septic Shock and Severe Endotheliopathy.",
+      "abstract": "Septic shock is characterized by profound endothelial dysfunction, which may involve changes in the prostacyclin and nitric oxide (NO) pathways and contribute to immune dysregulation, coagulopathy, and vascular instability. Iloprost has shown potential to modulate NO biomarkers in non-septic conditions. We investigated whether treatment with the prostacyclin analog iloprost affected plasma concentrations of the NO biomarkers ADMA, SDMA, arginine, and homoarginine in patients with septic shock and severe endotheliopathy. This preplanned sub-study of the randomized, blinded COMBAT-SHINE trial enrolled 274 adult ICU patients with septic shock and severe endotheliopathy (defined as soluble thrombomodulin (sTM) > 10 ng/mL) who had consented to the use of data. Five participants from the full trial population withdrew consent. Participants were allocated to a 72-h infusion of iloprost (1 ng/kg/min) versus placebo. Plasma concentrations of ADMA, SDMA, arginine, and homoarginine were measured at 0, 24, 48, and 72 h. Changes in biomarker concentrations were assessed using linear mixed models, with predefined subgroup analyses. All results were considered exploratory. In explorative analyses",
+      "source": "Acta anaesthesiologica Scandinavica",
+      "authors": "Mortensen Karoline Myglegård, Itenov Theis Skovsgaard, Stensballe Jakob, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43068852/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43055147",
+      "title": "Physiological impact of mechanical ventilation on remote organs.",
+      "abstract": "Mechanical ventilation is the most widely utilized life support modality worldwide and a necessary, lifesaving intervention in several critical illnesses. Decades of work have elucidated the deleterious impact that injurious ventilator settings have on the lung, which has translated to standard practices of ventilator support that have improved outcomes. Unfortunately, mechanical ventilation is still associated with morbidity and mortality rates that remain unacceptably high. Multiple organ failure is a major cause of death during mechanical ventilation, yet the impact of mechanical ventilation on remote organ systems, such as the brain, heart, and kidney, has received less attention. In this review, we summarize the physiological consequences of mechanical ventilation on extrapulmonary organs and highlight gaps in current knowledge that have precluded the development of novel treatment approaches.",
+      "source": "Physiological reviews",
+      "authors": "Epler Katharine E, Kumar Avnee Jaya, Pearce Alex K, et al.",
       "pub_types": [
         "Journal Article",
         "Review"
       ],
       "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003538/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43055147/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42987770",
+      "title": "Effect of pneumatic leg compression on post-induction hypotension in adult patients with isolated traumatic brain injury undergoing decompressive craniotomy: a randomised, double-blind, controlled trial.",
+      "abstract": "Post-induction hypotension is common after induction of general anaesthesia, and in traumatic brain injury even a brief fall in systemic pressure can compromise cerebral perfusion when autoregulation is already impaired. Pneumatic leg compression augments venous return and has reduced post-induction hypotension in obstetric and urological surgery, but has not been examined in neurotrauma patients undergoing decompressive craniotomy. In this prospective, randomised, double-blind trial, adults aged 18-65 years with isolated traumatic brain injury and radiological features of severity (midline shift ≥5 mm with basal cistern effacement) undergoing decompressive craniotomy were allocated 1:1 to a pneumatic compression device activated before induction (Group PC) or an identical device left inactive (Group NC). The primary outcome was the incidence of post-induction hypotension, defined as any recorded one-minute systolic blood pressure below 90 mmHg within 20 minutes of induction. Secondary outcomes included the haemodynamic trend, fluid and vasopressor requirement, arterial blood gas changes, and device-related complications up to 72 hours. Analysis was by modified intention-to-treat. ",
+      "source": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+      "authors": "Ahlawat Vidushi, Pandey Vaibhav, Luthra Ankur, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42987770/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42927731",
+      "title": "The predictive value of early clinical and electrodiagnostic markers on short- and long-term functional outcomes in Guillain-Barré Syndrome: a systematic review and exploratory meta-analysis.",
+      "abstract": "Guillain-Barré Syndrome (GBS) presents with highly variable recovery trajectories. Early identification of prognostic markers is crucial for optimizing patient management and anticipating severe complications. A systematic search of PubMed, EMBASE, and Scopus was conducted in accordance with PRISMA 2020 guidelines. Studies reporting early clinical or electrodiagnostic predictors of functional outcomes in confirmed GBS patients were eligible. Study selection, data extraction, and risk-of-bias assessment were each performed independently and in duplicate by both authors (PYG and JHW). Methodological quality was assessed using the Newcastle-Ottawa Scale. Exploratory meta-analyses were performed using standardized mean differences (SMD) for functional recovery and pooled proportions for mechanical ventilation incidence. Effect sizes were oriented so that a positive SMD consistently denotes poorer functional status in the poor-prognosis group. Functional recovery was additionally stratified a posteriori by outcome assessment timepoint (short-term, 1-4 weeks; long-term, 3-6 months). Seven studies (n = 398 patients) were included. High GBS disability scores, reduced MRC sum scores, elevat",
+      "source": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+      "authors": "Gunawan Pricilla Yani, Wijaya Jeremiah Hilkiah",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42927731/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42854592",
+      "title": "Herpesvirus reactivation in critical illness: Pathogenesis, clinical consequences, and diagnostic challenges.",
+      "abstract": "Human herpesviruses (HHV) remain latent after primary infection and may reactivate during critical illness. HHV reactivation has been associated with adverse clinical outcomes, yet its pathogenic significance and optimal management remain unclear. This review summarizes the dysregulated immune mechanisms and risk factors for HHV reactivation in critical illness, treatment options, outcomes, current diagnostic challenges, and emerging precision medicine approaches. Critical illness induces profound immune dysregulation characterized by an initial hyperinflammatory response followed by immunosuppression, T-cell exhaustion, impaired natural killer cell function, and disrupted antiviral surveillance. These changes facilitate reactivation of latent HHV, including herpes simplex virus type 1 (HSV-1), cytomegalovirus (CMV), Epstein-Barr virus (EBV), and human herpesvirus 6 (HHV-6). HSV and CMV reactivation in mechanically ventilated and septic patients have been associated with prolonged mechanical ventilation, longer intensive care unit (ICU) stay, secondary infections, and increased mortality. However, the distinction between clinically significant disease from asymptomatic reactivation",
+      "source": "Virology",
+      "authors": "Giannis Dimitrios, Gianni Panagiota",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42854592/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42319438",
+      "title": "Hemoadsorption in acute pediatric carbamazepine intoxication: a case report and systematic review of extracorporeal therapies.",
+      "abstract": "Severe carbamazepine intoxication in children may cause coma, seizures, respiratory failure, and hemodynamic instability. When gastrointestinal decontamination and supportive care are insufficient, extracorporeal blood purification may be considered to enhance drug elimination. Hemoadsorption has recently emerged as a potential option, but pediatric evidence remains very limited. To report the first pediatric case successfully managed with hemoadsorption and to systematically review extracorporeal removal strategies in pediatric carbamazepine intoxication. CINAHL, Cochrane Library, Embase, MEDLINE via PubMed, Scopus, Web of Science, ClinicalTrials.gov, and reference lists of eligible articles were searched through April 6, 2025. Articles reporting pediatric patients (≤ 18 years) with acute carbamazepine intoxication who were treated with extracorporeal blood purification techniques were included. Eligible studies were randomized controlled trials, observational studies, case series, and case reports. Reports without extractable individual patient data were excluded. Twenty studies provided individual data for 27 children (16 months-18 years) treated with charcoal hemoperfusion, hem",
+      "source": "Pediatric nephrology (Berlin, Germany)",
+      "authors": "Visentin Davide, Longo Germana, Tessari Anna, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42319438/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42635401",
+      "title": "Fecal filtrate transplantation as salvage therapy for fulminant",
+      "abstract": "Fulminant  We conducted a single-center, prospective, protocol-defined pilot case series study including consecutive adults with hematologic malignancies, chemotherapy-induced grade-4 aplasia and fulminant CDI, refractory to ≥5 d of high-dose oral vancomycin plus intravenous metronidazole and tigecycline. FFT was prepared from a single unrelated donor using sequential centrifugation and filtration, and administered via nasogastric tube in two doses. The primary outcome was sustained clinical cure, secondary outcomes included survival and adverse events, assessed at +14 and +30 d post-FFT. 16S rRNA gene sequencing was used to assess microbiome compositions, while viral metagenomics and  Three patients with adverse-risk acute myeloid leukemia and fulminant CDI caused by genetically distinct  FFT was feasible, with rapid sustained CDI resolution in hematologic patients with chemotherapy-induced aplasia. ClinicalTrials.gov identifier NCT07172191. Prospective single-center pilot study of fecal filtrate transplantation (FFT) for fulminant-refractory",
+      "source": "Gut microbes",
+      "authors": "Korózs Dorina, Szabó Bálint Gergely, Apjok Gábor, et al.",
+      "pub_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "date": "2026 Dec 31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42635401/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42324603",
+      "title": "Cross-kingdom microbiome interactions along the gut-lung axis: immune-microecological coordination, shared mechanisms, and disease-context dependence in respiratory disorders.",
+      "abstract": "Cross-kingdom dysbiosis of the gut microbiome along the gut-lung axis has emerged as a key driver of chronic and acute respiratory diseases. Beyond bacteria, the intestinal mycobiome and virome, including bacteriophages, shape mucosal immunity and metabolism through partially overlapping but non-redundant pathways. In this Review, we synthesize rapidly expanding evidence that fungi, bacteria, and phages in the gut form an integrated network that may influence susceptibility, inflammatory tone, and therapeutic responsiveness across asthma, chronic obstructive pulmonary disease (COPD), acute respiratory distress syndrome (ARDS), and lung cancer via the gut-lung axis. We first summarize how cross-kingdom communities in the intestine are organized and interact, highlighting a tripartite framework centered on pathogen-associated molecular pattern-pattern recognition receptor (PAMP-PRR) circuits, the short-chain fatty acid (SCFA)-regulatory T-cell axis, and tryptophan-indole-aryl hydrocarbon receptor (AHR) signaling. We then compare how these shared axes are differentially perturbed across asthma, COPD, ARDS, and lung cancer, using these disorders as representative but non-sequential dis",
+      "source": "Gut microbes",
+      "authors": "Yu Jiang, Meng Jianbiao, Shi Zhongliang, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42324603/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43132643",
+      "title": "Effects of care bundles on the incidence of ventilator-associated pneumonia in pediatric and neonatal intensive care units in lower and middle-income countries: a systematic review and meta-analysis.",
+      "abstract": "To evaluate the effectiveness of care bundles in reducing ventilator-associated pneumonia (VAP) incidence, overall mortality, and healthcare resource utilization in Pediatric Intensive Care Units (PICU) and Neonatal Intensive Care Units (NICU) in Low- and Middle-Income Countries (LMICs). Following PRISMA guidelines, we searched PubMed, Embase, CINAHL, and LILACS from 2010 to October 2025 for original articles evaluating VAP bundles in NICU and PICU in LMICs. The primary outcome was VAP (Incidence Rate Ratio [IRR]), and the secondary outcome was mortality (Risk Ratio [RR]). Newcastle-Ottawa Scale was used to assess study quality. Five cohorts were eligible for meta-analysis. Implementation of bundles was associated with 58.5% lower VAP incidence (pooled IRR, 0.4151; 95% CI 0.2205-0.7813; p = 0.0064; I Care bundles are highly effective tools for reducing VAP incidence in various NICUs and PICUs in LMICs. No statistically significant reduction in mortality was demonstrated. These findings support the routine implementation of VAP care bundle protocols in NICU and PICU settings in LMICs. Further high-quality research is needed to confirm these findings.",
+      "source": "Journal of pediatric nursing",
+      "authors": "Paternina-De La Ossa Rolando, Andrade Evaldo Aguiar, Gomes Julia Freitas, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132643/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43131978",
+      "title": "Abrupt vs gradual discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis.",
+      "abstract": "Adjunctive corticosteroids are recommended for patients with vasopressor-dependent septic shock; however, the optimal strategy for discontinuing therapy after shock resolution remains uncertain. Although gradual tapering is commonly used in clinical practice, recommendations regarding corticosteroid withdrawal are based largely on expert opinion rather than comparative clinical evidence. Therefore, in this study we aimed to compare clinical outcomes associated with gradual tapering versus abrupt discontinuation of corticosteroids in adults recovering from septic shock. PubMed, Embase, and Cochrane CENTRAL were searched from database inception through October 14, 2026. Randomized and observational studies comparing gradual corticosteroid tapering with abrupt discontinuation in adults with septic shock were eligible. Conference abstracts, studies with overlapping populations, and studies not reporting prespecified outcomes were excluded. Data extraction and risk-of-bias assessment were performed independently by two reviewers for each task. Risk of bias was assessed using ROBINS-I, and certainty of evidence was evaluated using the GRADE framework. Random-effects meta-analysis was per",
+      "source": "Journal of clinical anesthesia",
+      "authors": "Machado Marina Ferreira, Gomez Victor Alejandro, Fatima Syeda Rubab, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131978/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43126514",
+      "title": "Less invasive surfactant administration in preterm infants and lung-heart interaction.",
+      "abstract": "Among all medicines administered to preterm infants, surfactant use has had the greatest absolute increase in recent decades. Less invasive surfactant administration (LISA) is rapidly becoming the preferred method of surfactant application to spontaneously breathing infants on noninvasive ventilation, such as continuous positive airway pressure. This obviates the need to intubate and provide positive pressure ventilation for surfactant replacement therapy (SRT). Randomised controlled trials have clearly demonstrated that LISA, as compared to SRT",
+      "source": "European respiratory review : an official journal of the European Respiratory Society",
+      "authors": "Sehgal Arvind, Singh Rajiv, Kribs Angela, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Oct",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126514/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43123225",
+      "title": "[Vasoplegia and vasoplegic circulatory failure: insights into the pathophysiology and treatment].",
+      "abstract": "Vasoplegic circulatory failure represents a serious complication in the anesthesiological management of cardiac surgery patients undergoing cardiopulmonary bypass and during postoperative care in the intensive care unit. It is clinically characterized by arterial hypotension that is resistant to fluid resuscitation and catecholamine treatment, accompanied by reduced systemic vascular resistance and normal or increased cardiac output. Several important risk factors have been identified, including preoperative use of inhibitors of the renin-angiotensin-aldosterone system, reduced left ventricular ejection fraction (LVEF), prolonged duration of the cardiopulmonary bypass and the type or complexity of the surgical procedure. Key pathophysiological mechanisms involve impaired intracellular calcium homeostasis and endothelial dysfunction. Presentation of currently available pharmacological treatment strategies and their pathophysiological targets aimed at increasing vascular contractility. In addition, the current evidence regarding nonadrenergic treatment options, such as vasopressin, angiotensin II, methylene blue and hydroxocobalamin is reviewed. Narrative review of the pathophysiolog",
+      "source": "Die Anaesthesiologie",
+      "authors": "Briefs Max, Jacobi Maximilian A, von Dossow Vera",
+      "pub_types": [
+        "English Abstract",
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123225/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43120126",
+      "title": "Intermittent versus continuous infusion: the role of infusion rate of beta-lactam antibiotics in sepsis and septic shock - a narrative review with GRADE-informed appraisal.",
+      "abstract": "In critical illness, intermittent beta-lactam dosing often fails to keep free concentrations above the minimum inhibitory concentration (fT > MIC). Extended (three to four hours) or continuous (24 h) infusion is a dose-neutral strategy proposed to correct this. To appraise the efficacy, safety and certainty of evidence for prolonged infusion in adults with sepsis. Narrative review based on a systematic search of MEDLINE/PubMed, Embase, CENTRAL, Scopus and Web of Science (January 2005 to May 2026), with Risk of Bias 2 and AMSTAR 2 appraisal. Published pooled estimates were synthesised narratively, without re-pooling, and appraised against the GRADE domains. Nineteen randomised controlled trials, ten systematic reviews or meta-analyses and one consensus guideline were included. No trial, including the largest (n = 7202; 90-day mortality 24.9% versus 26.8%), reached significance in its primary unadjusted analysis. A Bayesian meta-analysis (18 trials, 9108 patients) estimated a risk ratio for 90-day mortality of 0.86 (95% credible interval 0.72 to 0.98), whereas a frequentist synthesis (11 trials, 9166 patients) found no significant reduction in overall mortality (0.94, 0.88 to 1.01). ",
+      "source": "European journal of clinical pharmacology",
+      "authors": "Akman Canan, Gulunay Behnan, Beyoglu Resad, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "date": "2026 Dec 02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120126/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43122971",
+      "title": "Efficacy of High Flow Nasal Cannula in the Treatment for Hypercapnic Respiratory Failure: Systematic Review and Meta-Analysis.",
+      "abstract": "Noninvasive positive pressure ventilation (NiPPV) is recommended for acute hypercapnic respiratory failure. High-flow nasal cannula (HFNC), including high-velocity nasal insufflation (HVNI), may offer a better-tolerated alternative, but comparative effects remain uncertain. We searched databases and trial registries through October 30, 2026, for randomized controlled trials (RCTs) comparing HFNC/HVNI with NiPPV. Treatment failure (all-cause death or unplanned intubation), patient-reported comfort, and length of stay were assessed using risk ratios (RRs), standardized mean differences (SMDs), and mean differences (MDs), respectively. Outcomes with incompatible definitions were summarized narratively. Trial sequential analysis (TSA) was performed for treatment failure. Eleven RCTs contributed data from 1080 participants. Two RCTs (117 participants) reported the prespecified treatment-failure composite (RR 1.07, 95% CI 0.56-2.06). Four RCTs (410 participants) contributed comfort data (Hedges' g 0.57, 95% CI -0.01 to 1.14; I Evidence was insufficient to determine whether HFNC/HVNI differed from NiPPV in treatment failure. Shorter lengths of stay were observed with HFNC/HVNI, but improv",
+      "source": "The clinical respiratory journal",
+      "authors": "Kondo Shunsuke, Garcia Joshua Jordan, Clarke Collin Russel, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
+        "Review"
+      ],
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122971/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43120680",
+      "title": "Critical Illness Polyneuropathy and Critical Illness Myopathy-a Narrative Review.",
+      "abstract": "Critical illness polyneuropathy (CIP) and critical illness myopathy (CIM) are distinct entities that are common causes of neuromuscular weakness acquired in the critical care setting. Both entities present with limb weakness and/or difficulty weaning off mechanical ventilation. CIP is characterized by generally length-dependent peripheral sensorimotor denervation, whereas CIM is characterized by muscle fiber atrophy with thick filament myosin loss. Sound understanding of the clinical presentation of these disease entities, and associated risk factors, is paramount in making a correct and timely diagnosis. Diagnostic tools include electrodiagnostic studies (nerve conduction studies and electromyography) and, in some cases, muscle biopsy. Supportive care and risk factor modification are the mainstay of treatment. Emerging experimental therapies have shown promising results in preclinical models and may offer future targeted treatment options for CIM.",
+      "source": "Journal of clinical neuromuscular disease",
+      "authors": "Weiss Emery, Morren John",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120680/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43119415",
+      "title": "[Expert consensus on clinical trials of adult acute respiratory distress syndrome (2026 edition)].",
+      "abstract": "Acute Respiratory Distress Syndrome (ARDS) is characterized by high heterogeneity, posing substantial challenges to clinical trials and leading to a high failure rate in drug development. The release of the 2023 New Global Definition of ARDS and the 2025 revised European Medicines Agency (EMA) guideline on clinical investigation of medicinal products for the treatment of ARDS has driven the design of ARDS clinical trials from conventional standardized approaches toward precision medicine strategies. To formulate localized scientific guidance for ARDS clinical trials and enhance the development efficiency and success rate of ARDS-targeted drugs, this consensus was developed by the Respiratory and Critical Care Group of Chinese Thoracic Society, and Chinese Medical Association, the Critical Care Working Committee of Chinese Association of Chest Physicians. The consensus development complied with international registration standards for practice guidelines, involving systematic database searches. Evidence quality was assessed using the 2011 Oxford Centre for Evidence-Based Medicine (OCEBM) criteria, and recommendations were formulated via a modified Delphi process. This consensus addr",
+      "source": "Zhonghua yi xue za zhi",
+      "authors": "",
+      "pub_types": [
+        "Journal Article",
+        "Consensus Statement",
+        "English Abstract"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119415/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43116466",
+      "title": "Therapeutic Plasma Exchange in Septic Shock: Biologic Rationale, Clinical Signals, and a Precision-use Framework.",
+      "abstract": "Septic shock is a severe subset of sepsis characterized by profound circulatory, cellular, and metabolic abnormalities and a high risk of death. Its pathobiology extends beyond infection itself and involves convergent disturbances in inflammation, endothelial integrity, coagulation, microcirculatory perfusion, and immune homeostasis. Although antimicrobial therapy, hemodynamic resuscitation, vasopressor use, and organ support have improved, current treatment remains largely supportive and lacks a consistently effective direct intervention targeting these processes. Therapeutic plasma exchange (TPE) is of interest because it may remove abnormal circulating components and, when plasma is used as replacement fluid, replenish depleted protective factors. Review Content: This narrative review summarizes the biologic rationale for therapeutic plasma exchange (TPE) in septic shock, examines patient heterogeneity and technique-related variables, reviews adult and pediatric evidence in contemporary literature, and discusses why early physiologic signals have not translated into consistent benefit in patient-important outcomes. Available studies suggest early hemodynamic and biomarker effect",
+      "source": "Journal of intensive care medicine",
+      "authors": "Tang Shuo, Song Chao, Gao Ya, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116466/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43116457",
+      "title": "Mesenchymal Stem Cells in the Intensive Care Unit: From Experimental Research to Clinical Application.",
+      "abstract": "BackgroundCritically ill patients in the Intensive Care Unit (ICU) frequently develop complex syndromes with dysregulated inflammation, immune dysfunction, endothelial injury, and high risk of multi-organ failure and mortality. Despite advances in supportive care, outcomes in sepsis, acute respiratory distress syndrome (ARDS), traumatic brain injury, acute kidney injury, and stroke remain suboptimal. Mesenchymal stem cells (MSCs) are being investigated as a potential therapeutic adjunct because of their immunomodulatory, anti-inflammatory, cytoprotective, and tissue-repair properties.MethodsThis review synthesizes preclinical and early-phase clinical evidence on MSC-based therapies in critical illness. We focus on mechanisms of action, including paracrine signaling, immunomodulation, endothelial and epithelial barrier stabilization, antimicrobial host defense, and tissue repair. Key sources of heterogeneity-cell source, manufacturing, dosing, timing, administration route, and host microenvironment-are evaluated.ResultsPreclinical studies demonstrate that MSCs attenuate excessive inflammation, modulate innate and adaptive immunity, preserve vascular integrity, and promote recovery a",
+      "source": "Journal of intensive care medicine",
+      "authors": "Schizodimos Theodoros, Soulountsi Vasiliki",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116457/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43116455",
+      "title": "The Sepsis Spectrum: A Trajectory-Based Framework Integrating Established and Emerging Constructs.",
+      "abstract": "BackgroundEstablished sepsis and septic shock definitions support recognition and research but incompletely describe individual clinical trajectories. Proposed pre-sepsis concepts and recent consensus criteria for refractory septic shock extend this discussion, although their evidentiary foundations differ.ObjectiveTo propose a trajectory-based framework for adults that integrates established definitions and emerging constructs while preserving diagnostic standards, documenting uncertainty, and linking serial reassessment to clinical decisions.FrameworkThis conceptual synthesis organizes infection without identified acute organ dysfunction, a proposed pre-sepsis warning qualifier, sepsis, septic shock, and refractory septic shock within a nested clinical structure. It distinguishes established operational criteria from unvalidated warning features and identifies infection with sub-threshold acute organ dysfunction as an uncertainty descriptor. During recovery, current findings are interpreted alongside the established diagnosis and preceding course. Six interacting biological and therapeutic domains help interpret change without assigning fixed mechanisms to clinical categories. Re",
+      "source": "Journal of intensive care medicine",
+      "authors": "Sanchez-Escalante Carlos",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116455/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43114891",
+      "title": "Healthcare professionals' experiences of compassionate extubation in pediatrics: Systematic review of qualitative studies.",
+      "abstract": "To systematically synthesize qualitative evidence on healthcare professionals' experiences of compassionate extubation (CE) in pediatric patients, exploring emotional, ethical, and practical dimensions. A systematic search of PubMed, CINAHL, PsycINFO, Scopus, Web of Science, ProQuest Dissertations and Theses Global, and Google Scholar was conducted in June 2025, following the JBI Manual for Evidence Synthesis. Qualitative studies from 2015 onward that examined healthcare professionals' experiences of withdrawing mechanical ventilation in pediatric palliative care were included. Methods followed PRISMA guidelines. Study quality was appraised using Critical Appraisal Skills Programme, Mixed Methods Appraisal Tool, and JBI tools, and data were analyzed thematically using Braun and Clarke's framework. Eleven studies involving 571 healthcare professionals across neonatal and pediatric intensive care, palliative care, transport, and community settings in 5 countries were included. Four themes emerged: teamwork, relational connection, acts of extraordinary care, and shared learning, forming the central construct: \"It won't ever be easy, but we will always learn with each other and find wa",
+      "source": "Palliative & supportive care",
+      "authors": "Queiroz de Araujo Milly, De Almeida Krauser Isabella, Sutherland-Oakes Janet, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "date": "2026 Dec 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114891/",
+      "category": "Guideline / Consensus",
       "highlighted": false
     },
     {
@@ -901,48 +1264,39 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42739079",
-      "title": "Improving the Outcome of Brain-Injured Patients by Non-Continuous Feeding to Prevent Dysbiosis.",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08681_2",
+      "title": "Time to move beyond a fixed haemoglobin threshold for RBC transfusion along ICU stay in non-bleeding critically patients? Comments on the TRANSPORT trial",
       "abstract": "",
-      "source": "Nutrients",
-      "authors": "Corriero Alberto, Soloperto Rossana, Giglio Mariateresa, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Sep 04",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42739079/",
-      "category": "Review",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 02",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08681-2",
+      "category": "Clinical Trial",
       "highlighted": false
     },
     {
-      "id": "pmid_42424121",
-      "title": "Use of Cystatin C in Tandem with Creatinine to Improve GFR Estimation and Clinical Decision Making.",
-      "abstract": "Recognizing its clinical utility, the 2024 Kidney Disease Improving Global Outcomes (KDIGO) guideline recommends using equations that integrate serum creatinine and cystatin C for CKD diagnosis and staging. Cystatin C-inclusive equations generally outperform creatinine-based equations in bias and accuracy across diverse populations, including children and patients with comorbidities. Moreover, cystatin C-inclusive equations consistently demonstrate greater prognostic value than creatinine-only equations for clinical outcomes such as kidney failure with replacement therapy, cardiovascular disease, and mortality, particularly in individuals with large differences between creatinine-based and cystatin C-based eGFR. Among hospitalized patients and those undergoing significant changes in muscle mass, such as during weight loss or critical illness, cystatin C may improve GFR estimation and facilitate earlier detection of AKI. In clinical practice, cystatin C informs CKD staging, risk stratification, and medication dosing, particularly in scenarios where creatinine-based equations are less reliable. Although the integration of cystatin C into risk equations has shown mixed results, its in",
-      "source": "Journal of the American Society of Nephrology : JASN",
-      "authors": "Awdishu Linda, Karger Amy B, Shlipak Michael G, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Sep 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42424121/",
-      "category": "Guideline / Consensus",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08687_w",
+      "title": "West Nile neuroinvasive disease in the ICU: more than encephalitis",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 02",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08687-w",
+      "category": "Research Article",
       "highlighted": false
     },
     {
-      "id": "pmid_42371750",
-      "title": "Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline.",
-      "abstract": "Acute hypoxemic and hypercapnic respiratory failure are among the most common reasons for ICU admission and need for invasive mechanical ventilation. Noninvasive respiratory support (NIRS) strategies-including high-flow nasal cannula (HFNC), noninvasive ventilation (NIV), and continuous positive airway pressure (CPAP)-may prevent intubation, improve outcomes, and reduce ICU utilization. However, there is uncertainty regarding optimal patient and modality selection, resulting in variable implementation. There are no clinical practice guidelines comprehensively addressing the use of the different NIRS strategies across the spectrum of acute respiratory failure. To update and develop new evidence-based clinical practice recommendations informing NIRS use, including HFNC, NIV and CPAP, in adults with acute respiratory failure. A multidisciplinary panel used the Grading of Recommendations, Assessment, Development, and Evaluation approach to address four PICO (Population, Intervention, Comparator, Outcome) questions related to the use of NIRS for hypoxemic and hypercapnic respiratory failure, preoxygenation for intubation, and postextubation respiratory support. Recommendations were info",
-      "source": "American journal of respiratory and critical care medicine",
-      "authors": "Goel Neha N, Ferreyro Bruno L, Pitre Tyler, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Practice Guideline"
-      ],
-      "date": "2026 Sep 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42371750/",
-      "category": "Guideline / Consensus",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08642_9",
+      "title": "European ICU data space—a federated, living and scalable European ICU ecosystem",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 01",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08642-9",
+      "category": "Research Article",
       "highlighted": false
     }
   ]
