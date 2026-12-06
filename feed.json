@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T06:34:37.942210+00:00",
-  "count": 88,
+  "generated": "2026-12-06T14:52:48.876210+00:00",
+  "count": 79,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -720,6 +720,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43044468",
+      "title": "Basal cisternostomy-based strategies versus decompressive craniectomy for traumatic brain injury: An updated systematic review and meta-analysis.",
+      "abstract": "Basal cisternostomy (BC) is proposed as an alternative or adjunctive strategy to decompressive craniectomy (DC) for traumatic brain injury (TBI). Randomized controlled trials (RCTs) and cohort studies evaluating BC alone or combined with DC were included. Random-effects models calculated risk ratios (RR), mean differences (MD), and standardized mean differences (SMD) with 95% confidence intervals (CI). Twelve studies including 1620 patients were analyzed (mean age:42.2 years; mean GCS:6.7). Of these, 1056 patients underwent BC-based strategies (BC alone:569; BC + DC:487), while 564 underwent DC alone. In the most clinically interpretable comparison, BC + DC was not associated with lower mortality but was associated with better ordinal neurological outcomes (SMD:0.45), without a significant difference in favorable neurological outcomes compared with DC alone. BC + DC also reduced the duration of mechanical ventilation (MD:-5.19 days) and ICU stay (MD:-5.01 days). BC alone was associated with lower mortality (RR:0.48) compared with DC alone. In exploratory analyses, BC alone was associated with lower mortality than BC + DC (RR:0.60), with similar favorable neurological outcomes. Amon",
+      "source": "Clinical neurology and neurosurgery",
+      "authors": "Cueva-Cañola Luis E, Beltran-De La Fuente Andrea C, Polania Pérez Olga N, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044468/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42987770",
       "title": "Effect of pneumatic leg compression on post-induction hypotension in adult patients with isolated traumatic brain injury undergoing decompressive craniotomy: a randomised, double-blind, controlled trial.",
       "abstract": "Post-induction hypotension is common after induction of general anaesthesia, and in traumatic brain injury even a brief fall in systemic pressure can compromise cerebral perfusion when autoregulation is already impaired. Pneumatic leg compression augments venous return and has reduced post-induction hypotension in obstetric and urological surgery, but has not been examined in neurotrauma patients undergoing decompressive craniotomy. In this prospective, randomised, double-blind trial, adults aged 18-65 years with isolated traumatic brain injury and radiological features of severity (midline shift ≥5 mm with basal cistern effacement) undergoing decompressive craniotomy were allocated 1:1 to a pneumatic compression device activated before induction (Group PC) or an identical device left inactive (Group NC). The primary outcome was the incidence of post-induction hypotension, defined as any recorded one-minute systolic blood pressure below 90 mmHg within 20 minutes of induction. Secondary outcomes included the haemodynamic trend, fluid and vasopressor requirement, arterial blood gas changes, and device-related complications up to 72 hours. Analysis was by modified intention-to-treat. ",
@@ -884,114 +899,6 @@
       ],
       "date": "2026 Dec 02",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120126/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43122971",
-      "title": "Efficacy of High Flow Nasal Cannula in the Treatment for Hypercapnic Respiratory Failure: Systematic Review and Meta-Analysis.",
-      "abstract": "Noninvasive positive pressure ventilation (NiPPV) is recommended for acute hypercapnic respiratory failure. High-flow nasal cannula (HFNC), including high-velocity nasal insufflation (HVNI), may offer a better-tolerated alternative, but comparative effects remain uncertain. We searched databases and trial registries through October 30, 2026, for randomized controlled trials (RCTs) comparing HFNC/HVNI with NiPPV. Treatment failure (all-cause death or unplanned intubation), patient-reported comfort, and length of stay were assessed using risk ratios (RRs), standardized mean differences (SMDs), and mean differences (MDs), respectively. Outcomes with incompatible definitions were summarized narratively. Trial sequential analysis (TSA) was performed for treatment failure. Eleven RCTs contributed data from 1080 participants. Two RCTs (117 participants) reported the prespecified treatment-failure composite (RR 1.07, 95% CI 0.56-2.06). Four RCTs (410 participants) contributed comfort data (Hedges' g 0.57, 95% CI -0.01 to 1.14; I Evidence was insufficient to determine whether HFNC/HVNI differed from NiPPV in treatment failure. Shorter lengths of stay were observed with HFNC/HVNI, but improv",
-      "source": "The clinical respiratory journal",
-      "authors": "Kondo Shunsuke, Garcia Joshua Jordan, Clarke Collin Russel, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis",
-        "Review"
-      ],
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43122971/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43120680",
-      "title": "Critical Illness Polyneuropathy and Critical Illness Myopathy-a Narrative Review.",
-      "abstract": "Critical illness polyneuropathy (CIP) and critical illness myopathy (CIM) are distinct entities that are common causes of neuromuscular weakness acquired in the critical care setting. Both entities present with limb weakness and/or difficulty weaning off mechanical ventilation. CIP is characterized by generally length-dependent peripheral sensorimotor denervation, whereas CIM is characterized by muscle fiber atrophy with thick filament myosin loss. Sound understanding of the clinical presentation of these disease entities, and associated risk factors, is paramount in making a correct and timely diagnosis. Diagnostic tools include electrodiagnostic studies (nerve conduction studies and electromyography) and, in some cases, muscle biopsy. Supportive care and risk factor modification are the mainstay of treatment. Emerging experimental therapies have shown promising results in preclinical models and may offer future targeted treatment options for CIM.",
-      "source": "Journal of clinical neuromuscular disease",
-      "authors": "Weiss Emery, Morren John",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43120680/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43119415",
-      "title": "[Expert consensus on clinical trials of adult acute respiratory distress syndrome (2026 edition)].",
-      "abstract": "Acute Respiratory Distress Syndrome (ARDS) is characterized by high heterogeneity, posing substantial challenges to clinical trials and leading to a high failure rate in drug development. The release of the 2023 New Global Definition of ARDS and the 2025 revised European Medicines Agency (EMA) guideline on clinical investigation of medicinal products for the treatment of ARDS has driven the design of ARDS clinical trials from conventional standardized approaches toward precision medicine strategies. To formulate localized scientific guidance for ARDS clinical trials and enhance the development efficiency and success rate of ARDS-targeted drugs, this consensus was developed by the Respiratory and Critical Care Group of Chinese Thoracic Society, and Chinese Medical Association, the Critical Care Working Committee of Chinese Association of Chest Physicians. The consensus development complied with international registration standards for practice guidelines, involving systematic database searches. Evidence quality was assessed using the 2011 Oxford Centre for Evidence-Based Medicine (OCEBM) criteria, and recommendations were formulated via a modified Delphi process. This consensus addr",
-      "source": "Zhonghua yi xue za zhi",
-      "authors": "",
-      "pub_types": [
-        "Journal Article",
-        "Consensus Statement",
-        "English Abstract"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119415/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43116466",
-      "title": "Therapeutic Plasma Exchange in Septic Shock: Biologic Rationale, Clinical Signals, and a Precision-use Framework.",
-      "abstract": "Septic shock is a severe subset of sepsis characterized by profound circulatory, cellular, and metabolic abnormalities and a high risk of death. Its pathobiology extends beyond infection itself and involves convergent disturbances in inflammation, endothelial integrity, coagulation, microcirculatory perfusion, and immune homeostasis. Although antimicrobial therapy, hemodynamic resuscitation, vasopressor use, and organ support have improved, current treatment remains largely supportive and lacks a consistently effective direct intervention targeting these processes. Therapeutic plasma exchange (TPE) is of interest because it may remove abnormal circulating components and, when plasma is used as replacement fluid, replenish depleted protective factors. Review Content: This narrative review summarizes the biologic rationale for therapeutic plasma exchange (TPE) in septic shock, examines patient heterogeneity and technique-related variables, reviews adult and pediatric evidence in contemporary literature, and discusses why early physiologic signals have not translated into consistent benefit in patient-important outcomes. Available studies suggest early hemodynamic and biomarker effect",
-      "source": "Journal of intensive care medicine",
-      "authors": "Tang Shuo, Song Chao, Gao Ya, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116466/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43116457",
-      "title": "Mesenchymal Stem Cells in the Intensive Care Unit: From Experimental Research to Clinical Application.",
-      "abstract": "BackgroundCritically ill patients in the Intensive Care Unit (ICU) frequently develop complex syndromes with dysregulated inflammation, immune dysfunction, endothelial injury, and high risk of multi-organ failure and mortality. Despite advances in supportive care, outcomes in sepsis, acute respiratory distress syndrome (ARDS), traumatic brain injury, acute kidney injury, and stroke remain suboptimal. Mesenchymal stem cells (MSCs) are being investigated as a potential therapeutic adjunct because of their immunomodulatory, anti-inflammatory, cytoprotective, and tissue-repair properties.MethodsThis review synthesizes preclinical and early-phase clinical evidence on MSC-based therapies in critical illness. We focus on mechanisms of action, including paracrine signaling, immunomodulation, endothelial and epithelial barrier stabilization, antimicrobial host defense, and tissue repair. Key sources of heterogeneity-cell source, manufacturing, dosing, timing, administration route, and host microenvironment-are evaluated.ResultsPreclinical studies demonstrate that MSCs attenuate excessive inflammation, modulate innate and adaptive immunity, preserve vascular integrity, and promote recovery a",
-      "source": "Journal of intensive care medicine",
-      "authors": "Schizodimos Theodoros, Soulountsi Vasiliki",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116457/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43116455",
-      "title": "The Sepsis Spectrum: A Trajectory-Based Framework Integrating Established and Emerging Constructs.",
-      "abstract": "BackgroundEstablished sepsis and septic shock definitions support recognition and research but incompletely describe individual clinical trajectories. Proposed pre-sepsis concepts and recent consensus criteria for refractory septic shock extend this discussion, although their evidentiary foundations differ.ObjectiveTo propose a trajectory-based framework for adults that integrates established definitions and emerging constructs while preserving diagnostic standards, documenting uncertainty, and linking serial reassessment to clinical decisions.FrameworkThis conceptual synthesis organizes infection without identified acute organ dysfunction, a proposed pre-sepsis warning qualifier, sepsis, septic shock, and refractory septic shock within a nested clinical structure. It distinguishes established operational criteria from unvalidated warning features and identifies infection with sub-threshold acute organ dysfunction as an uncertainty descriptor. During recovery, current findings are interpreted alongside the established diagnosis and preceding course. Six interacting biological and therapeutic domains help interpret change without assigning fixed mechanisms to clinical categories. Re",
-      "source": "Journal of intensive care medicine",
-      "authors": "Sanchez-Escalante Carlos",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116455/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43114891",
-      "title": "Healthcare professionals' experiences of compassionate extubation in pediatrics: Systematic review of qualitative studies.",
-      "abstract": "To systematically synthesize qualitative evidence on healthcare professionals' experiences of compassionate extubation (CE) in pediatric patients, exploring emotional, ethical, and practical dimensions. A systematic search of PubMed, CINAHL, PsycINFO, Scopus, Web of Science, ProQuest Dissertations and Theses Global, and Google Scholar was conducted in June 2025, following the JBI Manual for Evidence Synthesis. Qualitative studies from 2015 onward that examined healthcare professionals' experiences of withdrawing mechanical ventilation in pediatric palliative care were included. Methods followed PRISMA guidelines. Study quality was appraised using Critical Appraisal Skills Programme, Mixed Methods Appraisal Tool, and JBI tools, and data were analyzed thematically using Braun and Clarke's framework. Eleven studies involving 571 healthcare professionals across neonatal and pediatric intensive care, palliative care, transport, and community settings in 5 countries were included. Four themes emerged: teamwork, relational connection, acts of extraordinary care, and shared learning, forming the central construct: \"It won't ever be easy, but we will always learn with each other and find wa",
-      "source": "Palliative & supportive care",
-      "authors": "Queiroz de Araujo Milly, De Almeida Krauser Isabella, Sutherland-Oakes Janet, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2026 Dec 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43114891/",
       "category": "Guideline / Consensus",
       "highlighted": false
     },
@@ -1261,42 +1168,6 @@
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
       "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08681_2",
-      "title": "Time to move beyond a fixed haemoglobin threshold for RBC transfusion along ICU stay in non-bleeding critically patients? Comments on the TRANSPORT trial",
-      "abstract": "",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 02",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08681-2",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08687_w",
-      "title": "West Nile neuroinvasive disease in the ICU: more than encephalitis",
-      "abstract": "",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 02",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08687-w",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08642_9",
-      "title": "European ICU data space—a federated, living and scalable European ICU ecosystem",
-      "abstract": "",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 01",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08642-9",
-      "category": "Research Article",
       "highlighted": false
     }
   ]
