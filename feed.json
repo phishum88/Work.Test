@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-06T14:52:48.876210+00:00",
-  "count": 79,
+  "generated": "2026-12-07T17:52:45.229941+00:00",
+  "count": 92,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -37,6 +37,20 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43038589",
+      "title": "Automated extraction of seizures and ictal-interictal continuum patterns from EEG reports to enable large-scale neurophysiology and neurocritical care research.",
+      "abstract": "Critical clinical information in EEG reports is often locked in free text, limiting large-scale research. This work develops and validates an automated, cross-institutional pipeline to extract seizures, rhythmic patterns, and ictal-interictal continuum features for population-level neurophysiology studies. We developed a five-stage hybrid pipeline comprising: (1) text normalization, (2) rule-based pattern filtering to focus the analysis on relevant report segments, (3) segment-focused prompt generation, (4) large language model (LLM) inference for structured attribute extraction, and (5) post-processing. This hybrid design combines the consistency of rule-based screening with the flexibility of LLM-based extraction from variable free-text EEG reports. The pipeline was applied to 156,582 EEG reports from three health systems (two adult, one pediatric). Performance was evaluated using a balanced set of 1,500 expert-reviewed samples, which extracted seizure presence, count, burden, and timing, as well as the frequency and prevalence of periodic and rhythmic patterns. Patterns included lateralized periodic discharges (LPD), generalized periodic discharges (GPD), and generalized/lateral",
+      "source": "International journal of medical informatics",
+      "authors": "Sartipi Shadi, Godfrey Deena S, Tauțan Alexandra-Maria, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43038589/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43025921",
       "title": "Rehabilitation in the Intensive Care Unit: Preparing Physical Medicine and Rehabilitation Professionals to Support Biopsychosocial Well-Being.",
       "abstract": "With medical advances, more critically ill patients survive and often experience new or worsening physical, cognitive, and/or mental health sequelae. The intensive care unit involves interdisciplinary survival-focused care, and its biopsychosocial impact is profound and long-lasting. In this article, we have highlighted the World Health Organization's International Classification of Functioning as a person-centered, holistic, and contextually grounded framework for early rehabilitation specifically for critical care survivorship. The goal of this article is to elucidate the key role of physical medicine and rehabilitation professionals in enhancing the recovery trajectory of critical illness survivors within a transdiagnostic, interdisciplinary framework.",
@@ -49,6 +63,65 @@
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025921/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42994283",
+      "title": "Temporal regularization of a dynamic graph network for ordinal prediction of discharge disposition after ischemic stroke in intensive care.",
+      "abstract": "Early identification of poor outcome after acute ischemic stroke is difficult. Electronic health record models often discard the physiological trajectory; whether a biological prior improves prediction is unclear. We studied 5,101 MIMIC-IV admissions with cerebral infarction, ICD-10 I63; 2,874 had a usable intensive care time series, a mapped outcome and static features at a 24 h landmark. The outcome was discharge disposition on a six-level scale, every predictor restricted to the first 24 h. A dynamic graph recurrent network applied a monotone-progress, bounded-drift penalty to its trajectory score, tested against a matched generic smoothness penalty and two negative controls under patient-grouped cross-validation. At the 24 h landmark the gradient-boosted model with time-series summaries reached a macro-AUC of 0.743, 95% CI 0.733 to 0.753. The nested stacking ensemble reached 0.750, 0.739 to 0.760, a difference compatible with zero; it was not transported externally. Reversing or time-permuting the penalty, or substituting a smoothness penalty, left the macro-AUC within 0.002; no pathway information enters the loss. The transported gradient-boosted model reached 0.809 in eICU-CR",
+      "source": "International journal of medical informatics",
+      "authors": "Wang Luning, Wang Zhipeng, Wang Changsong, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994283/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43134137",
+      "title": "VR-Based Art-Making Intervention for Delirium Symptoms and Psychological Recovery in Coronary Intensive Care Patients: A Randomized Controlled Trial.",
+      "abstract": "Patients in intensive care units frequently experience delirium, psychological distress and spiritual challenges that impair recovery. Although virtual reality (VR) interventions show psychological benefits, evidence on VR-based art-making interventions in critically ill patients remains limited. To evaluate the effects of a VR-based art-making intervention on delirium symptoms, anxiety, state anger, mental and spiritual recovery and physiological parameters in patients admitted to a coronary intensive care unit. This prospective, parallel-group randomized controlled trial randomly allocated coronary intensive care patients to a VR-based art-making intervention group or a routine care control group. The intervention group completed three immersive VR art-making sessions alongside standard care. Outcomes were assessed with the Nursing Delirium Screening Scale (Nu-DESC), State Anger Scale, Integrated Anxiety Stress Scale and Mini Service User Recovery Evaluation Scale (Mini-SeRvE), plus physiological measurements. Anxiety/stress, state anger, delirium and mental and spiritual recovery were the registered primary outcomes, analysed with Holm correction for multiplicity. Between-group ",
+      "source": "Nursing in critical care",
+      "authors": "Çevik Seher, Özden Gürkan, Ceviz Ahmet, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134137/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43133595",
+      "title": "Navigating Critical Illness and Recovery: Experiences of Former ICU Patients, Family Members and Healthcare Professionals.",
+      "abstract": "Critical illness may result in persistent physical, psychological, cognitive, social and existential challenges that begin during intensive care and continue throughout recovery. Although research has examined experiences of critical illness and recovery, patients, family members and healthcare professionals are often studied separately, limiting understanding of experiences across the trajectory of critical illness and recovery from multiple stakeholder perspectives. To explore experiences of critical illness and recovery across the trajectory from the ICU stay through subsequent hospital care and into everyday life at home, drawing on the perspectives of former ICU patients, family members and ICU healthcare professionals. Secondary qualitative analysis of semi-structured interview data collected to inform development of a core outcome set for adult ICU patients. Data were analysed using the Framework Method. Eighty-two interviews were conducted with former ICU patients (n = 27), family members (n = 25) and ICU healthcare professionals (n = 30) in Denmark. Participants described critical illness and recovery as a prolonged and multidimensional process characterised by interconnec",
+      "source": "Nursing in critical care",
+      "authors": "Holm Anna, Kjær Maj-Brit Nørregaard, Bruun Camilla Rahbek Lysholm, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133595/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43133154",
+      "title": "Human Responses to Critical Illness in Intensive Care: A Qualitative Systematic Review.",
+      "abstract": "Intensive care unit admission can profoundly disrupt patients' lives during and after critical illness. Although post-intensive care outcomes are increasingly recognised, less attention has been given to human responses as a nursing-sensitive phenomenon that may inform holistic, person-centred care. To synthesise the best available qualitative evidence on human responses among adult patients with critical illness requiring admission to an intensive care unit, identify factors shaping these responses and explore implications for nursing care. A qualitative systematic review was conducted according to the Joanna Briggs Institute methodology for systematic reviews of qualitative evidence. Eight databases were searched to identify qualitative studies addressing human responses among adult patients requiring intensive care unit admission. Methodological quality was assessed using the Joanna Briggs Institute Critical Appraisal Checklist for Qualitative Research. Findings were synthesised using meta-aggregation, and confidence in the synthesised findings was assessed using the ConQual approach. Fifteen qualitative studies were included. Thirty-five findings were extracted, grouped into ni",
+      "source": "Nursing in critical care",
+      "authors": "Veiga Cláudia Vales, Ferreira Amélia, Figueiredo Amélia Simões",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133154/",
+      "category": "Systematic Review / Meta-Analysis",
       "highlighted": false
     },
     {
@@ -242,6 +315,22 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42945909",
+      "title": "Observational study for perioperative intensive care unit (OPICU): Planned and unplanned ICU admissions, follow-up, discharge, and outcomes.",
+      "abstract": "Due to limited resources, identifying high-risk surgical patients who derive clinical benefit from Intensive Care Unit (ICU) admission is essential. Our primary aim was to characterize resource allocation and evaluate the true clinical benefit of ICU admissions using modified Wang criteria. Secondary aim is to identify independent risk factors for ICU admission; validate clinical scoring systems; and compare inter-group outcomes, including Clavien-Dindo complication rates, lengths of stay, and mortality. This multicenter, prospective, observational study was conducted across 75 ICUs. Adult inpatient surgery cases were categorized into four groups: planned admission (PAG), unplanned admission (UPAG), planned but not admitted (PBNAG), and emergent admission (EAG). Data included preoperative/intraoperative/postoperative(ICU) variables, modified Wang criteria, and mortality rates (ICU, hospital, 30/90-day). Of 55,963 preoperatively evaluated patients, 2764 (4.9%) were planned for ICU admission; 804/2764 patients could not be admitted because of limited ICU beds, remaining of 1960 patients with a planned ICU admission, 411/1960 did not require postoperative ICU care forming the PBNAG (1",
+      "source": "Journal of clinical anesthesia",
+      "authors": "Şentürk Evren, Çakar Nahit, Özcan Perihan Ergin, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Observational Study",
+        "Multicenter Study"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42945909/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42944582",
       "title": "Discussing Future Treatment and Care in the ICU: Perspectives From Patients.",
       "abstract": "Treatment in the intensive care unit (ICU) is usually predicated on curative treatment, but continuing all available treatment options may not always be beneficial for the patient or in line with their wishes. However, patients admitted to the ICU are often assessed as incapable of making decisions regarding their care; hence conversations about wishes for treatment are postponed. This study aimed to investigate the experiences of patients who participated in a conversation concerning treatment and care following ICU discharge based on the Danish version of the Recommended Summary Plan for Emergency Care and Treatment (ReSPECT) form. Semi-structured telephone interviews were conducted with patients who had a conversation about future treatment and care with an intensivist using the ReSPECT form during an ICU admission between November 2024 and July 2025. Relatives who participated in the conversation and were present during the interviews were asked to elaborate on their experiences of the conversation's timing and how they felt about participating in the conversation. Data was analysed using content analysis. Nineteen patients were included in the study, of whom 15 patients (83%) ",
@@ -285,89 +374,16 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42849084",
-      "title": "Metabolic dysfunction in chronic critical illness: mechanisms, clinical consequences and therapeutic perspectives.",
-      "abstract": "Advances in intensive care have improved survival from acute critical illness, leading to a growing population of patients with chronic critical illness (CCI), many of whom require prolonged organ support. This condition is associated with persistent catabolism, inflammation, and poor long-term outcomes. Understanding the metabolic alterations underlying this failure to recover may help identify targets for monitoring and intervention. This review synthesizes current clinical and translational evidence on metabolic dysregulation in CCI and discusses its implications for monitoring, nutritional strategies, and therapeutic interventions. We performed a narrative review informed by a structured search of PubMed/MEDLINE followed by manual reference screening. Preclinical, translational and clinical studies addressing energy metabolism, mitochondrial function, autophagy, ketone metabolism, inflammation and recovery trajectories in critical illness were qualitatively synthesized. Available evidence suggests that patients with CCI exhibit persistent metabolic inflexibility, impaired transition from catabolism to anabolism, mitochondrial dysfunction, altered autophagy, and disturbances in ",
-      "source": "Nutrition (Burbank, Los Angeles County, Calif.)",
-      "authors": "Castro Sílvia, Granja Cristina, Dionne Joanna C, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42849084/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42828912",
-      "title": "How are researchers using MIMIC? A sampling-based methods review.",
-      "abstract": "The Medical Information Mart for Intensive Care (MIMIC) database is a widely used open data resource in critical care research. Its accessibility has led to large numbers of research studies being published; however, design and analysis decisions made by individual studies may vary, affecting comparability and reproducibility. We conducted a sampling-based methods review of research that analysed the MIMIC database. Studies published between 2015 and 2025 were eligible for inclusion in the sampling frame. A random sample of 100 eligible studies was identified through the OpenAlex bibliographic database; data were collected using a structured extraction framework. Information was extracted on study aims, cohort definitions, exclusion criteria, outcome specification, handling of missing data, and analytical methods. The review focused on how key design and analytical decisions were reported and justified in the random sample. Studies reported findings from general ICU and specific clinical populations; the study population could not be determined for 32 of the 100 studies. Sixty studies addressed predictive research questions, but only one predictive study reporting external validati",
-      "source": "International journal of medical informatics",
-      "authors": "Kenarangi Tayyebeh, Barnett Adrian, Suen Jacky Yung, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42828912/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42378988",
-      "title": "Analysis of work system components in interprofessional communication to determine shock etiology.",
-      "abstract": "In critical care settings, lack of agreement among clinicians on shock etiology is associated with higher mortality. Effective interprofessional communication may facilitate agreement on etiology and reduce mortality. This study sought to understand the interaction of work system components (people, environments, tools, tasks) in interprofessional communication to determine shock etiology. We interviewed 28 physicians, advanced practice providers, nurses, and pharmacists at three United States hospitals using a Critical Incident Technique. Analysis was guided by the Systems Engineering Initiative for Patient Safety model. The principal finding was that clinicians worked across fragmented physical, socio-organizational, and digital environments to balance the urgency to treat shock with intermediate steps to reduce diagnostic uncertainty. The results suggest that future research should acknowledge the benefits of productive disagreement among clinicians and develop supports that promote synchronous communication by bridging physical and socio-organizational fragmentation, compiling and systematizing relevant clinical information, and generating shared awareness among clinicians.",
-      "source": "Applied ergonomics",
-      "authors": "Cong Lixuan, Abahuje Egide, Slocum John D, et al.",
+      "id": "pmid_43145890",
+      "title": "Gestational age, fetal Doppler and neonatal morbidity in early- and late-onset Delphi-defined fetal growth restriction.",
+      "abstract": "Fetal growth restriction (FGR) is associated with increased neonatal morbidity and perinatal mortality. This study evaluated the associations of gestational age (GA) at birth, fetal Doppler abnormalities, and early- versus late-onset FGR with neonatal outcomes in pregnancies complicated by Delphi-defined FGR. This retrospective cohort included 169 neonates from FGR pregnancies delivered at a tertiary university hospital (2018-2023): 97 with early-onset (diagnosed < 32 weeks) and 72 with late-onset FGR (≥ 32 weeks). Logistic regression models were used for composite adverse perinatal outcome (CAPO) and respiratory morbidity, and multiple linear regression of log-transformed values was used for neonatal intensive care unit (NICU) length of stay. Models included GA at birth, Doppler status, FGR onset, and their interaction. CAPO occurred in 68.0% of neonates. After adjustment, each additional week of GA at birth was associated with lower odds of CAPO (OR 0.24; 95% CI 0.13-0.39) and respiratory morbidity (OR 0.44; 95% CI 0.32-0.57), and with shorter NICU stay (exp( In this cohort, GA at birth was the factor most consistently associated with neonatal outcomes, while the association betw",
+      "source": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+      "authors": "Araújo Caroliny Carla Duarte de, Zamarian Ana Cristina Perez, Mazzola Jaqueline Brandão, et al.",
       "pub_types": [
         "Journal Article"
       ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42378988/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42076833",
-      "title": "Management of Suspected Heparin Resistance Among Patients in the Cardiac Intensive Care Setting.",
-      "abstract": "Heparin resistance (HR) poses the risk for significant complications, as subtherapeutic anticoagulation may lead to thrombotic events; however, there remains a lack of guidance on standardized management strategies in cardiac intensive care unit (CICU) patients and those with mechanical circulatory support (MCS) devices. The purpose of this study is to describe current management strategies for patients with suspected HR and provide insights into its definition among critically ill cardiac patients. This retrospective study evaluated intensive care unit (ICU) patients receiving greater than or equal to 25 units/kg/h of unfractionated heparin (UFH) that failed to achieve 2 consecutive therapeutic activated partial thromboplastin time (aPTT) values. The primary outcome was incidence of patients transitioned to a direct thrombin inhibitor (DTI). Secondary outcomes included major bleeding, thrombosis, and antithrombin III supplementation. A subgroup analysis compared anticoagulation characteristics by agent (UFH vs. DTI), including anticoagulant infusion volume, and time to goal aPTT. Of 76 patients receiving titratable UFH, 62 (81.6%) met inclusion criteria. Transition to a DTI occurr",
-      "source": "The Annals of pharmacotherapy",
-      "authors": "Tam Anna E, Donahue Kevin R, Abdulla Aliya, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42076833/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42487353",
-      "title": "Training of trainers on medical education reforms: a prospective multicenter French survey among intensivists.",
-      "abstract": "The recent reform of the second cycle of medical education in France introduced competency-based medical education (CBME) with the incorporation of several pedagogical modalities into undergraduate training and assessment, including objective structured clinical examinations (OSCEs), simulation-based teaching (SBT), and clinical reasoning (CR) instruction throughout the academic year. While these tools are central to preparing competent practitioners, their effective implementation depends on adequately trained educators. We hypothesized that training would be insufficient, notably in the recently introduced pedagogical modalities. We conducted a national, cross-sectional survey (June-September 2023) to assess the level and adequacy of training of board-certified physicians practicing in critical care and involved in undergraduate teaching. An anonymous online questionnaire collected demographic data, teaching frequency, training characteristics, perceived adequacy and usefulness of training, preparedness, and barriers. The responses were analyzed descriptively and comparatively. Among the 151 eligible respondents (72% male, median age 41 years, 70% working in teaching hospitals, a",
-      "source": "Medical education online",
-      "authors": "Hermann Bertrand, Truchot Jennifer, Cariou Alain, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Multicenter Study"
-      ],
-      "date": "2026 Dec 31",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42487353/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_41864830",
-      "title": "Beyond the ICU: family resilience and emotional turmoil after intensive care - a qualitative study.",
-      "abstract": "During the COVID-19 pandemic, visitation restrictions in ICUs intensified psychological distress among family members, yet the long-term impact of psychosocial support on family resilience remains poorly understood. To evaluate the experiences of family members during the COVID-19 pandemic, focusing on interactions with healthcare professionals and well-being 18th months after hospitalisation. A qualitative descriptive study using semi-structured interviews with 14 families of patients admitted to the ICU in spring 2020.Data were analysed using inductive content analysis. Experiences were shaped by caring interactions with healthcare professionals, emotional disruption, and reliance on family support. Clear information and psychosocial support fostered trust but were also associated with stress and feelings of isolation. The experience caused profound emotional distress, with family members reporting lasting anxiety, while others described gratitude and personal growth. Support from Family were central to coping, although the responsibility as the primary contact person could increase emotional burden. Families experienced significant psychological distress and long-lasting effects",
-      "source": "International journal of qualitative studies on health and well-being",
-      "authors": "Lönnkvist Jenny, Lundberg Tina, Åkerman Eva, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Dec 31",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/41864830/",
+      "date": "2027 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145890/",
       "category": "Research Article",
       "highlighted": false
     },
@@ -387,6 +403,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43050769",
+      "title": "Identifying sepsis treatment response subtypes and personalized bundles via causal machine learning.",
+      "abstract": "To identify sepsis treatment response subtypes and derive personalized bundles using causal machine learning (CML). We conducted a retrospective multicenter study using the ICU-HAI registry from West China Hospital and the MIMIC-IV 3.0 database from the United States. Patients with sepsis in the ICU-HAI were assigned to development and internal validation cohorts. In the development cohort, CML algorithms were applied to estimate individual treatment effects (ITE)s of candidate interventions, and the optimal model was selected based on the adjusted Qini statistic. We then identified treatment response subtypes using latent profile analysis of ITEs and derived subtype-specific personalized bundles using LASSO regression. The stability of treatment response subtypes and the effectiveness of the personalized bundles were first evaluated in the internal validation cohort. A LightGBM-based model was developed for subtype prediction and deployed as an online tool which were then applied to the MIMIC cohort for external validation, and bundle effectiveness was further assessed for generalizability. Among 39,586 sepsis patients from ICU-HAI, three treatment response subtypes were identifie",
+      "source": "International journal of medical informatics",
+      "authors": "Wang Zichen, Shen Han, Sheng Hongyu, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43050769/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43044613",
       "title": "Burn Management in Disasters.",
       "abstract": "Burn disasters are uncommon but uniquely resource-intensive mass casualty events, requiring prolonged multidisciplinary care that can rapidly exhaust the limited number of verified burn centers and beds. This article reviews the epidemiology and injury patterns of burn disasters, burn-specific triage and transport principles, and system-level planning built on regional burn networks. It examines the American Burn Association's role in center verification, regional response plans, and national burn bed capacity monitoring, alongside federal support mechanisms. Acute resuscitation, damage-control operative strategies, temporary wound coverage, workforce augmentation, and pediatric considerations are addressed, together with ethical decision-making, long-term recovery, and emerging technologies.",
@@ -399,6 +430,76 @@
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43044613/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42981924",
+      "title": "Trajectory-based inflammatory phenotyping in acute brain injury: Explainable mortality prediction and mediation analysis.",
+      "abstract": "Acute brain injury (ABI) is clinically heterogeneous in the ICU, and immune-inflammatory responses evolve rapidly; single-time-point indices may miss temporally patterned risk signals. Across NSICU, MIMIC-IV, and eICU, we modeled longitudinal phenotypes of the systemic inflammation response index (SIRI), aggregate index of systemic inflammation (AISI), and systemic immune-inflammation index (SII) using latent class growth modeling. Trajectory phenotypes were incorporated into an interpretable prediction pipeline, with model derivation and internal testing in NSICU and external validation in the pooled eICU-MIMIC-IV cohort. The cohort included 9,697 ABI patients (NSICU 5,332; eICU 3,695; MIMIC-IV 670). For each index, three phenotypes were identified: Low-Stable (LS), Mid-Dynamic (MD), and High-Plateau (HP). Relative to LS, weighted analyses showed higher mortality odds for SIRI MD (OR 1.43, 95% CI 1.20-1.70) and HP (OR 2.47, 2.07-2.95), and for HP phenotypes of AISI (OR 1.81, 1.52-2.14) and SII (OR 1.76, 1.48-2.09). Static baseline/mean tertiles attenuated after adjustment, whereas LS/MD/HP patterns preserved graded risk. In exploratory mediation analysis, the unadjusted proportion",
+      "source": "International journal of medical informatics",
+      "authors": "Wang Juan, Peng Zheng, Xu Man-Man, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981924/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42966059",
+      "title": "Vitamin D supplementation is associated with reduced requirement for mechanical ventilation in patients with pneumonia: a large-scale, propensity-score-matched retrospective cohort study from MIMIC-IV.",
+      "abstract": "Vitamin D plays an important role in host immune defense against infection. However, the potential prognostic benefit of vitamin D supplementation in patients with pneumonia remains unclear. This study aimed to investigate the association between vitamin D supplementation and clinical outcomes among patients with pneumonia. We conducted a retrospective cohort study using the Medical Information Mart for Intensive Care IV database. Patients with pneumonia were included and categorized into early vitamin D supplementation and non-supplementation groups. Baseline characteristics were balanced using propensity score matching. The primary outcome was the requirement for mechanical ventilation. Secondary outcomes included length of hospital stay, new ICU admission, in-hospital and 28-day mortality. Kaplan-Meier analysis and multivariable Cox proportional hazards regression were performed. A total of 13 092 eligible patients were included: 859 in the vitamin D supplementation group and 12 233 in the non-supplementation group. After PSM (n = 1716), early vitamin D supplementation was significantly associated with a lower requirement for mechanical ventilation (5.83% versus 9.56%, P = 0.004",
+      "source": "Nutrition (Burbank, Los Angeles County, Calif.)",
+      "authors": "Xiao Shengjie, Qin Mubing, Lu Xin, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42966059/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43145593",
+      "title": "Caregiver Narratives as Signals of System Reliability in the Paediatric Intensive Care Unit: A Secondary Reflexive Thematic Analysis.",
+      "abstract": "Caregiver experience in the paediatric intensive care unit (PICU) is commonly assessed through satisfaction surveys; however, narrative feedback is rarely analysed as experiential data capable of identifying system-level strengths and vulnerabilities. The Family Care Journal (FCJ) is a structured nursing intervention designed to enhance communication, transparency and partnership with families. To examine caregiver-reported experiences of communication and support in the PICU and identify actionable system-level targets for improving family-centred care through a secondary qualitative analysis of caregiver narratives following FCJ implementation. We conducted a secondary qualitative analysis of 172 caregiver narratives collected between 2016 and 2020 following implementation of the FCJ in a quaternary PICU. Narrative comments were obtained through Press Ganey free-text responses and REDCap. Data were analysed using inductive reflexive thematic analysis following Braun and Clarke's six-phase approach. Narratives were coded iteratively and organised into themes reflecting patterns in relational care, communication, coordination, environmental supports and operational system processes",
+      "source": "Nursing in critical care",
+      "authors": "Tcharmtchi Jennifer, Coss-Bu Jorge A, Tcharmtchi M Hossein",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145593/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43144874",
+      "title": "Development and Evaluation of a Standardized Specialized Epilepsy Nursing Training Programme for Neuro-ICU Nurses.",
+      "abstract": "Patients in the neurological intensive care unit (Neuro-ICU) have a high incidence of secondary seizures, with frontline nurses serving as the primary responders for emergency management. However, epilepsy-related training for Neuro-ICU nurses in China currently lacks a standardized and systematic framework, relying heavily on fragmented departmental mentoring. While the American Association of Neuroscience Nurses (AANN) Epilepsy and Seizure Care Professional Certification Program provides an internationally recognized educational framework, its direct applicability to Chinese clinical settings remains limited. Therefore, developing and evaluating a localized, standardized epilepsy nursing training programme for Neuro-ICU nurses is urgently needed. To develop a standardized specialized epilepsy nursing training programme for neurological intensive care unit (Neuro-ICU) nurses and to evaluate its effectiveness based on both nurses' specialized competencies and patients' clinical outcomes. Guided by the AANN epilepsy certification module framework, and integrated with the clinical pathways and nursing pain points in Chinese Neuro-ICUs, a three-dimensional training programme comprisin",
+      "source": "Nursing in critical care",
+      "authors": "Li Xiuyue, Zhang Xiaolan",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144874/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43133612",
+      "title": "Beyond End-Of-Life Care: Exploring Neonatal Nurses' Challenges, Unmet Needs and Expectations for Neonatal Palliative Care: A Qualitative Study.",
+      "abstract": "Neonatal palliative care has evolved beyond end-of-life care toward an integrated, family-centred approach delivered throughout the illness trajectory. Despite increasing recognition of its importance, little is known about how neonatal intensive care nurses conceptualise neonatal palliative care and experience its implementation in everyday clinical practice. This study explored neonatal intensive care nurses' experiences, challenges, unmet needs and expectations regarding neonatal palliative care. A qualitative descriptive study was conducted with 14 experienced NICU nurses recruited through purposive sampling in Türkiye. Data were collected using semi-structured interviews between May and July 2026 and analysed using reflexive thematic analysis. Reporting followed the Consolidated Criteria for Reporting Qualitative Research. Ethical approval was obtained. Five themes were developed: (1) Reframing care beyond survival; (2) Negotiating benefit and burden; (3) Sustaining comfort and connection; (4) Caring within constraints; and (5) Making care sustainable. Nurses described early palliative care as compatible with ongoing treatment but reported emotional strain, gaps in preparation",
+      "source": "Nursing in critical care",
+      "authors": "Koyu Hazal Özdemir, Akkoyun Sevinc, Arslan Fatma Tas",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133612/",
+      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -556,95 +657,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43077616",
-      "title": "Exploration of Professional Competence and Moral Sensitivity in Critical Care Unit Nurses.",
-      "abstract": "Nursing competence is a key aspect of health care quality. This study aimed to explore the relationship between professional competence and moral sensitivity in nurses working in critical care units, utilizing a cross-sectional design. The study was conducted in 2018 and included nurses working in critical care units who met the inclusion criteria of having at least 1 year of experience in cardiac care units and holding a bachelor's degree. Data were collected through a demographic questionnaire, the Competency Inventory for Registered Nurses, and the Moral Sensitivity Questionnaire. The findings revealed a weak positive correlation between professional competence and moral sensitivity (r = 0.319, P = .002). Age, number of shifts, and type of hospital were also significantly correlated with nurses' professional competence and moral sensitivity. Given the direct correlation between professional competence and moral sensitivity, as well as the factors influencing these variables, it is recommended that nursing managers focus on developing programs to enhance them. Nurses should have a solid understanding of ethical principles. As professional competence and moral sensitivity are inte",
-      "source": "Critical care nursing quarterly",
-      "authors": "Ashrafi Zahra, Nobahar Monir, Raiesdana Nayereh, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077616/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43077612",
-      "title": "Impact of Acute Physiology and Chronic Health Evaluation (APACHE II) Scores on the Occurrence of a Hospital-Acquired Pressure Injury in ICU Patients: A Comparative Analytical Study.",
-      "abstract": "Pressure injuries represent a significant challenge for patients, healthcare professionals, and health systems. Their incidence serves as an indicator of quality of care in both primary and specialized care settings. To determine the association between Acute Physiology and Chronic Health Evaluation (APACHE II) scores and the development of hospital-acquired pressure injuries in ICU patients. A retrospective cohort study with comparative analysis was conducted. Critically ill patients admitted to a tertiary care hospital between July 2022 and January 2023 were categorized into two groups based on the presence or absence of pressure injuries. The Braden score was assessed for each patient, and APACHE II scores were stratified into four groups: group 1 (scores 31-40), group 2 (scores 21-30), group 3 (scores 11-20), and group 4 (scores 3-10). Pressure injuries occurred in 46% of patients. Patients with pressure injuries had a mean APACHE II score of 17.70 compared to 15.33 in patients without pressure injuries; however, this difference was not statistically significant. APACHE II scores were not significantly associated with pressure injury occurrence in this study population.",
-      "source": "Critical care nursing quarterly",
-      "authors": "Mahran Ghada Shalaby Khalaf, Mekawy Mimi M, Sayed Magdy Mohammed Mahdy, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Comparative Study"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077612/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43069608",
-      "title": "Usability and Feasibility of a Contactless Communication Support Application for Patients Undergoing Noninvasive Positive-Pressure Ventilation.",
-      "abstract": "To evaluate the usability and patient experience of a contactless communication support application for intensive care unit (ICU) patients receiving noninvasive positive-pressure ventilation (NPPV) and examine the feasibility of maintaining oxygenation during application use. In this prospective, single-group observational feasibility study, 27 conscious ICU patients receiving NPPV used a tablet-based contactless communication application for approximately 5 min. The application, developed using MediaPipe, enabled patients to select on-screen options through fingertip movements without removing the mask. After use, patients completed the User Experience Questionnaire (UEQ) and a satisfaction survey. Peripheral oxygen saturation (SpO UEQ scores were positive across all six domains. The overall satisfaction was favorable, with most patients reporting that the application facilitated communication and helped during NPPV. SpO As an exploratory and observational finding, app-assisted communication may help prevent decreases in SpO",
-      "source": "Japan journal of nursing science : JJNS",
-      "authors": "Ozaki Taro, Hayasaka Tatsuya, Sato Kazunori, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43069608/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43003547",
-      "title": "Culture and the Intensive Care Unit Team: Factors Driving Teamwork, Safety, Quality, and Well-Being.",
-      "abstract": "Intensive care unit (ICU) culture and teamwork strongly influence health care quality, patient safety, clinical outcomes, and clinician well-being. Culture shapes how multidisciplinary clinicians communicate, coordinate care, and adopt new practices. Persistent variability in ICU practices, including end-of-life care, sedation management, and mobility, often reflect differences in local culture and team dynamics. Emerging perspectives from complexity science, network science, and behavioral economics conceptualize the ICU as a complex adaptive human network in which collective behavior patterns emerge through repeated clinician interactions. Understanding ICUs through this lens may provide tools, processes, and strategies to improve health care delivery.",
-      "source": "Critical care clinics",
-      "authors": "Fuchita Mikita, McPeake Joanne, Mikkelsen Mark E",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003547/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43003544",
-      "title": "Administrative Harm and Workforce Strain Indicators.",
-      "abstract": "The way work is structured within health care, from work environments to workloads, shapes both the workforce experience as well as job performance. Administrative harm describes the downstream effects of upstream decisions on the design of work itself, impacting workforce well-being and performance, patient care and outcomes, and organizational outcomes. The article reviews current and emerging opportunities to harness digital signals readily available within the electronic health record (EHR), including EHR use metadata and related data sources, to measure, monitor, and predict how work design (job demands and resources) affects workforce, patient, and organizational outcomes.",
-      "source": "Critical care clinics",
-      "authors": "Leventhal Kara-Grace, Caudill Darren, Moss Marc, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003544/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43003542",
-      "title": "Intensive Care Unit Staffing Ratios: Evidence, Experience, Economics, and Execution.",
-      "abstract": "The clinician-to-patient ratio is a simple construct which can be useful in strategizing for intensive care unit (ICU) staffing. Evidence is limited and inconsistent, but overall suggests such ratios may impact patient outcomes, clinician experiences, and health system economics. Importantly, however, ICU clinicians function as part of an interprofessional team, and no single staffing metric can be considered in isolation. As such, no one-size-fits-all approach to clinician-to-patient ratios exists. Yet, typical ranges are now known and decisions to operate outside of these ranges should be done with care, at least until new evidence can better guide practice.",
-      "source": "Critical care clinics",
-      "authors": "Gershengorn Hayley B, Buckley Mitchell S, Costa Deena K, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43003542/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43068288",
       "title": "Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.",
       "abstract": "Critically ill adults frequently cannot consent to research because of sedation, delirium, shock or mechanical ventilation, yet safe intensive care depends on evidence generated in this population; several treatments once regarded as standard care proved harmful when finally tested in randomised trials. The ethical framework for enrolling adults who lack decision-making capacity is national-the National Health and Medical Research Council National Statement on Ethical Conduct in Human Research (2025), in effect since 23 June 2026-but legal authority for substitute consent is conferred by eight state and territory statutes that differ in terminology, in decision-maker hierarchies, in whether they address research at all, and whether they permit enrolment in an emergency. Mapping four representative study archetypes across all eight jurisdictions shows that the lawful basis for enrolling the same patient shifts with study design as much as with geography; differing statutory definitions, tribunal involvement and the transition to the 2025 National Statement produce material and avoidable inconsistency. Contemporary Australian intensive care trials show that practice has converged on ",
@@ -687,6 +699,36 @@
       "date": "2027 Jan 10",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42447972/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43144847",
+      "title": "Risk Factors for Microaspiration in Intubated Critically Ill Patients: A Scoping Review.",
+      "abstract": "Microaspiration frequently occurs in intubated critically ill patients and plays a major role in the pathogenesis of ventilator-associated pneumonia (VAP). It is essential to identify and manage risk factors of microaspiration; however, comprehensive evidence is lacking. This study aimed to map the risk factors of microaspiration for individuals undergoing mechanical ventilation in the intensive care unit (ICU). We searched six databases, including PubMed, Web of Science, CINAHL, Ovid Medline, EMBASE and Cochrane Library from inception to 11 October 2025, and updated on 10 August 2026. Two reviewers independently screened studies and extracted data using a standardised form. Findings were synthesised narratively, distinguishing biomarker- or tracer-based assessments of microaspiration from related clinical outcomes. This review adhered to the Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) guideline. Eighteen studies identified 17 factors or intervention-related items across five categories: device-related, patient-related, care-related, medication-related and procedure-related. Studies assessing microaspiration reported",
+      "source": "Nursing in critical care",
+      "authors": "Wu Ying, Zhang Huafang, Wu Siyuan, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144847/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43144843",
+      "title": "Oral Care Protocols for Mechanically Ventilated Stroke Patients: A Systematic Review and Network Meta-Analysis.",
+      "abstract": "Oral-care protocols for mechanically ventilated patients with stroke vary, and their effects on ventilator-associated pneumonia (VAP) are uncertain. To compare oral-care strategies and oral-care-containing bundles in mechanically ventilated adults with stroke. We searched seven international and Chinese databases to 31 July 2026. Studies reporting random allocation were classified as usual care (UC), antiseptic-dominant oral care (AOC), enhanced oral care (EOC) or oral-care-containing bundles (OCB). Study-defined VAP was synthesised using frequentist random-effects network meta-analysis; risk of bias and confidence were evaluated using RoB 2 and CINeMA. Eight reports represented seven analytic study units involving 673 participants; 5 units involving 393 participants and 74 reported VAP cases formed the primary network. Relative to UC, risk ratios (95% confidence intervals) were 0.73 (0.23-2.36) for AOC, 0.27 (0.08-0.88) for EOC, and 0.39 (0.22-0.67) for OCB. EOC was supported by one direct study and OCB by three. All comparisons between active interventions were indirect. The OCB prediction interval (0.12-1.30) crossed the null, and confidence in all VAP comparisons was very low. ",
+      "source": "Nursing in critical care",
+      "authors": "Ge Jie Rong, Gao Jing Yi, Cai Jing Yan, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144843/",
+      "category": "Systematic Review / Meta-Analysis",
       "highlighted": false
     },
     {
@@ -767,6 +809,22 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42896736",
+      "title": "Assessment of endothelial glycocalyx degradation in sepsis using direct visualization with sublingual microscopy.",
+      "abstract": "The endothelial glycocalyx plays a crucial role in the pathophysiology of sepsis, but assessment of glycocalyx injury in clinical settings remains challenging. Perfused boundary region (PBR) is derived from sublingual intravital video microscopy and has been studied as a surrogate of endothelial glycocalyx barrier function. The goal of this study was to determine whether PBR is associated with circulating heparan sulfate (a biochemical marker of glycocalyx degradation), sepsis status, in-hospital mortality, and intravenous (IV) fluid administration. This was an ancillary study to the randomized clinical trial Protocol-Based Care for Early Septic Shock (ProCESS). The patients were enrolled from six hospitals and controls from two hospitals. Subjects underwent sublingual microscopy. We assessed the association between PBR and heparan sulfate levels. We also compared the baseline PBR between sepsis and non-infected controls, and between the survivors and non-survivors. Lastly, the association between IV fluid administration and PBR was assessed using a linear mixed-effects model. A total of 193 subjects were included: 144 had septic shock and the in-hospital mortality rate was 12.5%. ",
+      "source": "Microvascular research",
+      "authors": "Lee John H, Oshima Kaori, Massey Michael J, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42896736/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42854592",
       "title": "Herpesvirus reactivation in critical illness: Pathogenesis, clinical consequences, and diagnostic challenges.",
       "abstract": "Human herpesviruses (HHV) remain latent after primary infection and may reactivate during critical illness. HHV reactivation has been associated with adverse clinical outcomes, yet its pathogenic significance and optimal management remain unclear. This review summarizes the dysregulated immune mechanisms and risk factors for HHV reactivation in critical illness, treatment options, outcomes, current diagnostic challenges, and emerging precision medicine approaches. Critical illness induces profound immune dysregulation characterized by an initial hyperinflammatory response followed by immunosuppression, T-cell exhaustion, impaired natural killer cell function, and disrupted antiviral surveillance. These changes facilitate reactivation of latent HHV, including herpes simplex virus type 1 (HSV-1), cytomegalovirus (CMV), Epstein-Barr virus (EBV), and human herpesvirus 6 (HHV-6). HSV and CMV reactivation in mechanically ventilated and septic patients have been associated with prolonged mechanical ventilation, longer intensive care unit (ICU) stay, secondary infections, and increased mortality. However, the distinction between clinically significant disease from asymptomatic reactivation",
@@ -782,6 +840,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42455146",
+      "title": "Novel extracorporeal therapies in children.",
+      "abstract": "In recent years, extracorporeal therapies have expanded beyond their traditional role in acute kidney injury (AKI), providing new possibilities for extracorporeal blood purification, immunomodulation, and organ support in critically ill children. Novel systems such as CytoSorb® and oXiris® enable extracorporeal removal of inflammatory mediators and cytokines, whereas Toraymyxin® and Seraph® target endotoxins and pathogen-associated molecules. The Selective Cytopheretic Device for Pediatrics (SCD-PED) provides immunomodulatory therapy through leukocyte modulation. These technologies are increasingly used in septic shock, cytokine storm syndromes, liver failure, intoxications, and rhabdomyolysis. Additionally, pediatric-oriented platforms such as the Newcastle Infant Dialysis Ultrafiltration System (NIDUS) address technical limitations of CKRT in neonates and low-body-weight children by minimizing extracorporeal circuit volume, whereas extracorporeal carbon dioxide removal (ECCO₂R) expands the role of extracorporeal circuits by providing respiratory support in selected cases of severe hypercapnic respiratory failure. However, pediatric evidence remains limited and is largely derived ",
+      "source": "Pediatric nephrology (Berlin, Germany)",
+      "authors": "Skoczyński Krzysztof, Koziej Jan, Obrycki Łukasz",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42455146/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42319438",
       "title": "Hemoadsorption in acute pediatric carbamazepine intoxication: a case report and systematic review of extracorporeal therapies.",
       "abstract": "Severe carbamazepine intoxication in children may cause coma, seizures, respiratory failure, and hemodynamic instability. When gastrointestinal decontamination and supportive care are insufficient, extracorporeal blood purification may be considered to enhance drug elimination. Hemoadsorption has recently emerged as a potential option, but pediatric evidence remains very limited. To report the first pediatric case successfully managed with hemoadsorption and to systematically review extracorporeal removal strategies in pediatric carbamazepine intoxication. CINAHL, Cochrane Library, Embase, MEDLINE via PubMed, Scopus, Web of Science, ClinicalTrials.gov, and reference lists of eligible articles were searched through April 6, 2025. Articles reporting pediatric patients (≤ 18 years) with acute carbamazepine intoxication who were treated with extracorporeal blood purification techniques were included. Eligible studies were randomized controlled trials, observational studies, case series, and case reports. Reports without extractable individual patient data were excluded. Twenty studies provided individual data for 27 children (16 months-18 years) treated with charcoal hemoperfusion, hem",
@@ -789,11 +862,28 @@
       "authors": "Visentin Davide, Longo Germana, Tessari Anna, et al.",
       "pub_types": [
         "Journal Article",
+        "Systematic Review",
+        "Case Reports",
         "Review"
       ],
       "date": "2027 Jan",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42319438/",
       "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_40697038",
+      "title": "Integration of Respiratory Care Experts and Emerging Technologies in Critical Care Simulation.",
+      "abstract": "Respiratory Therapists (RTs) are indispensable members of the critical care team, yet their participation in the design and facilitation simulation-based training (SBT) remains significantly underrepresented. SBT provides healthcare professionals a risk-free environment to develop and maintain clinical and team skills, prepare for uncommon, high-risk scenarios and receive real-time feedback. This review examines critical contributions of RTs, encompassing their expertise in invasive procedures, mechanical ventilation management, and the burgeoning role of Advanced Practice Respiratory Therapists (APRTs). We explore the professional evolution of critical care and the parallel advancements in simulation technology, creating opportunities to enhance the training of all healthcare professionals. RTs possess unique clinical and technical skills ideally suited for the design and facilitation of critical care simulations. Their inclusion offers a powerful means to improve team training and patient outcomes. Integrating RTs into simulation programs has proven challenging. Resource limitations and staffing constraints require a multifaceted solution including dedicated full-time equivalents",
+      "source": "Journal of intensive care medicine",
+      "authors": "Rausen Michelle S, Holst Stephanie J, Davis Samantha P",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40697038/",
+      "category": "Review",
       "highlighted": false
     },
     {
@@ -827,6 +917,37 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43144860",
+      "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
+      "abstract": "Community-acquired pneumonia (CAP) is one of the most common infectious diseases threatening human health. In recent years, accelerated population aging, a growing population with underlying diseases, changes in the pathogen spectrum and antimicrobial resistance patterns of CAP, and the widespread clinical use of novel molecular diagnostic techniques for pathogens and new anti-infective agents in China have brought new challenges to the prevention, diagnosis and treatment of CAP. The Chinese Thoracic Society convened relevant experts to formulate 41 key clinical questions covering the prevention, diagnosis, treatment and long-term health management of CAP. Based on a systematic review of the latest evidence and research data, the guidelines have been revised from the 2016 version to develop recommendations, with the aim of better guiding clinical practice for CAP in China.To promote a shift in CAP management toward a whole-disease-course model, this guideline proposes a three-tier prevention system and its goals for CAP; standardizes the clinical application of molecular diagnostic techniques for pathogens; updates empiric anti-infective regimens based on the evidence for new anti-",
+      "source": "Zhonghua jie he he hu xi za zhi = Zhonghua jiehe he huxi zazhi = Chinese journal of tuberculosis and respiratory diseases",
+      "authors": "",
+      "pub_types": [
+        "Journal Article",
+        "Practice Guideline",
+        "English Abstract"
+      ],
+      "date": "2026 Dec 12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144860/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42258622",
+      "title": "Interventions to improve emergency department postintubation sedation and analgesia: a systematic review.",
+      "abstract": "Mechanically ventilated emergency department (ED) patients require appropriate postintubation sedation and analgesia. Many investigators have published reports of their interventions to improve ED postintubation sedation and analgesia, but this work has not been systematically or critically evaluated. We performed a systematic review of studies reporting original clinical research on interventions to improve ED postintubation sedation and analgesia. We identified studies for inclusion via a secondary analysis of a recent scoping review on ED postintubation sedation and analgesia. Two investigators independently abstracted data and graded study quality; a third investigator adjudicated any disagreements. We identified 22 studies meeting our inclusion criteria, of which 11 were conference abstracts. Meta-analysis was not pursued due to substantial heterogeneity, primarily in outcome definitions. Methods described included educational interventions (n = 18) and protocols, guidelines, order sets, and checklists (n = 16). Ten studies reported improvement in a prespecified primary outcome directly related to ED postintubation sedation. Outcome definitions were heterogeneous. Most interve",
+      "source": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
+      "authors": "Baumgartner Kevin, Denny Kailey, Montgomery Emily, et al.",
+      "pub_types": [
+        "Systematic Review",
+        "Journal Article"
+      ],
+      "date": "2026 Dec 07",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42258622/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43132643",
       "title": "Effects of care bundles on the incidence of ventilator-associated pneumonia in pediatric and neonatal intensive care units in lower and middle-income countries: a systematic review and meta-analysis.",
       "abstract": "To evaluate the effectiveness of care bundles in reducing ventilator-associated pneumonia (VAP) incidence, overall mortality, and healthcare resource utilization in Pediatric Intensive Care Units (PICU) and Neonatal Intensive Care Units (NICU) in Low- and Middle-Income Countries (LMICs). Following PRISMA guidelines, we searched PubMed, Embase, CINAHL, and LILACS from 2010 to October 2025 for original articles evaluating VAP bundles in NICU and PICU in LMICs. The primary outcome was VAP (Incidence Rate Ratio [IRR]), and the secondary outcome was mortality (Risk Ratio [RR]). Newcastle-Ottawa Scale was used to assess study quality. Five cohorts were eligible for meta-analysis. Implementation of bundles was associated with 58.5% lower VAP incidence (pooled IRR, 0.4151; 95% CI 0.2205-0.7813; p = 0.0064; I Care bundles are highly effective tools for reducing VAP incidence in various NICUs and PICUs in LMICs. No statistically significant reduction in mortality was demonstrated. These findings support the routine implementation of VAP care bundle protocols in NICU and PICU settings in LMICs. Further high-quality research is needed to confirm these findings.",
@@ -857,34 +978,18 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43126514",
-      "title": "Less invasive surfactant administration in preterm infants and lung-heart interaction.",
-      "abstract": "Among all medicines administered to preterm infants, surfactant use has had the greatest absolute increase in recent decades. Less invasive surfactant administration (LISA) is rapidly becoming the preferred method of surfactant application to spontaneously breathing infants on noninvasive ventilation, such as continuous positive airway pressure. This obviates the need to intubate and provide positive pressure ventilation for surfactant replacement therapy (SRT). Randomised controlled trials have clearly demonstrated that LISA, as compared to SRT",
-      "source": "European respiratory review : an official journal of the European Respiratory Society",
-      "authors": "Sehgal Arvind, Singh Rajiv, Kribs Angela, et al.",
+      "id": "pmid_43130814",
+      "title": "Evaluation of modified far-near-near-far fascia closure technique after emergency exploratory laparotomy: a prospective quasi-randomized study.",
+      "abstract": "Incisional hernia (IH) and burst abdomen complicate up to 20% and 28% of emergency midline laparotomies, respectively, representing serious burden. We evaluated the incidence of incisional hernia and burst abdomen after modified far-near-near-far fascia closure technique. This prospective quasi-randomized study included 285 consecutive patients undergoing emergency exploratory laparotomy who were allocated in an alternating sequential form to receive conventional fascia closure (CFC, n = 144), and modified fascia closure (MFC, n = 141) between August 2021 and April 2024 with planned minimum of 24 months of follow-up. Primary study endpoints were incisional hernia and burst abdomen, and secondary study endpoints were surgical wound dehiscence and surgical site infection (SSI). MFC was associated with lower risk of incisional hernia (HR 0.38, 95% CI 0.16-0.90, P = 0.028, NNT = 12 at 24 months) with observed cumulative incidence of 0%, 1.4%, and 5.5%, at 1, 2, and 3 years, respectively, compared to 4.2%, 10.4%, and 12.8% for CFC, respectively, (P = 0.02). Burst abdomen was encountered in 2.1% and 9% of MFC and CFC patients, respectively, (RR 0.24, 95% CI 0.07-0.81, P = 0.02, NNT = 15)",
+      "source": "Hernia : the journal of hernias and abdominal wall surgery",
+      "authors": "Korayem Islam M, Bessa Samer S, Elnemr Mohamed M, et al.",
       "pub_types": [
         "Journal Article",
-        "Review"
+        "Randomized Controlled Trial"
       ],
-      "date": "2026 Oct",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126514/",
+      "date": "2026 Dec 03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43130814/",
       "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43123225",
-      "title": "[Vasoplegia and vasoplegic circulatory failure: insights into the pathophysiology and treatment].",
-      "abstract": "Vasoplegic circulatory failure represents a serious complication in the anesthesiological management of cardiac surgery patients undergoing cardiopulmonary bypass and during postoperative care in the intensive care unit. It is clinically characterized by arterial hypotension that is resistant to fluid resuscitation and catecholamine treatment, accompanied by reduced systemic vascular resistance and normal or increased cardiac output. Several important risk factors have been identified, including preoperative use of inhibitors of the renin-angiotensin-aldosterone system, reduced left ventricular ejection fraction (LVEF), prolonged duration of the cardiopulmonary bypass and the type or complexity of the surgical procedure. Key pathophysiological mechanisms involve impaired intracellular calcium homeostasis and endothelial dysfunction. Presentation of currently available pharmacological treatment strategies and their pathophysiological targets aimed at increasing vascular contractility. In addition, the current evidence regarding nonadrenergic treatment options, such as vasopressin, angiotensin II, methylene blue and hydroxocobalamin is reviewed. Narrative review of the pathophysiolog",
-      "source": "Die Anaesthesiologie",
-      "authors": "Briefs Max, Jacobi Maximilian A, von Dossow Vera",
-      "pub_types": [
-        "English Abstract",
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43123225/",
-      "category": "Guideline / Consensus",
       "highlighted": false
     },
     {
@@ -1168,6 +1273,78 @@
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
       "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08697_8",
+      "title": "Defining delirium resolution in the VIMUD ICU trial",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08697-8",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08699_6",
+      "title": "Blood transfusion in septic shock patients with cancer: is it the hemoglobin level?",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08699-6",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08675_0",
+      "title": "Phenotype or trajectory? Rethinking failure to liberate from mechanical ventilation",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08675-0",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08693_y",
+      "title": "Sepsis after abdominal organ transplantation: survival advantage or a kidney-weighted SOFA?",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08693-y",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08679_w",
+      "title": "From data to decisions: machine learning for real-time hemodynamic control in the ICU",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08679-w",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08691_0",
+      "title": "Multiplex PCR in suspected ventilator-associated pneumonia: for which settings, and at what price? Authors’ reply",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 07",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08691-0",
+      "category": "Research Article",
       "highlighted": false
     }
   ]
