@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T17:52:45.229941+00:00",
-  "count": 92,
+  "generated": "2026-12-10T21:37:08.985895+00:00",
+  "count": 59,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -374,289 +374,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43145890",
-      "title": "Gestational age, fetal Doppler and neonatal morbidity in early- and late-onset Delphi-defined fetal growth restriction.",
-      "abstract": "Fetal growth restriction (FGR) is associated with increased neonatal morbidity and perinatal mortality. This study evaluated the associations of gestational age (GA) at birth, fetal Doppler abnormalities, and early- versus late-onset FGR with neonatal outcomes in pregnancies complicated by Delphi-defined FGR. This retrospective cohort included 169 neonates from FGR pregnancies delivered at a tertiary university hospital (2018-2023): 97 with early-onset (diagnosed < 32 weeks) and 72 with late-onset FGR (≥ 32 weeks). Logistic regression models were used for composite adverse perinatal outcome (CAPO) and respiratory morbidity, and multiple linear regression of log-transformed values was used for neonatal intensive care unit (NICU) length of stay. Models included GA at birth, Doppler status, FGR onset, and their interaction. CAPO occurred in 68.0% of neonates. After adjustment, each additional week of GA at birth was associated with lower odds of CAPO (OR 0.24; 95% CI 0.13-0.39) and respiratory morbidity (OR 0.44; 95% CI 0.32-0.57), and with shorter NICU stay (exp( In this cohort, GA at birth was the factor most consistently associated with neonatal outcomes, while the association betw",
-      "source": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
-      "authors": "Araújo Caroliny Carla Duarte de, Zamarian Ana Cristina Perez, Mazzola Jaqueline Brandão, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145890/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42873100",
-      "title": "Clinical application of volatile sedation in adult intensive care units: pharmacological mechanisms, delivery systems, and safety.",
-      "abstract": "Sedation is essential in critically ill mechanically ventilated patients, yet conventional intravenous agents carry risks of accumulation, organ-dependent clearance, and adverse effects. Volatile anesthetics offer several pharmacokinetic advantages, but their adoption in the intensive care unit has historically been limited by technical constraints. This review offers an updated, clinically focused overview of volatile-based sedation in adult intensive care units, covering pharmacological mechanisms, delivery systems, clinical outcomes, safety, and practical application. This review was conducted through systematic searching of PubMed, Scopus, and Web of Science for studies published between January 2016 and December 2025. Sevoflurane and isoflurane achieve sedation primarily via γ-aminobutyric acid type A receptor modulation and offer organ-independent clearance, rapid onset/offset, and real-time end-tidal monitoring. Modern delivery systems, including reflection devices (Sedaconda-ACD) and automated platforms (MIRUS), have improved intensive care unit feasibility. Clinical evidence suggests volatile sedation may reduce awakening times and duration of mechanical ventilation compar",
-      "source": "Medical gas research",
-      "authors": "Mirasola Alice, Piattoli Matteo, Gregoretti Cesare, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42873100/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43050769",
-      "title": "Identifying sepsis treatment response subtypes and personalized bundles via causal machine learning.",
-      "abstract": "To identify sepsis treatment response subtypes and derive personalized bundles using causal machine learning (CML). We conducted a retrospective multicenter study using the ICU-HAI registry from West China Hospital and the MIMIC-IV 3.0 database from the United States. Patients with sepsis in the ICU-HAI were assigned to development and internal validation cohorts. In the development cohort, CML algorithms were applied to estimate individual treatment effects (ITE)s of candidate interventions, and the optimal model was selected based on the adjusted Qini statistic. We then identified treatment response subtypes using latent profile analysis of ITEs and derived subtype-specific personalized bundles using LASSO regression. The stability of treatment response subtypes and the effectiveness of the personalized bundles were first evaluated in the internal validation cohort. A LightGBM-based model was developed for subtype prediction and deployed as an online tool which were then applied to the MIMIC cohort for external validation, and bundle effectiveness was further assessed for generalizability. Among 39,586 sepsis patients from ICU-HAI, three treatment response subtypes were identifie",
-      "source": "International journal of medical informatics",
-      "authors": "Wang Zichen, Shen Han, Sheng Hongyu, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Multicenter Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43050769/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43044613",
-      "title": "Burn Management in Disasters.",
-      "abstract": "Burn disasters are uncommon but uniquely resource-intensive mass casualty events, requiring prolonged multidisciplinary care that can rapidly exhaust the limited number of verified burn centers and beds. This article reviews the epidemiology and injury patterns of burn disasters, burn-specific triage and transport principles, and system-level planning built on regional burn networks. It examines the American Burn Association's role in center verification, regional response plans, and national burn bed capacity monitoring, alongside federal support mechanisms. Acute resuscitation, damage-control operative strategies, temporary wound coverage, workforce augmentation, and pediatric considerations are addressed, together with ethical decision-making, long-term recovery, and emerging technologies.",
-      "source": "The Surgical clinics of North America",
-      "authors": "Khandelwal Anjay, Ozhathil Deepak K",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044613/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42981924",
-      "title": "Trajectory-based inflammatory phenotyping in acute brain injury: Explainable mortality prediction and mediation analysis.",
-      "abstract": "Acute brain injury (ABI) is clinically heterogeneous in the ICU, and immune-inflammatory responses evolve rapidly; single-time-point indices may miss temporally patterned risk signals. Across NSICU, MIMIC-IV, and eICU, we modeled longitudinal phenotypes of the systemic inflammation response index (SIRI), aggregate index of systemic inflammation (AISI), and systemic immune-inflammation index (SII) using latent class growth modeling. Trajectory phenotypes were incorporated into an interpretable prediction pipeline, with model derivation and internal testing in NSICU and external validation in the pooled eICU-MIMIC-IV cohort. The cohort included 9,697 ABI patients (NSICU 5,332; eICU 3,695; MIMIC-IV 670). For each index, three phenotypes were identified: Low-Stable (LS), Mid-Dynamic (MD), and High-Plateau (HP). Relative to LS, weighted analyses showed higher mortality odds for SIRI MD (OR 1.43, 95% CI 1.20-1.70) and HP (OR 2.47, 2.07-2.95), and for HP phenotypes of AISI (OR 1.81, 1.52-2.14) and SII (OR 1.76, 1.48-2.09). Static baseline/mean tertiles attenuated after adjustment, whereas LS/MD/HP patterns preserved graded risk. In exploratory mediation analysis, the unadjusted proportion",
-      "source": "International journal of medical informatics",
-      "authors": "Wang Juan, Peng Zheng, Xu Man-Man, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981924/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42966059",
-      "title": "Vitamin D supplementation is associated with reduced requirement for mechanical ventilation in patients with pneumonia: a large-scale, propensity-score-matched retrospective cohort study from MIMIC-IV.",
-      "abstract": "Vitamin D plays an important role in host immune defense against infection. However, the potential prognostic benefit of vitamin D supplementation in patients with pneumonia remains unclear. This study aimed to investigate the association between vitamin D supplementation and clinical outcomes among patients with pneumonia. We conducted a retrospective cohort study using the Medical Information Mart for Intensive Care IV database. Patients with pneumonia were included and categorized into early vitamin D supplementation and non-supplementation groups. Baseline characteristics were balanced using propensity score matching. The primary outcome was the requirement for mechanical ventilation. Secondary outcomes included length of hospital stay, new ICU admission, in-hospital and 28-day mortality. Kaplan-Meier analysis and multivariable Cox proportional hazards regression were performed. A total of 13 092 eligible patients were included: 859 in the vitamin D supplementation group and 12 233 in the non-supplementation group. After PSM (n = 1716), early vitamin D supplementation was significantly associated with a lower requirement for mechanical ventilation (5.83% versus 9.56%, P = 0.004",
-      "source": "Nutrition (Burbank, Los Angeles County, Calif.)",
-      "authors": "Xiao Shengjie, Qin Mubing, Lu Xin, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42966059/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43145593",
-      "title": "Caregiver Narratives as Signals of System Reliability in the Paediatric Intensive Care Unit: A Secondary Reflexive Thematic Analysis.",
-      "abstract": "Caregiver experience in the paediatric intensive care unit (PICU) is commonly assessed through satisfaction surveys; however, narrative feedback is rarely analysed as experiential data capable of identifying system-level strengths and vulnerabilities. The Family Care Journal (FCJ) is a structured nursing intervention designed to enhance communication, transparency and partnership with families. To examine caregiver-reported experiences of communication and support in the PICU and identify actionable system-level targets for improving family-centred care through a secondary qualitative analysis of caregiver narratives following FCJ implementation. We conducted a secondary qualitative analysis of 172 caregiver narratives collected between 2016 and 2020 following implementation of the FCJ in a quaternary PICU. Narrative comments were obtained through Press Ganey free-text responses and REDCap. Data were analysed using inductive reflexive thematic analysis following Braun and Clarke's six-phase approach. Narratives were coded iteratively and organised into themes reflecting patterns in relational care, communication, coordination, environmental supports and operational system processes",
-      "source": "Nursing in critical care",
-      "authors": "Tcharmtchi Jennifer, Coss-Bu Jorge A, Tcharmtchi M Hossein",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43145593/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43144874",
-      "title": "Development and Evaluation of a Standardized Specialized Epilepsy Nursing Training Programme for Neuro-ICU Nurses.",
-      "abstract": "Patients in the neurological intensive care unit (Neuro-ICU) have a high incidence of secondary seizures, with frontline nurses serving as the primary responders for emergency management. However, epilepsy-related training for Neuro-ICU nurses in China currently lacks a standardized and systematic framework, relying heavily on fragmented departmental mentoring. While the American Association of Neuroscience Nurses (AANN) Epilepsy and Seizure Care Professional Certification Program provides an internationally recognized educational framework, its direct applicability to Chinese clinical settings remains limited. Therefore, developing and evaluating a localized, standardized epilepsy nursing training programme for Neuro-ICU nurses is urgently needed. To develop a standardized specialized epilepsy nursing training programme for neurological intensive care unit (Neuro-ICU) nurses and to evaluate its effectiveness based on both nurses' specialized competencies and patients' clinical outcomes. Guided by the AANN epilepsy certification module framework, and integrated with the clinical pathways and nursing pain points in Chinese Neuro-ICUs, a three-dimensional training programme comprisin",
-      "source": "Nursing in critical care",
-      "authors": "Li Xiuyue, Zhang Xiaolan",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144874/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43133612",
-      "title": "Beyond End-Of-Life Care: Exploring Neonatal Nurses' Challenges, Unmet Needs and Expectations for Neonatal Palliative Care: A Qualitative Study.",
-      "abstract": "Neonatal palliative care has evolved beyond end-of-life care toward an integrated, family-centred approach delivered throughout the illness trajectory. Despite increasing recognition of its importance, little is known about how neonatal intensive care nurses conceptualise neonatal palliative care and experience its implementation in everyday clinical practice. This study explored neonatal intensive care nurses' experiences, challenges, unmet needs and expectations regarding neonatal palliative care. A qualitative descriptive study was conducted with 14 experienced NICU nurses recruited through purposive sampling in Türkiye. Data were collected using semi-structured interviews between May and July 2026 and analysed using reflexive thematic analysis. Reporting followed the Consolidated Criteria for Reporting Qualitative Research. Ethical approval was obtained. Five themes were developed: (1) Reframing care beyond survival; (2) Negotiating benefit and burden; (3) Sustaining comfort and connection; (4) Caring within constraints; and (5) Making care sustainable. Nurses described early palliative care as compatible with ongoing treatment but reported emotional strain, gaps in preparation",
-      "source": "Nursing in critical care",
-      "authors": "Koyu Hazal Özdemir, Akkoyun Sevinc, Arslan Fatma Tas",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133612/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43126583",
-      "title": "Discontinuation of Kidney-Protective Medication After Acute Kidney Injury Among Intensive Care Unit Patients in Denmark.",
-      "abstract": "Intensive care unit (ICU) patients with acute kidney injury (AKI) have an increased risk of cardiovascular disease and chronic kidney disease. Clinicians often withhold kidney-protective medications, including renin-angiotensin system inhibitors (RASi), sodium-glucose cotransporter 2 inhibitors (SGLT2i), and statins, during ICU admission. However, the extent to which these medications remain discontinued after hospital discharge is not well described. Therefore, we aimed to describe discontinuation of RASi, SGLT2i, and statins among ICU survivors with AKI in Denmark from 2018 to 2025, using ICU survivors without AKI as a descriptive reference group. We identified adult ICU patients with and without laboratory-confirmed AKI using Danish national health registries. We assessed discontinuation among patients alive 1 year after hospital discharge and who had used RASi, SGLT2i, or statins before hospital admission. Discontinuation was defined as no filled prescription for the respective medication from hospital discharge through 1 year after discharge. We estimated the proportion of patients with AKI who discontinued treatment and compared this to patients without AKI using binary regre",
-      "source": "Acta anaesthesiologica Scandinavica",
-      "authors": "Christiansen Søren H, Gammelager Henrik, Celi Leo A, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43126583/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43116843",
-      "title": "A Nursing-Led Quality Improvement Initiative to Reduce Unplanned Extubations in the Neonatal Intensive Care Unit.",
-      "abstract": "Unplanned extubations (UEs) are common adverse events in the neonatal intensive care unit associated with increased morbidity and resource utilization. Standardized nursing practice is central to airway securement and UE prevention. At the project site, rates of UEs were persistently elevated at 3.4 per 100 ventilator days. The Model for Improvement methodology was used for the implementation of interventions. Interventions included the development of an apparent cause analysis form, staff education, standardization of endotracheal tube depth, and the creation of a protocol for high-risk situations. Data from 184 newborns were included in this initiative. UEs reduced from 3.4 to 1.6 UEs per 100 ventilator days (53% decrease). Balancing measures, including intubation days, radiation exposure, and bronchopulmonary dysplasia severity among intubated infants born at <33 weeks' gestational age, remained stable. Standardizing nursing practice reduced UEs without impacting key respiratory outcomes or radiation exposure.",
-      "source": "Journal of nursing care quality",
-      "authors": "Minga Amanda, Norman Jeremy, Jay Andrew, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43116843/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43084738",
-      "title": "Weekly Multidisciplinary Intensive Care Unit Debriefings Provide Effective Support for Intensive Care Unit Nurses.",
-      "abstract": "Nursing burnout is a rising crisis, characterized by emotional exhaustion, depersonalization, and a diminished sense of accomplishment. Primary drivers include chronic staffing shortages, high-intensity workloads, interpersonal conflict, and inadequate resources to tackle work-related issues. In 2016, we launched daily multidisciplinary debriefings to mitigate the effects of such issues in our 18-bed intensive care unit (ICU). It was very effective, but daily meetings were perceived to be burdensome from a workload perspective. Safety restrictions during the coronavirus disease (2019-2020) pandemic and logistical challenges thereafter forced a suspension of debriefing meetings. To address continued needs, we resumed these operational debriefings in June 2025, electing to hold them on a weekly rather than daily basis. To assess the efficacy and impact of weekly multidisciplinary operational debriefings on ICU staff. Study if once-weekly multidisciplinary operational debriefings provide an effective support system for ICU nurses and are as effective as daily debriefings. Time and schedule permitting, operational debriefing meetings were held in the ICU at least once a week at a mutua",
-      "source": "Dimensions of critical care nursing : DCCN",
-      "authors": "Wood Teresa, Sandhu Vardaan, Adams Nicole, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084738/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43084737",
-      "title": "Patient- and Family-centred Nursing Communication in the Intensive Care Unit: A Bibliometric Analysis.",
-      "abstract": "As a fundamental component of critical care, patient- and family-centred nursing communication in the intensive care unit is not merely an information exchange process, but a professional behaviour that requires practical skills. This study aims to employ bibliometric analysis to elucidate the prevailing research focal points and trends within patient- and family-centred nursing communication. Relevant articles were retrieved from the Web of Science Core Collection. CiteSpace and VOSviewer were used for bibliometric analysis and visualization of countries, institutions, authors, and keywords. From 2006 to 2025, annual publications showed a fluctuating upward trend. A total of 925 publications were included, authored by 4048 authors from 1651 institutions. Research hotspots included the impact of communication, communication management, and context-specific communication. The long-term communication needs of intensive care unit survivors and the development of augmentative and alternative communication tools are likely to emerge as future research trends in this field. This study provides an overview of the research in the field of patient- and family-centred nursing communication o",
-      "source": "Dimensions of critical care nursing : DCCN",
-      "authors": "Li Mingzhen, Lan Yanping, Li Jie, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084737/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43084734",
-      "title": "Development and Pilot Psychometric Testing of the ICU-HQI to Assess Handover Quality in Intensive Care Units.",
-      "abstract": "Effective information handover during shift changes is critical for patient safety in intensive care units (ICUs). Despite extensive research on handover practices, measurement instruments with preliminary psychometric evidence applicable across different nursing roles and ICU contexts remain limited. To develop and conduct a preliminary psychometric evaluation of the ICU-HQI questionnaire for assessing ICU nursing professionals' perceptions of handover quality. A pilot cross-sectional methodological study was conducted in 2 ICUs with different physical layouts (open-box and closed-box) in a tertiary hospital in Spain. Content validity was assessed through a Delphi process. The questionnaire was administered to nursing staff, and exploratory dimensionality analysis using principal components analysis was performed to examine the internal structure of the instrument and its internal consistency. Exploratory subgroup analyses were conducted according to professional role, gender, age, and ICU experience to examine the instrument's preliminary discriminatory behavior. A total of 101 professionals participated (response rate: 94.3%). Principal components analysis supported a 3-dimensio",
-      "source": "Dimensions of critical care nursing : DCCN",
-      "authors": "Paredes-Garza Francisco, Muñoz Muñoz Débora, Rincón Domínguez Raquel, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084734/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43084731",
-      "title": "Effect of Chlorhexidine Oral Care on Ventilator-Associated Events in 4 ICU Populations: A Retrospective Study.",
-      "abstract": "Chlorhexidine gluconate (CHG) oral care is used to prevent ventilator-associated pneumonia, but its effectiveness in reducing ventilator-associated events (VAE) remains unclear. VAE encompasses both infectious and noninfectious complications. To examine the impact of twice daily 0.12% CHG oral care on VAE, length of stay (LOS), mechanical ventilator (MV) hours, and in-hospital mortality in 4 intensive care unit (ICU) populations: cardiac surgical, cardiac medical, multisystem, and neurological. An analysis using an electronic health record clinical database of 1567 mechanically ventilated patients from a quaternary hospital in central Florida was conducted. χ2, ANOVA, logistic regression, linear regression, and mediation analysis using LOS and MV hours as mediators assessed the relationship between CHG oral care and clinical outcomes. The cardiac surgical population had the highest VAE rate (47.13), whereas the neurological ICU had the lowest (5.87) per 1000 ventilator days. Each additional CHG oral care treatment was associated with a 4.9% increase in VAE odds, a 6-hour increase in MV duration, and a 0.55-day increase in LOS. LOS but not MV hours partially mediated the relationshi",
-      "source": "Dimensions of critical care nursing : DCCN",
-      "authors": "Carroll Simmons Jennifer S, Peach Brian C, Sole Mary Lou, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084731/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43084729",
-      "title": "Say No to Catheter-Associated Urinary Tract Infections: A Sustained Quality Improvement Initiative in the Neuro Intensive Care Unit.",
-      "abstract": "In 2022 and 2023, the Neuroscience Intensive Care Unit (ICU) reported 12 catheter-associated urinary tract infections (CAUTIs), a marked increase from previous years, prompting a comprehensive review of catheter use, current urine culture collection practices, and evidence-based practices. The aim of this quality improvement (QI) project was to address gaps in urine culture collection technique, reduce excessive catheter days, foster a unit culture that prioritized evidence-based urinary catheter management, and reduce CAUTI rates over a 3-year period. A multidisciplinary initiative was launched, involving staff education, protocol development, and process changes. Key interventions included direct education sessions on proper urine culture collection, implementation of the Neuroscience ICU Urinary Protocol, the Urinary Catheter Nurse-Driven Removal Protocol, and the Urinalysis (UA) and Urine Culture Collection Protocol. Data management involves monthly audits and real-time education to ensure adherence to protocols. Indwelling catheter utilization rates and urine culture collections remained high. However, the unit achieved a 100% reduction in reportable CAUTIs in 2024 and 2025. T",
-      "source": "Dimensions of critical care nursing : DCCN",
-      "authors": "Hicks Samantha, Miller Briana, Anderson Brianna, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084729/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43080164",
-      "title": "Prevalence and Predictors of Dysphagia Following Prolonged Intubation in ICU Patients, and the Association With Voice Impairment and Laryngeal Injury.",
-      "abstract": "Post-extubation Dysphagia (PED), voice impairment, and laryngeal injuries are commonly observed in patients with prolonged intubation in intensive care units (ICU). PED is associated with negative patient outcomes, both short and long term. This study investigated the prevalence of PED and its potential risk factors, as well as the prevalence of voice impairment and laryngeal injuries and their associations with dysphagia. This is a prospective study of adult ICU patients intubated for more than 48 h. Flexible Endoscopic Evaluation of Swallowing (FEES) was conducted bedside on all patients, by nine trained speech and language pathologists (SLP), following a standard protocol assessing function and structure of the velopharynx, pharynx, larynx, voice, and swallowing function. Dysphagia evaluation and ratings coincided during FEES, while voice and laryngeal injuries were retrospectively rated from FEES recordings. Associations between dysphagia and potential risk factors were analyzed using univariable and multivariable models. Among 51 participants, 82% had dysphagia, ranging from mild to severe. Voice impairment was present in 79%, and 83% had laryngeal injuries, including asymmetr",
-      "source": "Acta anaesthesiologica Scandinavica",
-      "authors": "Eliasson Anna, Bergström Liza, Holmlund Thorbjörn, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080164/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43077620",
-      "title": "Factors Influencing ICU Nurses' Intention to Use a Manometer for Endotracheal Tube Cuff Pressure Monitoring: An Application of the Theory of Planned Behavior.",
-      "abstract": "Maintaining endotracheal tube cuff pressure (20-30 cmH2O) is vital to prevent aspiration and tracheal injury. While manometry is considered the gold standard for monitoring cuff pressure, clinical adherence remains suboptimal among critical care providers, including intensive care unit (ICU) nurses and respiratory therapists, leading to potential patient safety risks. Therefore, this study investigated factors influencing critical care providers' intention to use a manometer, based on the Theory of Planned Behavior (TPB). This cross-sectional study was conducted in 2024 among 186 ICU nurses working in four public hospitals in Amol, Iran. Nurses were enrolled through census sampling. Data were collected using a demographic checklist, a checklist of ICU ward structural characteristics, and a validated TPB-based scale assessing attitudes, subjective norms, perceived behavioral control, and intention. Data were analyzed using descriptive statistics and multiple linear regression. The mean (standard deviation) score of intention to use a manometer was 17.81 (3.97). Positive attitudes (β = 0.335, P < .001), supportive subjective norms (β = 0.200, P = .005), perceived behavioral control (",
-      "source": "Critical care nursing quarterly",
-      "authors": "Ghanbari Alireza, Sharif-Nia Hamid, Mousazadeh Noushin, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077620/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43077619",
-      "title": "Reducing Lines, Drains, Airways Dislodgement in the Surgical Intensive Care Unit.",
-      "abstract": "Reduce lines, drains, airways (LDA) dislodgements by 50% in 6 months, as tracked by situation, background, assessment, recommendation dislodgement forms, and safety incident reports. LDA dislodgement is a significant safety concern leading to extended hospital stays, increased costs, and poorer patient outcomes. From January to May 2024, the SICU experienced 31 LDA dislodgements. The LDA Taskforce, consisting of nursing staff and leadership, implemented several strategies. Door signage categorized patients by risk level, and an in-service binder was developed to educate staff using the \"teach-back\" method. Key methods included appropriate restraint usage, 2 registered nurse handoffs during transitions, a \"time-out\" before patient movement, and proper LDA securement. Post-incident debriefings helped identify and address gaps. Data on dislodgements were collected weekly. Before the project, there were 31 dislodgements from January to May 2024. Post-implementation, dislodgements reduced to 15 from June to November 2024, achieving a 50% reduction. Further success was seen from December 2024 to May 2025, with only 11 incidents. The taskforce effectively reduced LDA dislodgements in the ",
-      "source": "Critical care nursing quarterly",
-      "authors": "Tashlyk Lyubov Luba, Ogilvie Jessica, Chavez Jose",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077619/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43077618",
-      "title": "Relationship Between Level of Consciousness, Pressure Ulcer Risk, and Pain Behaviors in Mechanically Ventilated Patients.",
-      "abstract": "Mechanically ventilated patients are vulnerable to pain, pressure injuries, and decreased levels of consciousness. This descriptive and correlational study examined the relationship between the level of consciousness, pressure injury risk, and pain behaviors in 150 patients treated in the intensive care units of a university hospital between November 2023 and February 2024. Data were collected using the Behavioral Pain Scale (BPS), Jackson/Cubbin Pressure Area Risk Assessment Tool, and Full Outline of UnResponsiveness (FOUR) Score. The mean FOUR Score was 6.78 ± 2.15, the mean Jackson/Cubbin score was 29.68 ± 2.79, and the mean BPS score was 4.73 ± 1.46. Pressure injury risk was significantly related to inotropic support and skin integrity (P < .001). Patients receiving enteral nutrition and those without sedation or inotropic support had higher BPS scores (P < .05). Weak positive correlations were found between the FOUR Score and both BPS (r = 0.190) and Jackson/Cubbin scores (r = 0.306). In conclusion, although patients had low consciousness and pain levels, regular assessment of pain, skin integrity, and consciousness remains essential for preventing complications and guiding in",
-      "source": "Critical care nursing quarterly",
-      "authors": "Yücel Sevdanur, Karadag Arli Senay",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077618/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43068288",
       "title": "Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.",
       "abstract": "Critically ill adults frequently cannot consent to research because of sedation, delirium, shock or mechanical ventilation, yet safe intensive care depends on evidence generated in this population; several treatments once regarded as standard care proved harmful when finally tested in randomised trials. The ethical framework for enrolling adults who lack decision-making capacity is national-the National Health and Medical Research Council National Statement on Ethical Conduct in Human Research (2025), in effect since 23 June 2026-but legal authority for substitute consent is conferred by eight state and territory statutes that differ in terminology, in decision-maker hierarchies, in whether they address research at all, and whether they permit enrolment in an emergency. Mapping four representative study archetypes across all eight jurisdictions shows that the lawful basis for enrolling the same patient shifts with study design as much as with geography; differing statutory definitions, tribunal involvement and the transition to the 2025 National Statement produce material and avoidable inconsistency. Contemporary Australian intensive care trials show that practice has converged on ",
@@ -702,21 +419,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43144847",
-      "title": "Risk Factors for Microaspiration in Intubated Critically Ill Patients: A Scoping Review.",
-      "abstract": "Microaspiration frequently occurs in intubated critically ill patients and plays a major role in the pathogenesis of ventilator-associated pneumonia (VAP). It is essential to identify and manage risk factors of microaspiration; however, comprehensive evidence is lacking. This study aimed to map the risk factors of microaspiration for individuals undergoing mechanical ventilation in the intensive care unit (ICU). We searched six databases, including PubMed, Web of Science, CINAHL, Ovid Medline, EMBASE and Cochrane Library from inception to 11 October 2025, and updated on 10 August 2026. Two reviewers independently screened studies and extracted data using a standardised form. Findings were synthesised narratively, distinguishing biomarker- or tracer-based assessments of microaspiration from related clinical outcomes. This review adhered to the Preferred Reporting Items for Systematic reviews and Meta-Analyses extension for Scoping Reviews (PRISMA-ScR) guideline. Eighteen studies identified 17 factors or intervention-related items across five categories: device-related, patient-related, care-related, medication-related and procedure-related. Studies assessing microaspiration reported",
-      "source": "Nursing in critical care",
-      "authors": "Wu Ying, Zhang Huafang, Wu Siyuan, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43144847/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43144843",
       "title": "Oral Care Protocols for Mechanically Ventilated Stroke Patients: A Systematic Review and Network Meta-Analysis.",
       "abstract": "Oral-care protocols for mechanically ventilated patients with stroke vary, and their effects on ventilator-associated pneumonia (VAP) are uncertain. To compare oral-care strategies and oral-care-containing bundles in mechanically ventilated adults with stroke. We searched seven international and Chinese databases to 31 July 2026. Studies reporting random allocation were classified as usual care (UC), antiseptic-dominant oral care (AOC), enhanced oral care (EOC) or oral-care-containing bundles (OCB). Study-defined VAP was synthesised using frequentist random-effects network meta-analysis; risk of bias and confidence were evaluated using RoB 2 and CINeMA. Eight reports represented seven analytic study units involving 673 participants; 5 units involving 393 participants and 74 reported VAP cases formed the primary network. Relative to UC, risk ratios (95% confidence intervals) were 0.73 (0.23-2.36) for AOC, 0.27 (0.08-0.88) for EOC, and 0.39 (0.22-0.67) for OCB. EOC was supported by one direct study and OCB by three. All comparisons between active interventions were indirect. The OCB prediction interval (0.12-1.30) crossed the null, and confidence in all VAP comparisons was very low. ",
@@ -724,6 +426,8 @@
       "authors": "Ge Jie Rong, Gao Jing Yi, Cai Jing Yan, et al.",
       "pub_types": [
         "Journal Article",
+        "Systematic Review",
+        "Network Meta-Analysis",
         "Review"
       ],
       "date": "2027 Jan",
@@ -769,6 +473,8 @@
       "authors": "Cueva-Cañola Luis E, Beltran-De La Fuente Andrea C, Polania Pérez Olga N, et al.",
       "pub_types": [
         "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis",
         "Review"
       ],
       "date": "2027 Jan",
@@ -825,6 +531,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42885857",
+      "title": "Dynamic Arterial Elastance: Physiologic Basis, Current Clinical Evidence, and Future Directions.",
+      "abstract": "Restoring arterial pressure in hypotensive shock is a primary resuscitation goal, yet increases in cardiac output after fluid administration do not consistently produce meaningful increases in arterial pressure. This dissociation highlights the importance of understanding pressure-flow interactions during hemodynamic interventions. Dynamic arterial elastance (EaDyn) is a functional hemodynamic index proposed to characterize these interactions. Rather than reflecting static vascular resistance, EaDyn is hypothesized to describe the dynamic relationship between cardiac output and arterial load within the framework of ventriculo-arterial coupling. Clinically, EaDyn has been investigated as a predictor of the arterial pressure response to fluid administration in preload-responsive patients and as a marker of pressure stability during vasopressor reduction. However, current clinical evidence remains limited, heterogeneous, and derived largely from selected populations. This review summarizes the physiologic basis of EaDyn, critically appraises the available clinical evidence, and highlights current limitations and priorities for future research.",
+      "source": "Anesthesiology",
+      "authors": "Alvarado-Sánchez Jorge Iván, Yepes-Velasco Andres Felipe, Monge-García Manuel Ignacio, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Jan 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42885857/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42854592",
       "title": "Herpesvirus reactivation in critical illness: Pathogenesis, clinical consequences, and diagnostic challenges.",
       "abstract": "Human herpesviruses (HHV) remain latent after primary infection and may reactivate during critical illness. HHV reactivation has been associated with adverse clinical outcomes, yet its pathogenic significance and optimal management remain unclear. This review summarizes the dysregulated immune mechanisms and risk factors for HHV reactivation in critical illness, treatment options, outcomes, current diagnostic challenges, and emerging precision medicine approaches. Critical illness induces profound immune dysregulation characterized by an initial hyperinflammatory response followed by immunosuppression, T-cell exhaustion, impaired natural killer cell function, and disrupted antiviral surveillance. These changes facilitate reactivation of latent HHV, including herpes simplex virus type 1 (HSV-1), cytomegalovirus (CMV), Epstein-Barr virus (EBV), and human herpesvirus 6 (HHV-6). HSV and CMV reactivation in mechanically ventilated and septic patients have been associated with prolonged mechanical ventilation, longer intensive care unit (ICU) stay, secondary infections, and increased mortality. However, the distinction between clinically significant disease from asymptomatic reactivation",
@@ -837,6 +558,40 @@
       "date": "2027 Jan",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42854592/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42698140",
+      "title": "Comparative Diagnostic Accuracy of Predictors of Successful Weaning in Mechanically Ventilated Adults: A Systematic Review and Network Meta-Analysis.",
+      "abstract": "To compare the diagnostic accuracy of diagnostic predictors of successful weaning in mechanically ventilated adults using network meta-analysis. Timely liberation from mechanical ventilation is linked to patient outcomes, but the comparative performance of available predictors remains unclear. A systematic review and network meta-analysis. We searched PubMed, Embase, the Cochrane Library, the Cumulative Index to Nursing and Allied Health Literature (CINAHL) and Web of Science from inception to April 8, 2026. Eligible diagnostic accuracy studies evaluated predictors of successful weaning in mechanically ventilated adults. The reference standard was successful liberation or extubation without reintubation or reinstitution of invasive ventilatory support within the study-defined window, most commonly 48 h. Risk of bias was assessed using the Quality Assessment of Diagnostic Accuracy Studies-2 (QUADAS-2) tool, and certainty was assessed using the Grading of Recommendations Assessment, Development and Evaluation (GRADE) approach. Twenty-seven studies involving 2938 participants were included in the network meta-analysis and evaluated eight predictors. Four additional eligible studies we",
+      "source": "Journal of clinical nursing",
+      "authors": "Li Xueyang, Guo Yi, Hu Su, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Network Meta-Analysis",
+        "Systematic Review",
+        "Comparative Study",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42698140/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42604988",
+      "title": "The Application and Impact of Digital Patient Decision Aids in COPD: A Scoping Review.",
+      "abstract": "This review aimed to systematically examine the application of digital patient decision aids in patients with chronic obstructive pulmonary disease, clarify the main decision-making themes and core content of current digital patient decision aids for patients with chronic obstructive pulmonary disease, and summarise the scope and characteristics of reported outcome evidence related to these tools. Existing research on digital patient decision aids for patients chronic obstructive pulmonary disease was summarised. We retrieved the PubMed, Web of Science, Cochrane and Embase databases from their establishment to 31 July 2025. This scoping review was reported in accordance with the PRISMA Extension for Scoping Reviews reporting guideline. Search terms included decision-making support technology, chronic obstructive pulmonary disease and related topics. The inclusion standard is based on the principle of PCC. The study population is chronic obstructive pulmonary disease patients, the core concept is digital patient decision aids and the environment is family, community or hospital. A total of nine studies were included. The results showed that the digital patient decision aids mainly f",
+      "source": "Journal of clinical nursing",
+      "authors": "Chen Shuya, Su Jiacheng, Hua Musen, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Scoping Review",
+        "Review"
+      ],
+      "date": "2027 Jan",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42604988/",
+      "category": "Guideline / Consensus",
       "highlighted": false
     },
     {
@@ -917,6 +672,22 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43144866",
+      "title": "[Evolution of the concept of mechanical power in mechanical ventilation for ARDS: from a static monitoring metric to dynamic respiratory physiological assessment].",
+      "abstract": "Mechanical power integrates tidal volume, airway pressure, and respiratory rate to quantify the energy load delivered during mechanical ventilation. It is an important measure for assessing the risk of ventilator-associated lung injury and patient prognosis. However, lung pathology is highly heterogeneous in patients with acute respiratory distress syndrome (ARDS), and the absolute value of mechanical power alone may not accurately reflect the risk of injury to lung tissue. Recent studies have proposed spatial normalization of mechanical power by predicted body weight, respiratory system compliance, or aerated lung volume to quantify energy density per unit of lung tissue, as well as the mechanical power ratio to assess relative load. Concurrently, integrating temporal dimensions including Time-weighted average mechanical power, cumulative mechanical energy, and dynamic trajectory analysis provides a comprehensive evaluation of prolonged energy exposure and its longitudinal evolution during mechanical ventilation. This review summarizes recent research progress and discusses how mechanical power is evolving from a static indicator of ventilatory intensity into a dynamic, multidimen",
+      "source": "Zhonghua jie he he hu xi za zhi = Zhonghua jiehe he huxi zazhi = Chinese journal of tuberculosis and respiratory diseases",
+      "authors": "Lan J Y, Pan P, Su L X",
+      "pub_types": [
+        "Journal Article",
+        "Review",
+        "English Abstract"
+      ],
+      "date": "2026 Dec 12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144866/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43144860",
       "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
       "abstract": "Community-acquired pneumonia (CAP) is one of the most common infectious diseases threatening human health. In recent years, accelerated population aging, a growing population with underlying diseases, changes in the pathogen spectrum and antimicrobial resistance patterns of CAP, and the widespread clinical use of novel molecular diagnostic techniques for pathogens and new anti-infective agents in China have brought new challenges to the prevention, diagnosis and treatment of CAP. The Chinese Thoracic Society convened relevant experts to formulate 41 key clinical questions covering the prevention, diagnosis, treatment and long-term health management of CAP. Based on a systematic review of the latest evidence and research data, the guidelines have been revised from the 2016 version to develop recommendations, with the aim of better guiding clinical practice for CAP in China.To promote a shift in CAP management toward a whole-disease-course model, this guideline proposes a three-tier prevention system and its goals for CAP; standardizes the clinical application of molecular diagnostic techniques for pathogens; updates empiric anti-infective regimens based on the evidence for new anti-",
@@ -933,346 +704,66 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42258622",
-      "title": "Interventions to improve emergency department postintubation sedation and analgesia: a systematic review.",
-      "abstract": "Mechanically ventilated emergency department (ED) patients require appropriate postintubation sedation and analgesia. Many investigators have published reports of their interventions to improve ED postintubation sedation and analgesia, but this work has not been systematically or critically evaluated. We performed a systematic review of studies reporting original clinical research on interventions to improve ED postintubation sedation and analgesia. We identified studies for inclusion via a secondary analysis of a recent scoping review on ED postintubation sedation and analgesia. Two investigators independently abstracted data and graded study quality; a third investigator adjudicated any disagreements. We identified 22 studies meeting our inclusion criteria, of which 11 were conference abstracts. Meta-analysis was not pursued due to substantial heterogeneity, primarily in outcome definitions. Methods described included educational interventions (n = 18) and protocols, guidelines, order sets, and checklists (n = 16). Ten studies reported improvement in a prespecified primary outcome directly related to ED postintubation sedation. Outcome definitions were heterogeneous. Most interve",
-      "source": "American journal of health-system pharmacy : AJHP : official journal of the American Society of Health-System Pharmacists",
-      "authors": "Baumgartner Kevin, Denny Kailey, Montgomery Emily, et al.",
-      "pub_types": [
-        "Systematic Review",
-        "Journal Article"
-      ],
-      "date": "2026 Dec 07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42258622/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43132643",
-      "title": "Effects of care bundles on the incidence of ventilator-associated pneumonia in pediatric and neonatal intensive care units in lower and middle-income countries: a systematic review and meta-analysis.",
-      "abstract": "To evaluate the effectiveness of care bundles in reducing ventilator-associated pneumonia (VAP) incidence, overall mortality, and healthcare resource utilization in Pediatric Intensive Care Units (PICU) and Neonatal Intensive Care Units (NICU) in Low- and Middle-Income Countries (LMICs). Following PRISMA guidelines, we searched PubMed, Embase, CINAHL, and LILACS from 2010 to October 2025 for original articles evaluating VAP bundles in NICU and PICU in LMICs. The primary outcome was VAP (Incidence Rate Ratio [IRR]), and the secondary outcome was mortality (Risk Ratio [RR]). Newcastle-Ottawa Scale was used to assess study quality. Five cohorts were eligible for meta-analysis. Implementation of bundles was associated with 58.5% lower VAP incidence (pooled IRR, 0.4151; 95% CI 0.2205-0.7813; p = 0.0064; I Care bundles are highly effective tools for reducing VAP incidence in various NICUs and PICUs in LMICs. No statistically significant reduction in mortality was demonstrated. These findings support the routine implementation of VAP care bundle protocols in NICU and PICU settings in LMICs. Further high-quality research is needed to confirm these findings.",
-      "source": "Journal of pediatric nursing",
-      "authors": "Paternina-De La Ossa Rolando, Andrade Evaldo Aguiar, Gomes Julia Freitas, et al.",
+      "id": "pmid_43161525",
+      "title": "Immunity, cell death and metabolism in acute lung injury and acute respiratory distress syndrome: implications for therapeutic strategies.",
+      "abstract": "Acute lung injury (ALI) and its severe clinical subtype, acute respiratory distress syndrome (ARDS), remain leading causes of critical illness and intensive care unit mortality worldwide, yet no reliable and effective pharmacological therapy has been established. Conventional strategies built on a linear pathological cascade model have repeatedly failed in clinical trials. We propose a \"malignant network\" framework to reinterpret ALI/ARDS pathogenesis. In this model, ALI/ARDS behaves as a self-sustaining, self-amplifying pathological system driven by bidirectional crosstalk among immune dysregulation, programmed cell death (PCD), metabolic reprogramming, ion channel dysfunction, organelle crosstalk, and coagulopathy. Two core axes govern network progression. The first is immune-driven metabolic remodeling, in which inflammatory signaling reshapes cellular metabolic profiles. The second is metabolism-mediated regulation of immunity and PCD, whereby metabolic intermediates determine immune cell fate and modify cellular susceptibility to PCD. Key network nodes include neutrophil extracellular traps (NETs), which bridge inflammation and thrombosis; progressive PANoptosis, which amplifi",
+      "source": "Molecular biomedicine",
+      "authors": "Jing Ren, Hou Yaoli, He Sheng, et al.",
       "pub_types": [
         "Journal Article",
         "Review"
       ],
-      "date": "2026 Dec 03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43132643/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43131978",
-      "title": "Abrupt vs gradual discontinuation of corticosteroids in septic shock: a systematic review and meta-analysis.",
-      "abstract": "Adjunctive corticosteroids are recommended for patients with vasopressor-dependent septic shock; however, the optimal strategy for discontinuing therapy after shock resolution remains uncertain. Although gradual tapering is commonly used in clinical practice, recommendations regarding corticosteroid withdrawal are based largely on expert opinion rather than comparative clinical evidence. Therefore, in this study we aimed to compare clinical outcomes associated with gradual tapering versus abrupt discontinuation of corticosteroids in adults recovering from septic shock. PubMed, Embase, and Cochrane CENTRAL were searched from database inception through October 14, 2026. Randomized and observational studies comparing gradual corticosteroid tapering with abrupt discontinuation in adults with septic shock were eligible. Conference abstracts, studies with overlapping populations, and studies not reporting prespecified outcomes were excluded. Data extraction and risk-of-bias assessment were performed independently by two reviewers for each task. Risk of bias was assessed using ROBINS-I, and certainty of evidence was evaluated using the GRADE framework. Random-effects meta-analysis was per",
-      "source": "Journal of clinical anesthesia",
-      "authors": "Machado Marina Ferreira, Gomez Victor Alejandro, Fatima Syeda Rubab, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Dec 03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43131978/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43130814",
-      "title": "Evaluation of modified far-near-near-far fascia closure technique after emergency exploratory laparotomy: a prospective quasi-randomized study.",
-      "abstract": "Incisional hernia (IH) and burst abdomen complicate up to 20% and 28% of emergency midline laparotomies, respectively, representing serious burden. We evaluated the incidence of incisional hernia and burst abdomen after modified far-near-near-far fascia closure technique. This prospective quasi-randomized study included 285 consecutive patients undergoing emergency exploratory laparotomy who were allocated in an alternating sequential form to receive conventional fascia closure (CFC, n = 144), and modified fascia closure (MFC, n = 141) between August 2021 and April 2024 with planned minimum of 24 months of follow-up. Primary study endpoints were incisional hernia and burst abdomen, and secondary study endpoints were surgical wound dehiscence and surgical site infection (SSI). MFC was associated with lower risk of incisional hernia (HR 0.38, 95% CI 0.16-0.90, P = 0.028, NNT = 12 at 24 months) with observed cumulative incidence of 0%, 1.4%, and 5.5%, at 1, 2, and 3 years, respectively, compared to 4.2%, 10.4%, and 12.8% for CFC, respectively, (P = 0.02). Burst abdomen was encountered in 2.1% and 9% of MFC and CFC patients, respectively, (RR 0.24, 95% CI 0.07-0.81, P = 0.02, NNT = 15)",
-      "source": "Hernia : the journal of hernias and abdominal wall surgery",
-      "authors": "Korayem Islam M, Bessa Samer S, Elnemr Mohamed M, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "date": "2026 Dec 03",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43130814/",
+      "date": "2026 Dec 10",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161525/",
       "category": "Clinical Trial",
       "highlighted": false
     },
     {
-      "id": "pmid_43120126",
-      "title": "Intermittent versus continuous infusion: the role of infusion rate of beta-lactam antibiotics in sepsis and septic shock - a narrative review with GRADE-informed appraisal.",
-      "abstract": "In critical illness, intermittent beta-lactam dosing often fails to keep free concentrations above the minimum inhibitory concentration (fT > MIC). Extended (three to four hours) or continuous (24 h) infusion is a dose-neutral strategy proposed to correct this. To appraise the efficacy, safety and certainty of evidence for prolonged infusion in adults with sepsis. Narrative review based on a systematic search of MEDLINE/PubMed, Embase, CENTRAL, Scopus and Web of Science (January 2005 to May 2026), with Risk of Bias 2 and AMSTAR 2 appraisal. Published pooled estimates were synthesised narratively, without re-pooling, and appraised against the GRADE domains. Nineteen randomised controlled trials, ten systematic reviews or meta-analyses and one consensus guideline were included. No trial, including the largest (n = 7202; 90-day mortality 24.9% versus 26.8%), reached significance in its primary unadjusted analysis. A Bayesian meta-analysis (18 trials, 9108 patients) estimated a risk ratio for 90-day mortality of 0.86 (95% credible interval 0.72 to 0.98), whereas a frequentist synthesis (11 trials, 9166 patients) found no significant reduction in overall mortality (0.94, 0.88 to 1.01). ",
-      "source": "European journal of clinical pharmacology",
-      "authors": "Akman Canan, Gulunay Behnan, Beyoglu Resad, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2026 Dec 02",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43120126/",
-      "category": "Guideline / Consensus",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08689_8",
+      "title": "Physical restraint use in the ICU: Can it be avoided? CON",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 10",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08689-8",
+      "category": "Research Article",
       "highlighted": false
     },
     {
-      "id": "pmid_43107877",
-      "title": "Cefepime Pharmacodynamic Target Attainment and Neurotoxicity Thresholds in Critical Illness.",
-      "abstract": "Cefepime exposure is variable during critical illness and may be associated with adverse drug effects. The relationship between recommended empiric label- or clinical practice guideline-directed dosing and serum concentrations in the critically ill is unclear. The objective of this study was to determine the proportion of bacterial isolates that were treated with cefepime concentrations within their pharmacodynamic target, as well as the proportion of cefepime concentrations that were above published neurotoxicity thresholds. This single-center retrospective cohort study included adult patients who were admitted to an intensive care unit (ICU) between April 2020 and January 2025 and received empiric recommended cefepime dosing with a total serum concentration measured. The primary outcome was the proportion of bacterial isolates that were treated with an estimated free cefepime concentration of ≥ 1× to 4× the minimum inhibitory concentration (MIC). The secondary outcome was the proportion of patients exposed to potentially neurotoxic total cefepime concentrations defined as 16-20 μg/mL (moderate risk for neurotoxicity) or > 20 μg/mL (high risk for neurotoxicity). A total of 348 pat",
-      "source": "Pharmacotherapy",
-      "authors": "Johnson Emory G, Riker Richard R, Mahmoud Muna, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43107877/",
-      "category": "Guideline / Consensus",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08688_9",
+      "title": "Correction: Diagnosis: the forgotten ICU procedure",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 09",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08688-9",
+      "category": "Research Article",
       "highlighted": false
     },
     {
-      "id": "pmid_42859779",
-      "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition).",
-      "abstract": "Acute kidney injury (AKI) is a common and severe complication in critically ill patients, associated with high morbidity and mortality. Renal replacement therapy (RRT) is a vital life-support modality for critically ill patients with AKI. However, there remains a lack of unified clinical standards for core issues including the timing of RRT initiation, treatment modality, anticoagulation strategy, and weaning from RRT. In response, the Chinese Society of Critical Care Medicine organized a multidisciplinary expert panel to develop the \"Clinical practice guideline for RRT in critically ill patients with AKI (2026 edition)\" in accordance with the GRADE approach for grading evidence quality. This guideline was developed through systematic literature retrieval, meta-analysis, and evidence-based medical evidence synthesis, followed by multiple rounds of manuscript review and revision via online and offline meetings of the working group, and final approval by the Standing Committee of the Society. A total of 34 recommendations were finalized, covering key clinical topics including timing of RRT initiation, establishment and maintenance of vascular access, selection of treatment modalities",
-      "source": "Journal of intensive medicine",
-      "authors": "Kang Yan, Guan Xiangdong, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42859779/",
-      "category": "Guideline / Consensus",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08696_9",
+      "title": "The path towards precision transfusion medicine in critical care: focus on patient physiology, not only on study populations. Authors’ reply",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 09",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08696-9",
+      "category": "Research Article",
       "highlighted": false
     },
     {
-      "id": "pmid_42532052",
-      "title": "Evaluating the prognostic value of admission IL-8 and sST2 as biomarkers of early myocardial injury in severe community-acquired pneumonia.",
-      "abstract": "Myocardial injury in severe community-acquired pneumonia (SCAP) is often under-recognized, and interpretation of high-sensitivity cardiac troponin I (hs-cTnI) may be complicated by renal dysfunction and critical illness. We evaluated whether admission interleukin-8 (IL-8) and soluble suppression of tumorigenicity 2 (sST2) could support early risk stratification of guideline-consistent myocardial injury in patients with SCAP. In this prospective cohort of 146 patients with SCAP, guideline-consistent myocardial injury was defined as hs-cTnI elevation above the assay-specific 99th percentile upper reference limit. Admission IL-8, sST2, and their combination were assessed using receiver operating characteristic curve analysis and 10-fold cross-validation. Fixed and estimated glomerular filtration rate (eGFR)-stratified hs-cTnI thresholds were compared in an exploratory analysis. An exploratory subgroup analysis was performed among patients with CURB-65 ≤ 1. The median age was 71 years; 91 patients (62.3%) were male and 55 (37.7%) were female. Myocardial injury occurred in 88 patients (60.3%). The IL-8 + sST2 model showed good discrimination for myocardial injury, with an AUC of 0.825 (",
-      "source": "Annals of medicine",
-      "authors": "Liu Shanshan, Liu Lu, Dong Jian",
-      "pub_types": [
-        "Journal Article",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "date": "2026 Dec",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42532052/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43087914",
-      "title": "The ROAD Concept: A Mechanism-Guided Approach to Antimicrobial Therapy for Carbapenemase-Producing Bacteria.",
-      "abstract": "Carbapenemase-producing Gram-negative bacteria are among the most challenging pathogens encountered in contemporary infectious diseases and critical care practice. Although antimicrobial susceptibility testing remains the cornerstone of laboratory diagnosis, reliance on the minimum inhibitory concentration (MIC) in isolation is insufficient to predict clinical outcome. The activity of a given regimen is governed by an interplay of factors that extends well beyond the static, in vitro MIC value: the specific carbapenemase produced (Ambler class A, B or D), co-existing resistance determinants such as porin loss, efflux-pump over-expression and AmpC hyperproduction, the infecting species and its intrinsic resistome, the anatomical site of infection and the antibiotic exposure actually achievable there, and the markedly altered pharmacokinetics of critically ill patients. This narrative review synthesizes recent evidence, with an emphasis on literature published between 2021 and 2026, on the molecular epidemiology of carbapenemases; the mechanism-specific activity of novel beta-lactam/beta-lactamase-inhibitor combinations (ceftazidime-avibactam, meropenem-vaborbactam, imipenem-cilastat",
-      "source": "Biomedicines",
-      "authors": "Rodríguez Alejandro, Claverias Laura, Canadell Laura, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Nov 17",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087914/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43002231",
-      "title": "[Emergency medicine requirements for the resuscitation room and the resuscitation room team].",
-      "abstract": "The resuscitation room is the central interface between prehospital emergency medical services (EMS) and in-hospital emergency care for critically ill and severely injured patients. From an EMS perspective, requirements are defined for activation, prenotification, team structure, handover, overload management and feedback. Written activation and allocation criteria are required that are applicable in the prehospital setting and agreed upon by hospitals, emergency dispatch centres and EMS providers. Prenotification must take place through a continuously available, reliable communication channel, be actively acknowledged and enable transparent feedback on capacity. Paramedics must be authorised to activate the resuscitation room independently of the presence of an emergency physician. On arrival, a qualified and operational team with clearly identifiable roles should be available. Handover should be structured and as interruption-free as possible. The exploratory online survey showed that trauma resuscitation care is predominantly guideline-based and more often includes a written minimum staffing requirement. In nontrauma resuscitation care, written activation criteria and binding te",
-      "source": "Medizinische Klinik, Intensivmedizin und Notfallmedizin",
-      "authors": "Briegel Janika, Viergutz Tim, Häske David",
-      "pub_types": [
-        "English Abstract",
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Nov 09",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43002231/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42998837",
-      "title": "The efficacy and safety of micronutrient complementation in adults during the acute phase of critical illness: A retrospective cohort study.",
-      "abstract": "Critically ill patients often experience metabolic imbalances and potentially low micronutrient blood levels that worsen oxidative stress and impair immune function. Despite guideline recommendations, micronutrient complementation is inconsistently applied due to accessibility issues and the lack of validated assessment tools during acute critical illness. This retrospective cohort study evaluated the impact of early intravenous micronutrient complementation on clinical outcomes in ICU patients using real-world electronic medical record data. Adult ICU patients at National Taiwan University Hsinchu Branch from July 2024 to November 2025 who received parenteral nutrition (PN) for at least 24 hours were included. Patients were divided into a treatment group receiving micronutrients within 72 hours of ICU admission and a control group without complementation. Primary outcomes included in-hospital mortality and infectious complications after day 6 of PN; secondary outcomes included ICU/hospital length of stay, inflammatory and metabolic biomarkers, organ support needs, and refeeding syndrome incidence. Among 462 patients analyzed, 213 received early micronutrient therapy. Baseline char",
-      "source": "The American journal of the medical sciences",
-      "authors": "Kao Hua-Ling, Shao Wei-Chao",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Nov 07",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42998837/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42987438",
-      "title": "Sleep and circadian research across critical care settings and populations, 2000-2025: a layered bibliometric and science-mapping analysis.",
-      "abstract": "We characterised the growth, composition and intellectual structure of sleep and circadian research across critical care settings and populations from 2000 to 2025, with particular attention to the representation and citation visibility of Nursing-category journals. Web of Science Core Collection Article and Review records retrieved on 1 August 2026 yielded 4760 after deduplication. A deterministic title/author-keyword rule gave a field-central corpus of 1047 nested in an abstract-inclusive corpus of 3588. Two authors independently assessed a 200-record stratified sample. Growth, annual Nursing-category share and citations were modelled using log-linear, binomial logistic and negative binomial regression, respectively. Reporting followed the preliminary guideline for reporting bibliometric reviews of the biomedical literature (BIBLIO). The corpus held 859 Articles and 188 Reviews from 370 sources (29,660 citations; h-index 79), growing 15.30%/year (95% confidence interval [CI] 13.73-16.89). Nursing-category journals produced 21.2% of 2000-2024 records, with increasing annual odds (odds ratio [OR] 1.041, 95% CI 1.009-1.075; p = 0.013), but accounted for 13.3% of citations and 1 of t",
-      "source": "Intensive & critical care nursing",
-      "authors": "Toprak Hasan Burak, Taşkın Gürhan, Yamanel Hüseyin Levent",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Nov 05",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42987438/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42885870",
-      "title": "The Role of Family Needs in Emotional Distress Among Next of Kin of Critically Ill Patients: A Cross-Sectional Study.",
-      "abstract": "Next of kin of critically ill patients frequently experience distress. Although family needs have been associated with psychological outcomes, their potential role as a pathway linking clinical and relational factors to emotional distress remains poorly understood. To examine whether family needs mediate the relationships between ventilatory support, relationship to the patient and emotional distress among the next of kin of critically ill patients. A cross-sectional study was conducted in an adult Intensive Care Unit in Portugal between September 2024 and February 2025. Emotional distress was assessed using the Depression, Anxiety and Stress Scales-21 and family needs using the Family Needs Inventory in the Intensive Care Unit. Mediation analysis was performed using maximum likelihood estimation with bias-corrected bootstrap confidence intervals (5000 resamples). The study followed the A Guideline for Reporting Mediation Analyses (AGReMA) Statement. Data from 130 critically ill patient-next of kin dyads were analysed. Next of kin of patients receiving invasive mechanical ventilation and those with closer relational proximity (spouses and sons/daughters) reported significantly high",
-      "source": "Nursing in critical care",
-      "authors": "Regalado Bernardete Costa, Alvarelhão José Joaquim Marques, Simões João Filipe Fernandes Lindo",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Nov",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42885870/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42714474",
-      "title": "Rehabilitation and the post-intensive care syndrome across the recovery continuum: a narrative review.",
-      "abstract": "Improved survival from critical illness has produced a growing population of intensive care unit (ICU) survivors with new or worsened physical, cognitive, and mental-health impairment, defined as post-intensive care syndrome (PICS), and frequent distress among families/caregivers (PICS-family, PICS-F). This narrative review synthesises the evidence in adults treated in high-resource settings. Rather than a formal guideline process, we used a structured descriptive approach: for each recommendation, we identified the predominant study design, assessed the consistency of findings, summarised uncertainties, and assigned an evidence-strength label (high, moderate, low, or insufficient). We summarise the definition of PICS and its overlap with related constructs (post-sepsis morbidity, chronic critical illness, post-COVID conditions, and frailty); the mechanisms linking acute injury to persistent disability, including skeletal-muscle pathobiology, neuroinflammation, mitochondrial and neuroendocrine dysfunction, and epigenetic change; and the instruments assessing the three PICS core domains (recommending a two-step assessment approach), as well as quality of life, across the care contin",
-      "source": "Intensive care medicine",
-      "authors": "Schaller Stefan J, Cardoso Teresa, Eggmann Sabrina, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Nov",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42714474/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43032138",
-      "title": "Temporal patterns and adverse pregnancy outcomes of hypertensive disorders of pregnancy and gestational diabetes mellitus in Hebei Province, China, 2017-2023: a multicenter retrospective cohort study.",
-      "abstract": "Hypertensive disorders of pregnancy (HDP) and gestational diabetes mellitus (GDM) are common complications with overlapping metabolic, vascular, and inflammatory pathways. GDM is associated with fetal overgrowth but may also coexist with fetal growth restriction, particularly when placental vascular dysfunction is present. Regional evidence on recorded temporal patterns and joint maternal-neonatal outcomes remains limited in northern China. We analyzed 264,278 eligible singleton deliveries at ≥28 gestational weeks recorded in the Hebei Obstetric Critical Illness Monitoring System across 31 hospitals from 2017 to 2023. Pregnancies were classified as HDP alone, GDM alone, coexisting HDP and GDM, or unaffected. Multivariable logistic regression adjusted for maternal age, marital status, education, hospital level, gravidity, parity, prenatal examination frequency, and previous cesarean section. Sensitivity analyses examined center composition and hospital-specific random intercepts. Associations were interpreted as non-causal because important metabolic and behavioral covariates were unavailable. Of eligible deliveries, 11,708 (4.43%) had HDP alone, 18,600 (7.04%) had GDM alone, 2,138 ",
-      "source": "Frontiers in public health",
-      "authors": "Liu Li, Liu Suxin, Du Liyan, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Multicenter Study",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43032138/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42906879",
-      "title": "Clinical nutrition for critically ill patients: A practical appraisal of guideline gaps and perspectives for future research.",
-      "abstract": "Malnutrition and accelerated muscle wasting are frequent during critical illness and make nutritional support a central component of ICU care. Nutritional support is therefore central to ICU care, but its optimal timing, route, dose, and composition remain debated. Recent randomized trials have challenged the traditional objective of early full feeding and shifted practice toward progressive, phase-adapted, and tolerance-based nutrition. This narrative review compares current international guidelines for nutritional support in critically ill adults. Guidelines broadly agree that nutrition should be initiated early after clinical stabilization, acute-phase overfeeding should be avoided, energy and protein delivery should be increased progressively, and refeeding syndrome should be anticipated. However, important differences remain regarding acute-phase energy targets, protein dosing, enteral versus parenteral nutrition, supplemental parenteral nutrition, indirect calorimetry, and enriched enteral formulas. These discrepancies reflect differences in methodology, healthcare context, and interpretation of evidence largely derived from mechanically ventilated patients during the first I",
-      "source": "Clinical nutrition ESPEN",
-      "authors": "Pardo Emmanuel, Gobé Thibaut, Thibault Ronan",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Oct 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42906879/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42979465",
-      "title": "Pathophysiology-guided nutritional strategies for persistent inflammation, immunosuppression, and catabolism syndrome: an immunometabolic perspective.",
-      "abstract": "Persistent inflammation, immunosuppression, and catabolism syndrome (PICS) is a phenotype of chronic critical illness characterized by unresolved inflammation, impaired immune competence, sustained catabolism, skeletal muscle loss, recurrent infections, and poor functional recovery. Although guideline-based nutritional support remains fundamental, persistent immunometabolic abnormalities may limit responsiveness to nutrient delivery and contribute to anabolic resistance, impaired substrate utilization, and defective tissue repair. This mini-review examines biological mechanisms limiting nutritional responsiveness in PICS and evaluates evidence for pathophysiology-guided nutritional strategies. A structured literature search of PubMed/MEDLINE, Embase, and Web of Science was conducted from database inception through September 6, 2026, prioritizing English-language clinical guidelines, clinical studies, and mechanistic or translational evidence relevant to PICS, critical illness, nutritional responsiveness, and immunometabolic nutrition. We propose a framework addressing major barriers to recovery through strategies to restore anabolic responsiveness with protein, leucine, and rehabil",
-      "source": "Frontiers in immunology",
-      "authors": "Wu Zhiyang, Yao Bo",
-      "pub_types": [
-        "Journal Article",
-        "Review",
-        "Research Support, Non-U.S. Gov't"
-      ],
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42979465/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42880916",
-      "title": "[Correlation between acute kidney injury diagnosed by serum creatinine and urine output criteria and short-term prognosis in critically ill patients following non-cardiac surgery].",
-      "abstract": "To analyze the correlation between acute kidney injury (AKI) diagnosed by elevated serum creatinine (Scr) versus only meeting the urine output (UO) reduction criteria and short-term adverse outcomes in critically ill patients following non-cardiac surgery, and to evaluate the association between even mild elevations in Scr and clinical outcomes furthermore. This study was a secondary analysis of data from a prospective cohort study. A total of 1020 non-cardiac surgery adults admitted to the intensive care unit (ICU) of Peking University First Hospital from May 20, 2019 to March 7, 2022 were included. According to Kidney Disease: Improving Global Outcomes (KDIGO) guideline, AKI patients were classified into two groups: the AKI-Scr group (those meeting the Scr elevation criteria) and the AKI-UO group (those fulfilling only the UO reduction criteria). The primary outcome was in-hospital mortality in patients with AKI, and the secondary outcomes were major renal adverse events, post-operative renal replacement therapy (RRT), postoperative complications, postoperative mechanical ventilation time, ICU stay, postoperative hospital stay, total hospital stay, and total medical costs. Multiv",
-      "source": "Beijing da xue xue bao. Yi xue ban = Journal of Peking University. Health sciences",
-      "authors": "Xie Fangfei, Xie Min, Zhou Weijie, et al.",
-      "pub_types": [
-        "English Abstract",
-        "Journal Article"
-      ],
-      "date": "2026 Oct 18",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42880916/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42613789",
-      "title": "Fiber and fluid administration and the risk of constipation in critically ill adults on mechanical ventilation: A prospective cohort study.",
-      "abstract": "Constipation is a common complication in critically ill patients and has been associated with adverse clinical outcomes. However, the role of enteral nutrition composition, particularly fiber and fluid administration, remains unclear. The aim of this study was to evaluate the association between dietary fiber and fluid administration and constipation in invasive mechanical ventilated critically ill adults. We conducted a prospective cohort study including 74 critically ill adults requiring invasive mechanical ventilation and enteral nutrition. Patients were followed for up to 144 h from initiation of mechanical ventilation. Fiber and total fluid administration were evaluated as time-varying exposures. Constipation was defined as absence of defecation within 144 h. Discrete-time survival analysis was used to assess associations. Constipation occurred in 54% of patients. Time to first defecation ranged from 48 to 504 h. Most patients (97.3%) received early enteral nutrition, although fiber and fluid delivery were frequently below guideline-recommended targets. No significant association was observed between fiber intake or fluid administration and constipation after adjustment, with ",
-      "source": "JPEN. Journal of parenteral and enteral nutrition",
-      "authors": "Lamoyi-Domínguez Paola Renata, Rodríguez-Moguel Nadia Carolina, Pedroza-Terán Lourdes Guadalupe, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2026 Oct",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42613789/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42612524",
-      "title": "Nutrition management in critically ill surgical patients: a clinical practice guideline appraisal and synthesis.",
-      "abstract": "Critically ill surgical patients are particularly vulnerable to inadequate nutritional intake due to surgery, trauma, treatment-related interruptions, and hypermetabolic stress. Clinical practice guidelines (CPGs) are important for guiding nutritional management in this population, but specific recommendations remain limited. Therefore, this systematic review aimed to evaluate the methodological quality of CPGs related to nutritional management in critically ill surgical patients and to synthesize their recommendations. Comprehensive bibliographic searches were conducted across six literature databases and ten guideline repositories to identify CPGs published between January 2005 and November 2025. Professional society websites and relevant grey literature sources were also searched. Data on guideline characteristics and development methodology were extracted. The methodological quality of included guidelines was appraised using the Appraisal of Guidelines for Research and Evaluation II (AGREE II), and the quality of recommendations using the AGREE-Recommendation Excellence (AGREE-REX). Recommendations relevant to nutritional management in critically ill surgical patients were then",
-      "source": "Clinical nutrition (Edinburgh, Scotland)",
-      "authors": "Xin Chen, Luo Yuhong, Liu Yuhua, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2026 Oct",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42612524/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42485467",
-      "title": "Individualizing post-ICU nutrition: from guideline intent to bedside practice.",
-      "abstract": "Survivorship of critical illness has increased, shifting attention toward recovery and long-term outcomes. Post-ICU nutrition is emerging as a clinically relevant, yet underperforming contributor to functional recovery and quality of life. Persistent nutritional inadequacy reflects insufficiently defined physiological requirements and limited implementable evidence-based guidance during ICU recovery. Energy and protein delivery sharply decline after ICU discharge, despite persistent metabolic demands. Underfeeding can result from the absence of recovery-specific targets, patient-level barriers (e.g. appetite loss, dysphagia, fatigue), and fragmented care transitions, including premature feeding-tube removal and suboptimal monitoring of oral intake. Structured patient and family engagement can help operationalize individualized nutritional strategies and improve feasibility without substantial resource burden, acting as continuity agents. Post-ICU nutritional failure reflects combined physiological and implementation challenges. Clinicians should recognize the post-ICU hospitalization period as a potential 'metabolic danger zone', requiring a shift from acute-phase restrictive feedi",
-      "source": "Current opinion in critical care",
-      "authors": "Leemans Oona, Rosseel Zenzi, Pichard Claude, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Oct 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42485467/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42831012",
-      "title": "ICU-Associated Exposure Keratopathy and Preventable Corneal Blindness: A Clinical Review.",
-      "abstract": "Exposure keratopathy is an ocular surface injury caused by prolonged corneal exposure, most often from incomplete eyelid closure. Critical illness can intensify exposure through reduced blinking, chemosis, impaired corneal reflexes, sedation, mechanical ventilation, and tear film instability. This narrative clinical review synthesizes contemporary evidence on epidemiology, mechanisms, risk factors, bedside assessment, prevention, protocol implementation, and care in resource-constrained intensive care units (ICUs). PubMed/MEDLINE was searched for English language literature from January 2000 through 15 September 2026, supplemented by reference list and guideline searches. Systematic reviews, randomized trials, cohort studies, quality improvement reports, and relevant guidance were prioritized. Pooled evidence indicates that exposure keratopathy is common among critically ill patients, and recent trials support scheduled lubrication, eyelid closure support, and moisture chamber approaches, particularly when the cornea remains exposed. Fluorescein assessment and clear ophthalmology referral criteria improve detection of epithelial injury and complications that threaten vision. The re",
-      "source": "Clinical ophthalmology (Auckland, N.Z.)",
-      "authors": "Omar Abdullahi Abdirahman",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42831012/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42871092",
-      "title": "Case report: Fatal hematogenous gastrosplenic mucormycosis in an immunocompetent adult following sigmoid perforation, septic shock, and short-term stress glucocorticoids.",
-      "abstract": "Mucormycosis is an aggressive angioinvasive fungal infection that predominantly affects chronically immunosuppressed individuals. Hematogenous dissemination of  We report a fatal case of synchronous gastric perforation and total splenic infarction secondary to hematogenous  This case delivers three critical clinical takeaways. First, even brief stress-dose glucocorticoids may induce sufficient transient immune paralysis to permit life-threatening hematogenous mucormycosis in patients without chronic underlying immunosuppression, acting as one potential contributing factor alongside sepsis-related critical-illness immune dysfunction. Second, empirical carbapenem plus echinocandin regimens, commonly used in ICUs, lack activity against",
-      "source": "Frontiers in fungal biology",
-      "authors": "Liu Jiewei, Zhang Wei, Chen Hua",
-      "pub_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "date": "2026",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
-      "category": "Clinical Trial",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08668_z",
+      "title": "Pharmacotherapy expertise in the intensive care unit: a European Society of Intensive Care Medicine position paper",
+      "abstract": "",
+      "source": "Intensive Care Medicine",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 09",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08668-z",
+      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -1300,14 +791,14 @@
       "highlighted": false
     },
     {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08675_0",
-      "title": "Phenotype or trajectory? Rethinking failure to liberate from mechanical ventilation",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08679_w",
+      "title": "From data to decisions: machine learning for real-time hemodynamic control in the ICU",
       "abstract": "",
       "source": "Intensive Care Medicine",
       "authors": "",
       "pub_types": [],
       "date": "2026 Dec 07",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08675-0",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08679-w",
       "category": "Research Article",
       "highlighted": false
     },
@@ -1324,14 +815,14 @@
       "highlighted": false
     },
     {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08679_w",
-      "title": "From data to decisions: machine learning for real-time hemodynamic control in the ICU",
+      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08675_0",
+      "title": "Phenotype or trajectory? Rethinking failure to liberate from mechanical ventilation",
       "abstract": "",
       "source": "Intensive Care Medicine",
       "authors": "",
       "pub_types": [],
       "date": "2026 Dec 07",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08679-w",
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08675-0",
       "category": "Research Article",
       "highlighted": false
     },
@@ -1345,6 +836,30 @@
       "date": "2026 Dec 07",
       "url": "https://link.springer.com/article/10.1007/s00134-026-08691-0",
       "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2856712",
+      "title": "A Review of Hip Fractures—Reply",
+      "abstract": "In Reply We appreciate the letters about our Review article on hip fracture. We agree with Dr Gottlieb’s evidence-based comments that regional anesthesia for hip fracture surgery may lead to better pain control and reduced risk for delirium. In general, we agree that regional anesthesia is an important consideration in the treatment of patients with acute hip fracture. Although this regional anesthesia approach may be favored, there are many variations in regional anesthesia techniques, such as central neuraxial anesthesia (spinal and epidural), as well as peripheral nerve blocks, including fascia iliaca compartment block, pericapsular nerve group block, femoral nerve block, or even combinations. We did not include a discussion of regional anesthesia in our Review because of the complexity of choices. The uptake of regional anesthesia for patients who have sustained a hip fracture has not been as high as guidelines would recommend. Some of the challenges include positioning of patients on their side for neuraxial anesthesia and taking into account potential issues such as use of antithrombotic medications, which are discussed in more recent systematic reviews than the Cochrane revi",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 08",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2856712",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2856711",
+      "title": "Finerenone and CKD Due to Glomerular Diseases—Reply",
+      "abstract": "In Reply We thank Dr Xiao and colleagues for their thoughtful comments regarding corticosteroid use among patients with IgAN enrolled in the FIND-CKD trial.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 08",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2856711",
+      "category": "Clinical Trial",
       "highlighted": false
     }
   ]
