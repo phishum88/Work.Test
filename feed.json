@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-17T12:04:20.810972+00:00",
-  "count": 90,
+  "generated": "2026-12-20T11:22:51.428707+00:00",
+  "count": 86,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -154,6 +154,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42909501",
+      "title": "When to stop kidney replacement therapy in critically ill children: current evidence and practical considerations from a pediatric critical care nephrology perspective.",
+      "abstract": "Kidney replacement therapy (KRT) is a life-saving intervention for critically ill children with severe acute kidney injury (AKI). However, the optimal timing of KRT liberation remains uncertain, and decisions regarding treatment discontinuation are among the least standardized aspects of AKI management. Whereas the timing of KRT initiation has been extensively investigated, evidence guiding KRT liberation in children remains scarce. Successful liberation requires balancing the risks of premature discontinuation against those of unnecessarily prolonged extracorporeal support. KRT liberation is best conceptualized as a process requiring both clinical readiness and sufficient renal recovery. Current pediatric evidence indicates that urine output is the clinical variable most consistently associated with successful liberation, whereas other factors, such as structural kidney biomarkers, are promising but have yet to be validated. Adult studies provide valuable physiological and conceptual insights but cannot be directly extrapolated to children because of important developmental and disease-specific differences. A structured approach based on predefined renal recovery criteria, interpr",
+      "source": "Pediatric nephrology (Berlin, Germany)",
+      "authors": "Ceschia Giovanni, Vidal Enrico",
+      "pub_types": [
+        "Review",
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42909501/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42906290",
       "title": "Exploring and strengthening day-to-day teamwork in critical care: a qualitative study.",
       "abstract": "To examine how teamwork is enacted, constrained, and strengthened in the day-to-day practice of critical care units, and to identify participant suggested approaches to strengthen teamwork. This qualitative study used interpretive description to explore clinicians' experiences of teamwork in critical care. Thirty-five healthcare professionals from six Canadian provinces participated in semi-structured interviews. Participants represented diverse roles, including nurses, physicians, respiratory therapists, pharmacists, and allied health professionals. Interviews were analyzed using an inductive and interpretive process involving open coding, constant comparison, and iterative theme development. Reflexivity was integrated throughout data collection and analysis to support credibility and interpretive coherence. Teamwork in critical care was described as a multidimensional social process shaped by four interconnected themes: (1) relational practice built through familiarity, trust, and shared experience; (2) leadership, hierarchy, and unit culture, including the ways relational power shaped psychological safety and collaboration; (3) communication and coordination challenges; and (4) ",
@@ -165,6 +180,20 @@
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42906290/",
       "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42887845",
+      "title": "Early nocturnal care disruption and the hazard of incident ICU delirium in critically ill adults: A target-trial emulation in MIMIC-IV.",
+      "abstract": "Nighttime care contacts fragment sleep and are often invoked as a contributor to intensive care delirium. Whether a higher intensity of those contacts early in the stay is associated with later incident delirium is unclear. Sicker, more sedated patients are monitored more often overnight and are also more likely to become delirious. We emulated a target trial in MIMIC-IV version 3.1. Adults were eligible if the first intensive care stay lasted at least 48 h and the delirium screen was negative at that landmark. High exposure was a nocturnal contact rate above the cohort median, built from vital-sign charting, laboratory draws, and bedside medication administrations between 22:00 and 05:59 and divided by 16 nocturnal hours. Follow-up for incident delirium began at the landmark. We estimated the hazard ratio with stabilized inverse-probability weights and a pooled-logistic survival model. Of 12,922 eligible stays, 2,862 developed incident delirium. High nocturnal care-contact intensity was associated with a higher hazard (adjusted hazard ratio 1.43, 95% confidence interval 1.27 to 1.60). The hazard rose across tertiles of the contact rate and was higher for vital-sign charting and ph",
+      "source": "The American journal of medicine",
+      "authors": "Msemakweli January G, Nyambod Fabrice T, Mbogo Alex J, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42887845/",
+      "category": "Clinical Trial",
       "highlighted": false
     },
     {
@@ -221,8 +250,7 @@
       "pub_types": [
         "Journal Article",
         "Systematic Review",
-        "Meta-Analysis",
-        "Review"
+        "Meta-Analysis"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42801872/",
@@ -237,8 +265,7 @@
       "authors": "Greaves P Jane, Erfani Goran, Simpson Dominic, et al.",
       "pub_types": [
         "Journal Article",
-        "Systematic Review",
-        "Review"
+        "Systematic Review"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42772206/",
@@ -349,32 +376,18 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43134137",
-      "title": "VR-Based Art-Making Intervention for Delirium Symptoms and Psychological Recovery in Coronary Intensive Care Patients: A Randomized Controlled Trial.",
-      "abstract": "Patients in intensive care units frequently experience delirium, psychological distress and spiritual challenges that impair recovery. Although virtual reality (VR) interventions show psychological benefits, evidence on VR-based art-making interventions in critically ill patients remains limited. To evaluate the effects of a VR-based art-making intervention on delirium symptoms, anxiety, state anger, mental and spiritual recovery and physiological parameters in patients admitted to a coronary intensive care unit. This prospective, parallel-group randomized controlled trial randomly allocated coronary intensive care patients to a VR-based art-making intervention group or a routine care control group. The intervention group completed three immersive VR art-making sessions alongside standard care. Outcomes were assessed with the Nursing Delirium Screening Scale (Nu-DESC), State Anger Scale, Integrated Anxiety Stress Scale and Mini Service User Recovery Evaluation Scale (Mini-SeRvE), plus physiological measurements. Anxiety/stress, state anger, delirium and mental and spiritual recovery were the registered primary outcomes, analysed with Holm correction for multiplicity. Between-group ",
-      "source": "Nursing in critical care",
-      "authors": "Çevik Seher, Özden Gürkan, Ceviz Ahmet, et al.",
+      "id": "pmid_43199143",
+      "title": "Transforming high risk NICU follow up - a critical bridge to optimizing lifelong health.",
+      "abstract": "High risk follow-up remains critically important for infants who receive neonatal intensive care. However, there is marked variability in how programs define and prioritize which infants should be included and there is poor compliance for those who are referred. The plan for post-NICU follow-up should be based on assessment of infant risk prior to discharge in conjunction with family needs and abilities. High risk infant follow up (HRIF) personnel must be committed to the process of assisting the family through the infant's transition from the NICU, supporting high-level medical care in the home setting, and advocacy for early interventions and educational resources as needed. Ideally, high-risk NICU infants should have the benefit of a medical home, which would collaborate with the multi-disciplinary HRIF. The goals for this coordinated team are to recognize and provide specialized care for those with complex medical needs and periodic neurodevelopmental and health surveillance for all patients through childhood. Health providers need to work closely with community resources and educational services on behalf of these children to promote resilience and optimize outcomes. The proce",
+      "source": "The journal of maternal-fetal & neonatal medicine : the official journal of the European Association of Perinatal Medicine, the Federation of Asia and Oceania Perinatal Societies, the International Society of Perinatal Obstetricians",
+      "authors": "Kilbride Howard, McGowan Elisabeth C",
       "pub_types": [
         "Journal Article",
-        "Randomized Controlled Trial"
+        "Review"
       ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43134137/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43133595",
-      "title": "Navigating Critical Illness and Recovery: Experiences of Former ICU Patients, Family Members and Healthcare Professionals.",
-      "abstract": "Critical illness may result in persistent physical, psychological, cognitive, social and existential challenges that begin during intensive care and continue throughout recovery. Although research has examined experiences of critical illness and recovery, patients, family members and healthcare professionals are often studied separately, limiting understanding of experiences across the trajectory of critical illness and recovery from multiple stakeholder perspectives. To explore experiences of critical illness and recovery across the trajectory from the ICU stay through subsequent hospital care and into everyday life at home, drawing on the perspectives of former ICU patients, family members and ICU healthcare professionals. Secondary qualitative analysis of semi-structured interview data collected to inform development of a core outcome set for adult ICU patients. Data were analysed using the Framework Method. Eighty-two interviews were conducted with former ICU patients (n = 27), family members (n = 25) and ICU healthcare professionals (n = 30) in Denmark. Participants described critical illness and recovery as a prolonged and multidimensional process characterised by interconnec",
-      "source": "Nursing in critical care",
-      "authors": "Holm Anna, Kjær Maj-Brit Nørregaard, Bruun Camilla Rahbek Lysholm, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Jan",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43133595/",
-      "category": "Research Article",
+      "date": "2027 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199143/",
+      "category": "Review",
       "highlighted": false
     },
     {
@@ -458,8 +471,7 @@
       "authors": "Johnson Gideon U, Li Xiaoyang, Zhang Mengying, et al.",
       "pub_types": [
         "Journal Article",
-        "Scoping Review",
-        "Review"
+        "Scoping Review"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43057194/",
@@ -637,9 +649,10 @@
       "source": "Journal of critical care",
       "authors": "Nakahara Shun, Velarde-Pineda Ana-Alicia, Romero Bonifaz Christian A, et al.",
       "pub_types": [
-        "Systematic Review",
+        "Comparative Study",
         "Journal Article",
-        "Meta-Analysis"
+        "Meta-Analysis",
+        "Systematic Review"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42981695/",
@@ -658,20 +671,6 @@
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42976438/",
       "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42966059",
-      "title": "Vitamin D supplementation is associated with reduced requirement for mechanical ventilation in patients with pneumonia: a large-scale, propensity-score-matched retrospective cohort study from MIMIC-IV.",
-      "abstract": "Vitamin D plays an important role in host immune defense against infection. However, the potential prognostic benefit of vitamin D supplementation in patients with pneumonia remains unclear. This study aimed to investigate the association between vitamin D supplementation and clinical outcomes among patients with pneumonia. We conducted a retrospective cohort study using the Medical Information Mart for Intensive Care IV database. Patients with pneumonia were included and categorized into early vitamin D supplementation and non-supplementation groups. Baseline characteristics were balanced using propensity score matching. The primary outcome was the requirement for mechanical ventilation. Secondary outcomes included length of hospital stay, new ICU admission, in-hospital and 28-day mortality. Kaplan-Meier analysis and multivariable Cox proportional hazards regression were performed. A total of 13 092 eligible patients were included: 859 in the vitamin D supplementation group and 12 233 in the non-supplementation group. After PSM (n = 1716), early vitamin D supplementation was significantly associated with a lower requirement for mechanical ventilation (5.83% versus 9.56%, P = 0.004",
-      "source": "Nutrition (Burbank, Los Angeles County, Calif.)",
-      "authors": "Xiao Shengjie, Qin Mubing, Lu Xin, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42966059/",
-      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -788,6 +787,7 @@
       "authors": "Leland Shannon, Bank Hannah, Shvilkina Tatyana, et al.",
       "pub_types": [
         "Journal Article",
+        "Multicenter Study",
         "Randomized Controlled Trial"
       ],
       "date": "2027 Feb",
@@ -804,8 +804,7 @@
       "pub_types": [
         "Journal Article",
         "Systematic Review",
-        "Meta-Analysis",
-        "Review"
+        "Meta-Analysis"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42981693/",
@@ -836,8 +835,7 @@
       "authors": "Iryanidar Irma, Mukai Kanae, Nakajima Yukari, et al.",
       "pub_types": [
         "Journal Article",
-        "Scoping Review",
-        "Review"
+        "Scoping Review"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42868959/",
@@ -852,8 +850,7 @@
       "authors": "Koppelkamm Lilly, Eicher Martin, Nydahl Peter, et al.",
       "pub_types": [
         "Journal Article",
-        "Systematic Review",
-        "Review"
+        "Systematic Review"
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42849168/",
@@ -954,6 +951,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43211834",
+      "title": "Beyond Propofol: The Multifactorial Puzzle of Severe Hypertriglyceridemia in Critical Illness.",
+      "abstract": "Severe hypertriglyceridemia is a multifactorial metabolic complication of critical illness that may lead to acute pancreatitis and multiorgan failure. In the intensive care unit (ICU), triglyceride accumulation results from both illness-related metabolic derangements and common therapeutic exposures, yet no ICU-specific guidelines currently address its management. Drawing on an illustrative clinical case and the available evidence, we discuss the pathophysiology of ICU-acquired hypertriglyceridemia and propose a practical, stepwise, hypothesis-generating framework for its evaluation and management. Available therapeutic strategies include identification and modification of reversible causes, therapeutic plasma exchange as an individualized rescue option for rapid triglyceride reduction in selected cases, reduction of total energy intake and of intravenous lipid provision, and oral lipid-lowering therapy when enteral administration becomes feasible. A management algorithm is proposed to guide clinicians through these interventions in a stepwise manner; however, it should not be considered as a validated clinical decision rule or guideline. Given the limited high-quality evidence and",
+      "source": "Clinical nutrition ESPEN",
+      "authors": "Voinič Magdalena, Kutnik Paweł, Casaer Michael P, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec 18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211834/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43194542",
       "title": "What's new in vitamin K biology and therapy?",
       "abstract": "Vitamin K is still assessed by prothrombin time, although most vitamin K-dependent proteins function outside clotting. The review covers evidence published since 2025. Functional extrahepatic deficiency, detected by PIVKA-II or dephospho-uncarboxylated matrix Gla protein (dp-ucMGP), is common: PIVKA-II is the most sensitive available marker of hepatic vitamin K insufficiency. It rises well before the international normalised ratio (INR) and can reveal subclinical deficiency while the INR is still normal. Supplementation reliably corrects these biomarkers; however, randomised trials in osteoporosis and chronic kidney disease have not improved bone density, fracture risk or vascular calcification, and a 2026 cohort meta-analysis shows only a nonsignificant trend towards fewer fractures with higher intake.Two European randomised trials (VitaK-CAC, the Netherlands; DANCODE, Denmark) show that menaquinone-7, alone or with vitamin D, slows progression of still-active coronary calcification, whereas established valvular calcification is not reversed. In a UK Biobank cohort analysis, vitamin K intake (phylloquinone rather than menaquinone) was associated with lower atherosclerotic risk, wh",
@@ -1011,6 +1023,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42906879",
+      "title": "Clinical nutrition for critically ill patients: A practical appraisal of guideline gaps and perspectives for future research.",
+      "abstract": "Malnutrition and accelerated muscle wasting are frequent during critical illness and make nutritional support a central component of ICU care. Nutritional support is therefore central to ICU care, but its optimal timing, route, dose, and composition remain debated. Recent randomized trials have challenged the traditional objective of early full feeding and shifted practice toward progressive, phase-adapted, and tolerance-based nutrition. This narrative review compares current international guidelines for nutritional support in critically ill adults. Guidelines broadly agree that nutrition should be initiated early after clinical stabilization, acute-phase overfeeding should be avoided, energy and protein delivery should be increased progressively, and refeeding syndrome should be anticipated. However, important differences remain regarding acute-phase energy targets, protein dosing, enteral versus parenteral nutrition, supplemental parenteral nutrition, indirect calorimetry, and enriched enteral formulas. These discrepancies reflect differences in methodology, healthcare context, and interpretation of evidence largely derived from mechanically ventilated patients during the first I",
+      "source": "Clinical nutrition ESPEN",
+      "authors": "Pardo Emmanuel, Gobé Thibaut, Thibault Ronan",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Dec",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42906879/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42859779",
       "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition).",
       "abstract": "Acute kidney injury (AKI) is a common and severe complication in critically ill patients, associated with high morbidity and mortality. Renal replacement therapy (RRT) is a vital life-support modality for critically ill patients with AKI. However, there remains a lack of unified clinical standards for core issues including the timing of RRT initiation, treatment modality, anticoagulation strategy, and weaning from RRT. In response, the Chinese Society of Critical Care Medicine organized a multidisciplinary expert panel to develop the \"Clinical practice guideline for RRT in critically ill patients with AKI (2026 edition)\" in accordance with the GRADE approach for grading evidence quality. This guideline was developed through systematic literature retrieval, meta-analysis, and evidence-based medical evidence synthesis, followed by multiple rounds of manuscript review and revision via online and offline meetings of the working group, and final approval by the Standing Committee of the Society. A total of 34 recommendations were finalized, covering key clinical topics including timing of RRT initiation, establishment and maintenance of vascular access, selection of treatment modalities",
@@ -1050,6 +1077,21 @@
       ],
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43168879/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43214863",
+      "title": "A Narrative Review of Magnesium Therapy in Hospital Practice: Established Indications, Unresolved Questions, and Safe Prescribing.",
+      "abstract": "Magnesium is essential for neuromuscular function, cardiac electrophysiology, and electrolyte homeostasis, but physiological plausibility does not establish therapeutic benefit. This narrative review synthesizes randomized trials, evidence reviews, clinical guidelines, and product labeling available through October 2026 to assess hospital indications, dosing, monitoring, and toxicity. Magnesium sulfate is established for preventing and treating eclamptic seizures. Antenatal administration before early preterm birth reduces cerebral palsy, although benefit at 30-34 weeks remains uncertain. Intravenous magnesium is a guideline-supported adjunct for recurrent torsades de pointes with QT prolongation, but not for polymorphic ventricular tachycardia with a normal QT interval or routine cardiac arrest. In severe acute asthma, pooled evidence suggests fewer admissions, whereas the largest trial was inconclusive. Magnesium may improve short-term rate control in acute atrial fibrillation, but prophylaxis after cardiac surgery remains unresolved. Large randomized trials found no clinical benefit in acute myocardial infarction, stroke, or aneurysmal subarachnoid hemorrhage. Evidence for exace",
+      "source": "Cureus",
+      "authors": "Zavaleta-Monestel Esteban, Rocha-Romero Abraham, Castro-Gamboa José A, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2026 Nov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214863/",
       "category": "Guideline / Consensus",
       "highlighted": false
     },
@@ -1140,21 +1182,6 @@
       ],
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43032138/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42906879",
-      "title": "Clinical nutrition for critically ill patients: A practical appraisal of guideline gaps and perspectives for future research.",
-      "abstract": "Malnutrition and accelerated muscle wasting are frequent during critical illness and make nutritional support a central component of ICU care. Nutritional support is therefore central to ICU care, but its optimal timing, route, dose, and composition remain debated. Recent randomized trials have challenged the traditional objective of early full feeding and shifted practice toward progressive, phase-adapted, and tolerance-based nutrition. This narrative review compares current international guidelines for nutritional support in critically ill adults. Guidelines broadly agree that nutrition should be initiated early after clinical stabilization, acute-phase overfeeding should be avoided, energy and protein delivery should be increased progressively, and refeeding syndrome should be anticipated. However, important differences remain regarding acute-phase energy targets, protein dosing, enteral versus parenteral nutrition, supplemental parenteral nutrition, indirect calorimetry, and enriched enteral formulas. These discrepancies reflect differences in methodology, healthcare context, and interpretation of evidence largely derived from mechanically ventilated patients during the first I",
-      "source": "Clinical nutrition ESPEN",
-      "authors": "Pardo Emmanuel, Gobé Thibaut, Thibault Ronan",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2026 Oct 22",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42906879/",
       "category": "Guideline / Consensus",
       "highlighted": false
     },
@@ -1260,78 +1287,6 @@
       ],
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08685_y",
-      "title": "Febrile stroke and HLH in the ICU? Skin in the game",
-      "abstract": "",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08685-y",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___link_springer_com_article_10_1007_s00134_026_08700_2",
-      "title": "Surviving sepsis is not the end: towards human-centred recovery",
-      "abstract": "",
-      "source": "Intensive Care Medicine",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://link.springer.com/article/10.1007/s00134-026-08700-2",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855467",
-      "title": "Inhaled Sedation in Acute Respiratory Failure",
-      "abstract": "Critically ill patients receiving invasive mechanical ventilation for acute hypoxemic respiratory failure or acute respiratory distress syndrome often require continuous sedation to ensure comfort, facilitate lung-protective ventilation, and prevent self-inflicted lung injury. However, conventional intravenous sedatives carry a high burden of adverse events: benzodiazepines are linked to delirium and coma, propofol can cause hemodynamic instability or infusion syndrome, and α-2 agonists like dexmedetomidine may precipitate bradycardia or prove insufficient for deep sedation. Consequently, finding a sedative strategy that achieves optimal patient comfort without accumulating toxicity remains a major clinical challenge.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855467",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855465",
-      "title": "Inhaled Sedation Strategy for Acute Hypoxemic Respiratory Failure",
-      "abstract": "Acute hypoxemic respiratory failure is common in the intensive care unit (ICU), and patients typically require sedation for ventilator-associated discomfort. Sedation using intravenous medications, particularly at high doses, is associated with important adverse effects, including hypotension, prolonged duration of mechanical ventilation, and delirium. A potential alternative approach is to use inhaled anesthetic agents because they may have fewer adverse effects, but these agents are typically only used in the operating room, not in the ICU. In this issue of JAMA, Jerath and colleagues report the findings of a pragmatic, open-label, randomized clinical trial (the SAVE-ICU study) to determine the effectiveness of a strategy of inhaled anesthesia plus intravenous sedation vs intravenous sedation alone. SAVE-ICU found that in mechanically ventilated adults with acute hypoxemic respiratory failure, inhaled sedation using isoflurane with intravenous adjuncts as clinically needed did not reduce hospital mortality compared with intravenous sedation (42.5% vs 43.8%; risk ratio, 0.98 [95% CI, 0.84 to 1.14]; P = .85). This Editor’s Note discusses several aspects of the study that factored i",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855465",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855464",
-      "title": "Isoflurane in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure",
-      "abstract": "This randomized clinical trial evaluates whether an inhaled sedation strategy lowers hospital mortality compared with usual care intravenous sedation strategy in mechanically ventilated adults with acute hypoxemic respiratory failure from non-COVID respiratory failure or COVID-19.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855464",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855461",
-      "title": "Isoflurane-Based Inhaled Sedation in Mechanically Ventilated Adults With Acute Hypoxemic Respiratory Failure Research Summary",
-      "abstract": "This trial evaluated whether inhaled sedation using isoflurane could lower hospital mortality vs usual intravenous (IV) sedation in mechanically ventilated adults with acute hypoxemic respiratory failure (AHRF).",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 15",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855461",
       "category": "Clinical Trial",
       "highlighted": false
     }
