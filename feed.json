@@ -1,11 +1,41 @@
 {
-  "generated": "2026-12-21T13:48:50.539607+00:00",
-  "count": 86,
+  "generated": "2026-12-24T12:57:04.227236+00:00",
+  "count": 95,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
   "claude_error": null,
   "articles": [
+    {
+      "id": "pmid_43118555",
+      "title": "Distinguishing correctable representation artefacts from residual temporal shift in EHR-based clinical prediction: a 10-year intensive-care tuberculosis cohort.",
+      "abstract": "Electronic health record (EHR)-based prediction models are usually selected by contemporaneous validation, although the representations on which they rely may change before deployment. We examined whether richer structured features and clinical text models improved temporal generalisability and whether specific representation changes were reversible. This retrospective study included 1,901 intensive-care admissions with tuberculosis (2015-2025). Models were developed in 2015-2022 (n = 1,568) and evaluated once in 2023-2025 (n = 333). We compared five structured feature sets, character n-gram TF-IDF models, and a chunked Chinese BERT classifier, reporting admission-level bootstrap 95% confidence intervals (CIs). Era AUC, availability drift, note composition, controlled ablations, and development-period recalibration were used to investigate mechanisms; because the original representation audit used temporal-period information, it was repeated with development data only. The 16-variable audit-informed core set had the highest temporal AUC point estimates (logistic regression 0.648, 95% CI 0.586-0.710), but its intervals overlapped those of richer sets. A non-normalised 42-variable sp",
+      "source": "International journal of medical informatics",
+      "authors": "Lai Shengtao",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Mar 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118555/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43228707",
+      "title": "Psychometric Properties of the Norwegian IPREA-N Questionnaire for Assessing Discomfort in Intensive Care: A Cross-Sectional Validation Study.",
+      "abstract": "To translate the \"Inconforts des patients de Reanimation\" (IPREA) questionnaire into Norwegian (IPREA-N) and to test its psychometric properties in a study assessing discomfort in ICU patients. The 18-item IPREA questionnaire was translated from French to Norwegian in accordance with established guidelines. In a cross-sectional, multicenter study involving five Norwegian ICUs, patients rated their discomfort using the IPREA-N on a 0-10 Numeric Rating Scale, with a free-text field for additional discomfort and yes/no questions about confusion-related discomfort. Response factor structure, floor/ceiling effects, Cronbach α, and instrument applicability are reported. A total of 250 patients were included, with a mean age of 63.3 years (SD 15.9), and 61% male. Respiratory failure was the most common reason for ICU admission (27%). The IPREA-N demonstrated strong internal consistency (Cronbach's α = 0.83), minimal ceiling effects (below 11%), and substantial floor effects (above 21%). The highest mean discomfort scores (range 0-10) were thirst (4.7, SD 3.5), pain (4.4, SD 3.3), sleep deprivation (4.4, SD 3.5), and being surrounded by perfusion lines/devices (4.3, SD 3.3); the lowest wer",
+      "source": "Acta anaesthesiologica Scandinavica",
+      "authors": "Berntzen Helene, Johansen Edda, Petosic Antonija, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Validation Study",
+        "Multicenter Study"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43228707/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
     {
       "id": "pmid_43050885",
       "title": "Therapeutic lactate in critically ill patients: Fuel, fluid, or drug?",
@@ -273,6 +303,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42763218",
+      "title": "Emergency management of extreme hyperbilirubinemia.",
+      "abstract": "Extreme hyperbilirubinemia is rare and considered a medical emergency. The American Academy of Pediatrics (AAP) recommends shortening any delay in the diagnosis and treatment of these cases. However, the critical care monitoring and management of these cases have not been described in detail. This may contribute to significant treatment delays (e.g., failure to recognize signs of bilirubin neurotoxicity or provide an efficient vascular access). Here, we offer guidance to provide accurate monitoring to recognize bilirubin neurotoxicity and prompt interventions by using modern techniques such as amplitude-integrated electroencephalography (aEEG) and point-of-care ultrasound to guide vascular access. We also review the literature regarding exchange-transfusions (EXT) in light of recently accumulated evidence and offer a classification of EXT based on the involved vessels, the type of catheter, and techniques, describing their advantages and disadvantages.",
+      "source": "Seminars in perinatology",
+      "authors": "De Luca Daniele, Centorrino Roberta",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42763218/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42748758",
       "title": "Acceptability of advanced monitoring for acute respiratory failure requiring non-invasive respiratory support: A qualitative study of perceptions from patients and critical care practitioners.",
       "abstract": "Advanced monitoring instruments can provide detailed assessment of work of breathing in patients with acute hypoxaemic respiratory failure (AHRF) managed with non-invasive respiratory support (NRS). Despite increasing availability, uptake in routine clinical practice remains limited. Beyond technical performance, implementation depends on acceptability to both patients and healthcare practitioners. This study explored perceptions of acceptability to inform sustainable clinical implementation. We conducted a multicentre qualitative study across two hospitals. Semi-structured interviews were undertaken with former adult patients who experienced AHRF requiring non-invasive respiratory support (n = 10) and multidisciplinary critical care practitioners (n = 20). Data were analysed using reflexive thematic analysis and mapped to the Theoretical Framework of Acceptability. Patients described AHRF and non-invasive respiratory support as distressing experiences characterised by fear, sensory overload, loss of agency, and physical discomfort. Acceptability of advanced monitoring was highly conditional: non-invasive, non-restrictive instruments were favoured, particularly when visual feedback",
@@ -331,48 +376,17 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42664571",
-      "title": "Clinical outcomes of dengue patients requiring intensive care in Brazil: A 10-year nationwide observational study.",
-      "abstract": "Dengue may lead to critical illness requiring intensive care unit (ICU) admission. Even though Brazil is one of the most affected countries worldwide, national data are limited. Understanding clinical severity and outcomes is essential to inform policy and preparedness. We conducted a retrospective study of adult dengue ICU admissions in Brazil from 2015 to 2024 using aggregated data from two nationwide complementary datasets: the Brazilian ICU registry (UTIs Brasileiras) and DATASUS Hospital Information System. The registry dataset includes clinical, severity, and organ-support variables from public and private institutions, while DATASUS captures public-system (SUS) reimbursed hospitalizations. Outcomes were ICU and in-hospital mortality, organ support, and length of stay. We identified 32,016 episodes of dengue admissions in the ICU registry and 11,241 in DATASUS. Data from the registry for the first 24 h of ICU shows mechanical ventilation use in 5.8% and vasopressors use in 7.2%. In-hospital mortality was 8.2% in the ICU registry. In DATASUS, in-hospital mortality was 18.6%. Patients admitted to public hospitals in the ICU registry had unadjusted ICU mortality of 20% and in-ho",
-      "source": "Journal of critical care",
-      "authors": "Azevedo Luciano Cesar Pontes, Siqueira Marina Martins, Correa Lucas Hernandes, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Multicenter Study",
-        "Observational Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42664571/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42664570",
-      "title": "Rehabilitation prescription tools in adult critical care: A scoping review.",
-      "abstract": "Rehabilitation for critically ill patients aims to reduce immobility and intensive care unit (ICU) acquired weakness. However, evidence regarding effectiveness remains inconclusive. Prescription tools enabling individualised rehabilitation may improve outcomes. We aimed to chart the evidence on rehabilitation prescription tools applicable across the acute care continuum, including in-ICU, post-ICU, and acutely hospitalised phases. We searched six databases (January 1990-January 2026). We included studies describing development and/or application of rehabilitation prescription tools designed for or used with our patient population. We identified six rehabilitation prescription tools, supported by 11 empirical and six non-empirical studies/citations. Tools commonly included functional assessments and checklists. None met our criteria for use in-ICU; two tools (four studies) focused on ICU survivors. Four tools (five studies/citations) were intended for transition between hospital settings, e.g., ICU step-down. Where specified, tools were commonly intended for use by rehabilitation staff, particularly physiotherapists, supported by eight studies/citations. One (pilot) study considered",
-      "source": "Journal of critical care",
-      "authors": "Flowers Emily, Allum Laura, Saha Sian, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42664570/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42648016",
-      "title": "Perceptions of expertise and its development among critical care trainees and staff physicians: A qualitative interview study.",
-      "abstract": "In highly specialized fields such as critical care medicine (CCM), understanding how expertise is defined and developed is essential for both clinical practice and education. While expertise has been widely studied, its characteristics and developmental trajectory among critical care physicians remain incompletely understood. The qualitative interview study involved purposively sampled CCM trainees and experienced staff physicians. Two systems-design researchers interviewed, recorded and transcribed the interviews verbatim. One researcher inductively coded all transcripts, while another researcher reviewed the codes and representative quotations. A CCM physician contributed to theme development, and interpretations were refined through team discussion. 36 participants were interviewed (18 trainees and 18 staff physicians). Expertise in CCM was described as multifaceted, encompassing knowledge, experience, technical and non-technical skills, communication, performance, and personal attributes. Mental model development emerged as a central indicator of progression toward expertise. Trainees and staff physicians largely shared similar views; however, trainees emphasized confidence in ",
-      "source": "Journal of critical care",
-      "authors": "Üreten Ece, McCredie Victoria, Burns Catherine M",
+      "id": "pmid_43226727",
+      "title": "Total superoxide dismutase and Intensive Care Unit length of stay in patients undergoing Coronary Artery Bypass surgery.",
+      "abstract": "To investigate perioperative changes in oxidative stress biomarkers and their association with Intensive Care Unit length of stay in patients aged 60 years and older undergoing Coronary Artery Bypass Grafting. A prospective observational study was conducted in 27 patients aged 60 years and older undergoing Coronary Artery Bypass Grafting at the National Cardiovascular Center Harapan Kita. Blood samples were collected preoperatively, and at 24 and 96 hours postoperatively. Oxidative stress markers assessed included malondialdehyde, total superoxide dismutase, total antioxidant capacity, glutathione, catalase, and protein carbonyl, measured using standardized spectrophotometric methods. Temporal changes were analyzed, and correlations with Intensive Care Unit length of stay were evaluated using Spearman's rank correlation analysis. Significant perioperative changes were observed in catalase, glutathione, total antioxidant capacity, malondialdehyde, and protein carbonyl levels, with biomarker-specific differences across the postoperative time points ( Preoperative total superoxide dismutase may be relevant to postoperative recovery following Coronary Artery Bypass Grafting. However, g",
+      "source": "Redox report : communications in free radical research",
+      "authors": "Iswanti Febriana Catur, Ratih Udani Sari, Horhoruw Zefanya Feivel, et al.",
       "pub_types": [
         "Journal Article"
       ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42648016/",
-      "category": "Review",
+      "date": "2027 Dec 31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226727/",
+      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -419,6 +433,51 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43211619",
+      "title": "Explainable multimodal machine learning for early prediction of ventilator-associated pneumonia in intensive care units: A systematic review.",
+      "abstract": "Ventilator-associated pneumonia is the most frequent device-associated infection in intensive care and is, in principle, largely preventable. A rapidly growing body of work applies machine learning to predict it, and an increasing proportion of that work claims to be explainable or multimodal. Whether these claims translate into models that could plausibly inform bedside practice has not been established, and earlier reviews of this literature did not examine explanation content or leakage-aware validation. To systematically identify, appraise and critically synthesise primary studies that apply machine learning to the prediction or early detection of ventilator-associated pneumonia in adult critically ill patients; to determine the extent to which multimodal data integration and explainable artificial intelligence have actually been implemented; and to derive an evidence-based research gap and research agenda for future work. Six bibliographic databases (PubMed/MEDLINE, Scopus, Web of Science, IEEE Xplore, Springer Nature Link and the ACM Digital Library) were searched on 30 July 2026 for English-language records published from 1 January 2016, following PRISMA 2020 and PRISMA-S. E",
+      "source": "International journal of medical informatics",
+      "authors": "Omar Othman Y, Ma Burhanuddin, Doheir Mohamed, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Review"
+      ],
+      "date": "2027 Mar 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211619/",
+      "category": "Systematic Review / Meta-Analysis",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43166011",
+      "title": "Feature leakage and marginal conformal coverage overstate ICU acute kidney injury prediction.",
+      "abstract": "Machine-learning models for acute kidney injury (AKI) in intensive care report strong discrimination and conformal prediction sets carrying a formal coverage guarantee. To measure how much two common evaluation choices inflate apparent performance: whole-stay feature aggregation, and marginal rather than per-class conformal coverage. A retrospective cohort study of 20,401 ICU patients in a public two-hospital dataset. Features came from a fixed 24-hour landmark only. The outcome was incident KDIGO AKI after the landmark, and patients already meeting criteria were excluded. Models were developed at one hospital and validated at the other. A controlled ablation changed only the feature window. We repeated it in MIMIC-IV and eICU. The best model reached an external AUC of 0.735. With everything else fixed, whole-stay feature aggregation inflated apparent discrimination by +0.151 AUC. The inflation recurred at every prediction time tested and again, at about the same size, in MIMIC-IV and eICU. A marginal conformal rule met its 90% target overall while covering only 14.3% of patients who developed AKI. We prove the guarantee permits this: coverage of a class can fall to zero once it is",
+      "source": "International journal of medical informatics",
+      "authors": "Opoku Jeffery, Banahene David",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Mar 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166011/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43131633",
+      "title": "Early risk stratification for ICU death or kidney function nonrecovery in acute kidney injury: Multidatabase validation and benchmarking.",
+      "abstract": "To develop and externally evaluate a model using first-day ICU data to predict ICU death or nonrecovery of kidney function after acute kidney injury and to compare it with established severity scores and logistic regression. This retrospective multidatabase study used MIMIC-IV for development and internal validation, MIMIC-III CareVue for temporal external validation, and eICU for multicenter external validation. AKI was identified retrospectively from diagnosis codes and prespecified diagnosis terms in complete encounter records. Prediction was fixed at 24 h after ICU admission. The outcome was ICU death or nonrecovery of kidney function at ICU discharge. The final model was benchmarked against SOFA, OASIS, and logistic regression using the same predictors. Calibration, decision curves, SHapley Additive exPlanations, eICU hospital-level variation, recalibration, and sensitivity to SCr-related predictors and missing-data handling were evaluated. Among 28,460 patients, outcome rates were 29.5 % in both MIMIC-IV cohorts, 28.6 % in MIMIC-III, and 25.9 % in eICU. The final 12-predictor gradient boosting machine achieved AUROCs of 0.841, 0.781, 0.791, and 0.790 in the development, inter",
+      "source": "International journal of medical informatics",
+      "authors": "Wang Ruiyi, Zou Jianan, Liu Yao, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Validation Study"
+      ],
+      "date": "2027 Mar 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131633/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42873100",
       "title": "Clinical application of volatile sedation in adult intensive care units: pharmacological mechanisms, delivery systems, and safety.",
       "abstract": "Sedation is essential in critically ill mechanically ventilated patients, yet conventional intravenous agents carry risks of accumulation, organ-dependent clearance, and adverse effects. Volatile anesthetics offer several pharmacokinetic advantages, but their adoption in the intensive care unit has historically been limited by technical constraints. This review offers an updated, clinically focused overview of volatile-based sedation in adult intensive care units, covering pharmacological mechanisms, delivery systems, clinical outcomes, safety, and practical application. This review was conducted through systematic searching of PubMed, Scopus, and Web of Science for studies published between January 2016 and December 2025. Sevoflurane and isoflurane achieve sedation primarily via γ-aminobutyric acid type A receptor modulation and offer organ-independent clearance, rapid onset/offset, and real-time end-tidal monitoring. Modern delivery systems, including reflection devices (Sedaconda-ACD) and automated platforms (MIRUS), have improved intensive care unit feasibility. Clinical evidence suggests volatile sedation may reduce awakening times and duration of mechanical ventilation compar",
@@ -431,6 +490,78 @@
       "date": "",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42873100/",
       "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43186321",
+      "title": "Admission cardiac troponin T and major adverse cardiovascular events in burned patients: a retrospective cohort study.",
+      "abstract": "The initial value of high-sensitivity cardiac troponin T (hs-cTnT) is increased in myocardial injury and is associated with adverse outcomes in critically ill patients. Its prognostic value for Major Adverse Cardiovascular Events (MACE) in burn patients, however, remains unknown. To investigate the association between hs-cTnT levels measured within 24 h after burn injury and MACE. This retrospective cohort study included adult burned patients admitted to a tertiary center between 2012 and 2022 with at least one hs-cTnT measurement on the day of the burn injury. The primary endpoint was MACE, defined as acute coronary syndrome, stroke, acute heart failure, or all-cause mortality during intensive care unit (ICU) stay. Logistic regression and receiver operating characteristic (ROC) curve analyses were used to assess associations and discriminative performance. Among 495 ICU burn patients (median age 50 years, 69% male) included, 43% had elevated hs-cTnT levels (≥14 ng/L). MACE occurred in 23% of patients and was significantly associated with higher initial hs-cTnT levels (odds-ratio 1.09 per 10 ng/L; 95% confidence interval (CI) 1.05-1.13; p < 0.001). This association remained signifi",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Joseph Alexandre, Deniau Benjamin, Moreno Brahimi Nabila, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186321/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43118553",
+      "title": "Lived experiences of informal caregivers supporting burn survivors after discharge from a burn centre: An interpretative phenomenological qualitative study.",
+      "abstract": "Informal caregivers, including family members, friends and community members, play a crucial role in helping burn survivors manage complaints, treatments, lifestyle changes, and the psychosocial, cultural, and spiritual effects of their injuries. Despite this, their in-depth narratives have only been explored to a limited extent. This study aims to gain a comprehensive understanding of the lived experiences of informal caregivers of burn survivors. Interpretative Phenomenological Analysis was used to examine the experiences of twelve informal caregivers, offering insights into individual perspectives while identifying common patterns across cases. Seven themes were identified that capture informal caregivers' lived experiences. Informal caregivers stepped into the role almost automatically, yet were confronted with sudden and complex demands for which they felt unprepared. Many navigated a delicate balance between attending to the burn survivor's needs and managing their own well-being, with some exceeding their personal limits. Recognition and support from healthcare professionals, social networks, workplaces, and the burn survivor shaped how they managed these challenges together",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Geelen Sven J G, Niemeijer Anuschka S, Blok Sharon L, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118553/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43110892",
+      "title": "Development and external validation of a clinical prediction model for intensive care unit-acquired weakness in adults with severe burns: A retrospective two-centre cohort study.",
+      "abstract": "ICU-acquired weakness (ICU-AW) is common after critical illness, but burn-specific prediction tools are limited. We aimed to develop and externally validate a clinical prediction model for ICU-AW in adults with severe burns. This retrospective two-centre cohort study included adults with thermal burns ≥ 30% total body surface area who were admitted to a burn ICU within 12 h after injury from January 2015 to December 2023. The Forth Medical Center of Chinese PLA General Hospital was used for model development and Chinese PLA 969th Hospital for external validation. Predictors were selected using LASSO logistic regression, and the final model was constructed using multivariable logistic regression. The model was designed for risk stratification during the burn ICU course, using information available up to ICU-AW ascertainment or the last documented negative ICU-AW assessment. Among 421 patients, ICU-AW occurred in 87 of 320 patients (27.2%) in the development cohort and 30 of 101 patients (29.7%) in the validation cohort. Seven predictors were retained: age, total body surface area burned, admission shock, burn ICU length of stay, mechanical ventilation duration, sepsis, and number of",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Liu Hailiang, Li Dongjie, Wang Shujun, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Validation Study"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110892/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43110888",
+      "title": "Beyond accidents: Identifying child maltreatment in paediatric burn patients over a five-year period in a German paediatric burn centre.",
+      "abstract": "Thermal injuries (TI) are a leading cause of paediatric accidents, mostly scalds. While the majority are accidental, child physical abuse (CPA) and neglect represent clinically important but under-recognised concerns. Prevalence and risk factors for child maltreatment (CM) in German paediatric burn patients remain insufficiently defined. We conducted a retrospective study of all patients aged 0-18 years admitted for TI at a German paediatric burn centre from 2018 to 2023. Prospectively collected registry data were reassessed for indicators of CM. Clinical, socioeconomic, and injury-related variables were analysed, and cases were classified as CPA or neglect following a multidisciplinary review. Of 862 patients with TI (60.3% male, median age 1.75 years), 10.8% (n = 93) were suspected or confirmed CM cases: 59% represented physical abuse, 41% neglect. Only 27% of CM cases were identified at presentation. The majority, particularly cases of neglect, were recognised retrospectively. Sex, age, weight, and socioeconomic status did not differ significantly between groups. Maternal age was significantly lower in the CM group. Immersion, symmetric, and sharply demarcated injuries were more",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Lohmann Judith, Mack-Detlefsen Birte, Banaschak Sibylle, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110888/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43110887",
+      "title": "Burn-injured casualties in the Swords of Iron war: Patterns, surgical management, and outcomes.",
+      "abstract": "Combat-related burns may occur as isolated thermal injuries or as part of severe multisystem trauma. We compared injury patterns, early management, and outcomes among burn and severe trauma casualties during the Swords of Iron War. This retrospective registry-based cohort study included military casualties treated by Israel Defense Forces medical teams from October 27, 2023, to July 31, 2025. Linked prehospital and national trauma-registry data were analyzed. Casualties were classified as burns ± minor trauma, burns plus severe trauma, or severe trauma without burns. Among 5629 casualties assessed, 444 met inclusion criteria: 113 burns ± minor trauma, 66 burns plus severe trauma, and 265 severe trauma without burns. Explosion was the predominant mechanism of injury among burn casualties, accounting for 88.5% of burns ± minor trauma and 93.9% of burns plus severe trauma injuries. Compared with burns ± minor trauma casualties, burns plus severe trauma casualties had higher rates of shock, tourniquet use, whole-blood transfusion, direct operating-room transfer, ICU admission, hospital stay of at least 7 days, rehabilitation discharge, and mortality. Among 179 burn casualties, most bur",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Rittblat Mor, Cahan Stav Sarna, Margulis Alexander, et al.",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110887/",
+      "category": "Research Article",
       "highlighted": false
     },
     {
@@ -554,126 +685,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43025026",
-      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
-      "abstract": "Capillary refill time (CRT)-guided resuscitation improves outcomes in septic shock by targeting abnormal CRT. However, whether a normal baseline CRT, resulting in no additional attempts to optimize hemodynamics, is associated with mortality remains unclear. We evaluated the association between normal baseline CRT and 28-day mortality in patients with septic shock undergoing protocolized resuscitation. This post-hoc analysis included all randomized patients from the ANDROMEDA-SHOCK 1 and 2 trials. CRT was classified as normal (≤3 s) or abnormal (>3 s). The primary outcome was 28-day mortality, analyzed using Cox proportional hazards regression and reported as hazard ratios (HR) with 95% confidence intervals (CI). Secondary outcomes included ICU and hospital length of stay and 90-day mortality. Among 1885 patients, 691 (36.7%) had normal baseline CRT. Despite normal CRT, many had abnormal hemodynamic features: 335 (48.5%) had heart rate > 100/min, 258 (37.3%) systolic arterial pressure < 100 mmHg, 152 (22.0%) mean arterial pressure < 65 mmHg, 157 (22.7%) diastolic arterial pressure < 50 mmHg, and 683 (98.8%) lactate >2 mmol/L. Patients with normal baseline CRT had significantly lower",
-      "source": "Journal of critical care",
-      "authors": "Rietdijk Wim J R, de Almeida Lopes Marcela, Den Uil Corstiaan A, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025026/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43025025",
-      "title": "Prognostic value of the lactate-to-albumin ratio for mortality in patients with sepsis: A systematic review and meta-analysis.",
-      "abstract": "Sepsis remains a leading cause of morbidity and mortality worldwide. The lactate-to-albumin ratio (LAR) has emerged as a promising prognostic biomarker; however, its performance across different mortality outcomes has not been comprehensively evaluated. Following PRISMA guidelines, four databases were searched, and the protocol was preregistered on PROSPERO (CRD420261381173). Prognostic outcomes were pooled as hazard ratios (HRs) and odds ratios (ORs). Discriminative performance was assessed by pooling area under the receiver operating characteristic curve (AUC) values. Heterogeneity was assessed using I 23 studies involving 9838 patients were included. Elevated LAR was associated with increased ICU mortality (HR = 1.24; 95% CI: 1.02-1.51; p = 0.04; I Elevated LAR is associated with increased mortality and demonstrated moderate-to-good discriminative performance across multiple mortality outcomes in sepsis. Given its simplicity, low cost, and widespread availability, LAR may serve as a useful adjunct for early risk stratification.",
-      "source": "Journal of critical care",
-      "authors": "Murrieta Bruciaga Lorena María, Lim Anthony M, Castañeda Martínez Jesús Antonio, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025025/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43025022",
-      "title": "Distinct associations of age, frailty, and comorbidity with AKI occurrence, mortality, and kidney function recovery in older ICU patients: A retrospective cohort study.",
-      "abstract": "Acute kidney injury (AKI) is common in critically ill older adults, but the associations of chronological age and baseline vulnerability to kidney outcomes remain uncertain. We examined associations of age, frailty, and comorbidity with AKI occurrence, in-hospital mortality, and kidney function recovery. This retrospective cohort included adults aged ≥60 years admitted to six intensive care units at a Brazilian university hospital from 2023 to 2025. AKI followed KDIGO creatinine criteria; frailty was measured by the modified frailty index (MFI) and comorbidity by the Charlson Comorbidity Index (CCI). Modified Poisson (AKI occurrence), time-dependent Cox (mortality), and Fine-Gray (kidney function recovery, with death as a competing event) models were used. Among 2387 patients, illness severity and chronic kidney disease prevalence increased with age. AKI developed in 1396 patients (58.5%), rising from 56.2% (60-69 years) to 63.3% (≥80 years); age, MFI (adjusted risk ratio 1.030 per point), and CCI (1.028 per point) were each associated with AKI occurrence. AKI (hazard ratio 3.135, 95% CI 2.585-3.801) and age (1.039 per year) were associated with in-hospital death, whereas MFI and C",
-      "source": "Journal of critical care",
-      "authors": "Araujo Gisele Freire, de Souza Mendes Renata, Reis Amanda Orlando, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43025022/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43002908",
-      "title": "Cognitive load of healthcare professionals in the intensive care unit: A bibliometric analysis from 2016 to 2025.",
-      "abstract": "To identify research hotspots, major contributors, and developmental trends in studies on cognitive load among ICU healthcare professionals. A bibliometric analysis was conducted on data retrieved from the Web of Science Core Collection, covering scholarly publications from January 1, 2016, to December 31, 2025. CiteSpace software was used to visualize and analyze countries, institutions, cited journals, and keywords. A total of 169 articles were included. The annual publication output showed a steady upward trend over the decade, rising from 7 publications in 2016 to 34 in 2025. Notably, 82 articles (48.5% of the total) were published between 2023 and 2025. The United States ranked first in contributions (63 publications, 37.28%). Capital Medical University in China was the most productive institution (6 publications, 3.55%). The most frequently cited journal was Critical Care Medicine (75 citations). Research hotspots centered on three thematic directions: workload and mental demand among ICU nursing staff, psychological outcomes and occupational well-being, and clinical assessment and patient-centered management. Emerging trends included psychological well-being promotion and ri",
-      "source": "Journal of critical care",
-      "authors": "Zhang Yidan, Liu Lu, Peng Tingting, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43002908/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42981924",
-      "title": "Trajectory-based inflammatory phenotyping in acute brain injury: Explainable mortality prediction and mediation analysis.",
-      "abstract": "Acute brain injury (ABI) is clinically heterogeneous in the ICU, and immune-inflammatory responses evolve rapidly; single-time-point indices may miss temporally patterned risk signals. Across NSICU, MIMIC-IV, and eICU, we modeled longitudinal phenotypes of the systemic inflammation response index (SIRI), aggregate index of systemic inflammation (AISI), and systemic immune-inflammation index (SII) using latent class growth modeling. Trajectory phenotypes were incorporated into an interpretable prediction pipeline, with model derivation and internal testing in NSICU and external validation in the pooled eICU-MIMIC-IV cohort. The cohort included 9,697 ABI patients (NSICU 5,332; eICU 3,695; MIMIC-IV 670). For each index, three phenotypes were identified: Low-Stable (LS), Mid-Dynamic (MD), and High-Plateau (HP). Relative to LS, weighted analyses showed higher mortality odds for SIRI MD (OR 1.43, 95% CI 1.20-1.70) and HP (OR 2.47, 2.07-2.95), and for HP phenotypes of AISI (OR 1.81, 1.52-2.14) and SII (OR 1.76, 1.48-2.09). Static baseline/mean tertiles attenuated after adjustment, whereas LS/MD/HP patterns preserved graded risk. In exploratory mediation analysis, the unadjusted proportion",
-      "source": "International journal of medical informatics",
-      "authors": "Wang Juan, Peng Zheng, Xu Man-Man, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981924/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42981799",
-      "title": "Objectively measured nursing time for structured CAM-ICU delirium screening: A single-Centre observational study.",
-      "abstract": "To describe, using objectively captured system timestamps, the time nurses require to perform structured Confusion Assessment Method for the Intensive Care Unit (CAM-ICU) delirium assessments, and to examine whether duration varies by unit, shift, or delirium status. Planned secondary analysis of a prospective, controlled pilot cohort study conducted across three perioperative/anaesthesiology-led intensive care units (ICUs) within a single university medical centre. During predefined \"structured assessment weeks,\" CAM-ICU was performed twice daily; nurses manually pressed start/stop buttons within the clinical documentation system. Assessment duration was analysed descriptively and compared across ICU, shift, and CAM-ICU result using the Mann-Whitney U test; a mixed-effects linear model accounted for repeated measurements within patients. 1433 structured CAM-ICU assessments were analysed in 317 patients (median 2 assessments per patient, interquartile range [IQR] 1-5). Median assessment duration was 1 min (IQR 1-2, mean 1.6 ± 1.4, range 0-10). Duration did not differ significantly by ICU (p = 0.057), shift (p = 0.073), or CAM-ICU result (p = 0.192), and no covariate remained associ",
-      "source": "Intensive & critical care nursing",
-      "authors": "Niederer Maximilian, Bader Mathias, Hammer Sascha, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981799/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42981695",
-      "title": "Remimazolam versus propofol for sedation in mechanically ventilated ICU patients: A systematic review and meta-analysis of randomized controlled trials.",
-      "abstract": "Propofol is widely used for sedation in the intensive care unit (ICU), but its use may be limited by cardiovascular depression, hypertriglyceridemia, and propofol infusion syndrome. Remimazolam has emerged as a potential alternative to propofol, with rapid metabolism, predictable recovery, and flumazenil reversibility. However, evidence regarding its use in mechanically ventilated ICU patients remains limited. PubMed, Embase, Cochrane, and ClinicalTrial.gov databases were reviewed for randomized controlled trials (RCTs) comparing remimazolam with propofol in mechanically ventilated ICU patients. The primary outcome was percentage of time within the target sedation range. Secondary outcomes included sedation success rate, 28-day mortality, ICU mortality, length of ICU stay, and duration of mechanical ventilation. Safety outcomes including adverse events leading to dose reduction, hypotension, and delirium were evaluated. Continuous endpoints were reported using mean differences (MDs), and dichotomous outcomes were analyzed using risk ratios (RRs), with 95% confidence intervals (CIs). Six RCTs including 705 patients were analyzed. No statistically significant difference was detected ",
-      "source": "Journal of critical care",
-      "authors": "Nakahara Shun, Velarde-Pineda Ana-Alicia, Romero Bonifaz Christian A, et al.",
-      "pub_types": [
-        "Comparative Study",
-        "Journal Article",
-        "Meta-Analysis",
-        "Systematic Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42981695/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42976438",
-      "title": "Real-world outcomes of continuous infusion of sedative agents in critically ill patients with invasive mechanical ventilation.",
-      "abstract": "Current guidelines recommend non-benzodiazepine (non-BZD) sedatives -dexmedetomidine (DEX) and propofol (PPF) - over benzodiazepines (BZD) in mechanically ventilated critically ill patients, but real-world evidence from Asian patients remains limited. We evaluated the clinical outcomes of different continuous-infusion sedatives in this population in Taiwan. This retrospective cohort study used electronic health records from a tertiary medical center in Taiwan. Adults receiving continuous intravenous sedation within 48 h of intubation were included. Patients with preexisting ventilator dependence, status epilepticus, or prior tracheostomy were excluded. Groups were 1:1 propensity score matched. Outcomes included intensive care unit (ICU) length of stay (LOS), time to extubation, mortality, and total hospitalization cost. Prespecified pairwise comparisons evaluated DEX vs. BZD, PPF vs. BZD, and DEX vs. PPF. Of 2065 eligible patients, 605 matched pairs were analyzed. Compared with BZD, non-BZD sedation was associated with shorter ICU LOS (9.4 vs. 11.9 days, P = 0.032), earlier extubation (4.1 vs. 6.5 days, P = 0.015), and lower hospitalization cost (US$21,559 vs. US$26,258, P < 0.001)",
-      "source": "Journal of critical care",
-      "authors": "Wu Chien-Chih, Chien Hsiu-Ting, Lu Ssu Hsuan, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42976438/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43169694",
       "title": "Effectiveness of pharmacological interventions for preventing adverse events in intensive care units: an overview of systematic reviews.",
       "abstract": "Pharmacological strategies are widely used to prevent adverse events (AEs) in intensive care units (ICUs), but the systematic-review (SR) evidence is heterogeneous and difficult to interpret across interventions and outcomes. This overview of SRs synthesised evidence on their effectiveness in critically ill adults. We searched Medline and Epistemonikos, from inception to 30 January 2025, for SRs assessing pharmacological interventions for preventing ICU-acquired AEs. We included SRs of pharmacological interventions intended to prevent ventilator-associated pneumonia (VAP), delirium, other healthcare-associated infections (HAI), gastrointestinal bleeding (GIB), thrombosis, or feeding intolerance in critically ill adults. We assessed methodological confidence using AMSTAR-2, extracted review-reported risk-of-bias and GRADE assessments, quantified primary-study overlap using the corrected covered area (CCA), and extracted information on sex/gender reporting. We narratively synthesised effect estimates as de novo meta-analysis was not feasible. We included 81 SRs: 29 addressed VAP, 29 delirium, 13 other HAI, seven GIB, two thrombosis, and one feeding intolerance. AMSTAR-2 confidence wa",
@@ -716,6 +727,21 @@
       "date": "",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43061996/",
       "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43110893",
+      "title": "Burns inhalational injury and acute respiratory distress syndrome.",
+      "abstract": "Burns inhalation injury (BII) and acute respiratory distress syndrome (ARDS) are distinct but overlapping respiratory complications in critically ill burn patients. Burns inhalational injury is primarily an airway-centred injury caused by inhalation of heat, smoke, particulates and toxic combustion products. This produces supraglottic erythema and oedema, tracheobronchial mucosal injury, impaired mucociliary clearance, bronchospasm and airway cast formation, which can occur with or without notable cutaneous injury. Acute respiratory distress syndrome is a distal parenchymal syndrome of inflammatory injury at the alveolar epithelial-capillary interface, causing non-cardiogenic pulmonary oedema, reduced compliance and acute hypoxaemic respiratory failure. For the burn clinician, the BII / ARDS distinction determines important non-surgical decisions such as security of the airway, defining the severity of injury of and clearing the lower airway, mitigating toxic hypoxaemia, limiting necessary fluid-related oedema and chest-wall restriction, and applying lung-protective and rescue strategies for diffuse alveolar injury. Six decades after the first description of ARDS, consensus definit",
+      "source": "Burns : journal of the International Society for Burn Injuries",
+      "authors": "Rowe Christopher, Perumatantri Francis, Singh Suveer",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110893/",
+      "category": "Guideline / Consensus",
       "highlighted": false
     },
     {
@@ -764,6 +790,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43025026",
+      "title": "The association between normal capillary refill time and 28-day mortality in septic shock patients subjected to early hemodynamic resuscitation.",
+      "abstract": "Capillary refill time (CRT)-guided resuscitation improves outcomes in septic shock by targeting abnormal CRT. However, whether a normal baseline CRT, resulting in no additional attempts to optimize hemodynamics, is associated with mortality remains unclear. We evaluated the association between normal baseline CRT and 28-day mortality in patients with septic shock undergoing protocolized resuscitation. This post-hoc analysis included all randomized patients from the ANDROMEDA-SHOCK 1 and 2 trials. CRT was classified as normal (≤3 s) or abnormal (>3 s). The primary outcome was 28-day mortality, analyzed using Cox proportional hazards regression and reported as hazard ratios (HR) with 95% confidence intervals (CI). Secondary outcomes included ICU and hospital length of stay and 90-day mortality. Among 1885 patients, 691 (36.7%) had normal baseline CRT. Despite normal CRT, many had abnormal hemodynamic features: 335 (48.5%) had heart rate > 100/min, 258 (37.3%) systolic arterial pressure < 100 mmHg, 152 (22.0%) mean arterial pressure < 65 mmHg, 157 (22.7%) diastolic arterial pressure < 50 mmHg, and 683 (98.8%) lactate >2 mmol/L. Patients with normal baseline CRT had significantly lower",
+      "source": "Journal of critical care",
+      "authors": "Rietdijk Wim J R, de Almeida Lopes Marcela, Den Uil Corstiaan A, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43025026/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
       "id": "pmid_43025024",
       "title": "Resuscitation strategies incorporating peripheral perfusion targets in septic shock: A systematic review and meta-analysis of randomized controlled trials.",
       "abstract": "Resuscitation strategies incorporating peripheral perfusion targets (RSIPPT) have emerged as promising tools in septic shock. However, whether they improve clinically relevant outcomes remains uncertain. We aimed to evaluate whether these strategies reduce 28/30-day mortality and improve other clinical outcomes compared with usual care. A systematic review and meta-analysis of randomized controlled trials (RCTs) using a random-effects model was conducted. Electronic searches of PubMed, EMBASE, and CENTRAL were performed through May 27, 2026 (PROSPERO CRD420261400115). The RoB 2 and GRADE tools were used for assessment of risk of bias and certainty of evidence (CoE), respectively. Five RCTs involving 2180 patients with septic shock were included. Compared with conventional strategies, RSIPPT were not associated with significant differences in 28/30-day mortality (four RCTs; RR 0.92, 95% CI 0.78-1.09; I In early septic shock, RSIPPT were associated with a modest reduction in resuscitation fluid during the first 6-8 h. A mortality reduction was not demonstrated, although clinically important benefit or harm cannot be excluded. Differences in intervention algorithms and comparators lim",
@@ -776,6 +817,23 @@
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43025024/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_42981695",
+      "title": "Remimazolam versus propofol for sedation in mechanically ventilated ICU patients: A systematic review and meta-analysis of randomized controlled trials.",
+      "abstract": "Propofol is widely used for sedation in the intensive care unit (ICU), but its use may be limited by cardiovascular depression, hypertriglyceridemia, and propofol infusion syndrome. Remimazolam has emerged as a potential alternative to propofol, with rapid metabolism, predictable recovery, and flumazenil reversibility. However, evidence regarding its use in mechanically ventilated ICU patients remains limited. PubMed, Embase, Cochrane, and ClinicalTrial.gov databases were reviewed for randomized controlled trials (RCTs) comparing remimazolam with propofol in mechanically ventilated ICU patients. The primary outcome was percentage of time within the target sedation range. Secondary outcomes included sedation success rate, 28-day mortality, ICU mortality, length of ICU stay, and duration of mechanical ventilation. Safety outcomes including adverse events leading to dose reduction, hypotension, and delirium were evaluated. Continuous endpoints were reported using mean differences (MDs), and dichotomous outcomes were analyzed using risk ratios (RRs), with 95% confidence intervals (CIs). Six RCTs including 705 patients were analyzed. No statistically significant difference was detected ",
+      "source": "Journal of critical care",
+      "authors": "Nakahara Shun, Velarde-Pineda Ana-Alicia, Romero Bonifaz Christian A, et al.",
+      "pub_types": [
+        "Comparative Study",
+        "Journal Article",
+        "Meta-Analysis",
+        "Systematic Review"
+      ],
+      "date": "2027 Feb",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42981695/",
       "category": "Clinical Trial",
       "highlighted": false
     },
@@ -888,6 +946,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_42808211",
+      "title": "Utility and outcomes of prehospital vasopressors infusion in trauma patients: a systematic review.",
+      "abstract": "Background and importance Traumatic hemorrhagic shock (THS) remains a leading cause of potentially preventable mortality in the prehospital setting. The role of prehospital vasopressors (PhVP) before definitive hemorrhage control during prehospital trauma management remains uncertain. Objective To evaluate the utility and association between PhVP use and clinical outcomes in trauma patients presenting with hypotension or at risk of the THS.Design Systematic review of observational studies retrieved through MEDLINE/PubMed and CENTRAL databases search between 2015 and 2026.Settings and participants Adult trauma patients with hypotension or at risk of THS receiving continuous infusion of PhVP. Intervention or exposure Administration of PhVP compared to prehospital standard care alone.Outcome measures and analysis Outcomes included all-cause in-hospital mortality, massive blood transfusion (MT) use, and trauma-induced coagulopathy (TIC). Risk of bias, study selection, and certainty of evidence were independently evaluated, followed by qualitative synthesis. Main results Among 678 records identified, five retrospective studies (31 849 patients) were eligible. A total of 1443 patients re",
+      "source": "European journal of emergency medicine : official journal of the European Society for Emergency Medicine",
+      "authors": "El-Menyar Ayman, Spencer Netto Fernando, Al-Hassani Ibrahim, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Systematic Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42808211/",
+      "category": "Systematic Review / Meta-Analysis",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42784878",
       "title": "Comparative efficacy and safety of hydrocortisone-based regimens in septic shock: A network meta-analysis.",
       "abstract": "The optimal corticosteroid regimen for septic shock, particularly the dosing and combination of hydrocortisone and fludrocortisone, remains uncertain due to inconsistent mortality findings across trials. We conducted a PRISMA-compliant systematic review and network meta-analysis of randomized controlled trials evaluating hydrocortisone and/or fludrocortisone in adults with septic shock (PubMed, Embase, CENTRAL; inception-May 1, 2025; PROSPERO CRD420251015672). Interventions were grouped into six regimens (including placebo), and outcomes were analyzed using a frequentist random-effects model; the primary outcome was 28-day mortality. A total of 21 trials involving 7908 patients were included. Hydrocortisone ≥300 mg/day and hydrocortisone 200-299 mg/day combined with fludrocortisone 50 μg/day were associated with reduced 28-day mortality compared with placebo (OR 0.53, 95% CI 0.29-0.96; OR 0.78, 95% CI 0.64-0.96, respectively), with higher fludrocortisone doses showing numerically greater point estimates of benefit, though estimates were not statistically significant. Higher hydrocortisone doses were associated with increased superinfection risk, while fludrocortisone appeared to at",
@@ -901,37 +974,6 @@
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42784878/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42762547",
-      "title": "Lymphopenia and mortality in adult sepsis: A systematic review and focused meta-analysis of prognostic evidence.",
-      "abstract": "Lymphopenia is common in sepsis, but published studies use heterogeneous exposure definitions and time points. We evaluated its prognostic association with mortality using a focused meta-analysis of comparable lymphopenia phenotypes and used additional evidence to contextualize biologic and infectious-source interpretation. PubMed and Embase were searched from inception to April 1, 2026. Studies directly estimating lymphopenia-related mortality associations were assessed for quantitative synthesis. Pooling was restricted to comparable threshold-based, persistent, or baseline definitions using a random-effects generic inverse-variance model; trajectory-based and continuous-exposure studies were displayed separately. Additional mechanistic, biomarker, modeling, therapeutic, and pathogen-context studies were synthesized qualitatively. Of 29 included studies, seven provided direct prognostic evidence and four were eligible for quantitative pooling. Adverse lymphopenia-related phenotypes were associated with mortality (pooled relative effect 1.94, 95% CI 1.39-2.70; I Lymphopenia-related phenotypes are associated with mortality in adult sepsis, but the small quantitative evidence base an",
-      "source": "Journal of critical care",
-      "authors": "Cao Shijie, Cai Lei, Zhang Wei",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42762547/",
-      "category": "Systematic Review / Meta-Analysis",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42660067",
-      "title": "Vasopressor weaning in septic shock: Why the field has been asking the wrong question.",
-      "abstract": "The optimal sequence for weaning norepinephrine and vasopressin in recovering septic shock patients remains unresolved despite thirteen comparative studies enrolling over 2500 patients. A striking paradox defines this literature: both available randomized trials suggest weaning norepinephrine first produces more hypotension, while the observational evidence consistently suggests the opposite. We argue this contradiction is methodological rather than biological, arising from three interacting confounds no study has adequately addressed: hypotension definitions that conflate clinician dose-escalation behavior with patient hemodynamic events; failure to distinguish weaning sequence from the method of vasopressin withdrawal (abrupt versus titrated); and uncontrolled corticosteroid use that modifies vasopressor pharmacology through the V3-ACTH-cortisol axis. We propose a pharmacological framework built on the distinct half-lives, receptor biology, and hemodynamic roles of norepinephrine and vasopressin that suggests specific predictions about which patients may be at greatest risk from each withdrawal approach. We also identify a subgroup, patients with reduced left ventricular function",
-      "source": "Journal of critical care",
-      "authors": "Zaidi Syed Arsalan Akhter, Kapoor Sumit, Abdulmajeed Firas",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42660067/",
       "category": "Clinical Trial",
       "highlighted": false
     },
@@ -1287,6 +1329,78 @@
       ],
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857209",
+      "title": "Review of Postural Orthostatic Tachycardia Syndrome",
+      "abstract": "To the Editor In their Review, Drs Chung and Raj provided a practical framework for managing postural orthostatic tachycardia syndrome (POTS). Figure 2 in the article recommends intake of more than 3 L/d of water, whereas Table 3 lists desmopressin among blood volume expanders at “0.2 mg/d or 0.1 mg 2/d” and states that it “can be used as a special-event drug on an as-needed basis or taken daily.” The Review does not specify how the high-fluid strategy should be modified when desmopressin is used regularly.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857209",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857199",
+      "title": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline",
+      "abstract": "Hospital delirium was associated with substantially higher risks of mild cognitive impairment, dementia, and faster cognitive decline, according to a study published in JAMA Neurology.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857199",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857070",
+      "title": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery",
+      "abstract": "To the Editor Dr Jhanji and colleagues conducted a large, pragmatic, multicenter randomized clinical trial comparing TIVA with inhalational anesthesia after major noncardiac surgery. Anesthetics are potent agents capable of quickly inducing coma. Animal studies have reported that both propofol and volatile agents have been associated with increased neuronal apoptosis, particularly at high doses. Assessing the effect of anesthetics on the human brain is also of importance, and processed electroencephalogram values are indicators of anesthetic depth. Many anesthesia societies, including the Association of Anaesthetists, recommend that processed electroencephalography be used systematically during intravenous anesthesia. Deeper anesthesia appears to carry greater risk of complications, including intraoperative burst suppression, a marker of excessive anesthetic depth associated with postoperative delirium. Because delirium can reasonably be viewed as organ injury to the brain, processed electroencephalogram monitoring is a practical way to know how the brain is responding to anesthetics.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857070",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855714",
+      "title": "Incorrect Affiliation",
+      "abstract": "In the Research Letter titled “Characteristics of Patients Choosing Intravenous Moderate Sedation for IUD Placement,” published online September 17, 2026, the affiliation for Tanvi Mehta should have been The University of Minnesota Twin Cities, Minneapolis. This article was corrected online.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855714",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855713",
+      "title": "Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients",
+      "abstract": "This multicenter, single-blind, superiority randomized clinical trial compares the effects of individualized cardiac index–guided hemodynamic therapy vs routine hemodynamic therapy on outcomes in high-risk patients undergoing elective major abdominal surgery.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855713",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855712",
+      "title": "Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery Research Summary",
+      "abstract": "This trial evaluated whether individualized cardiac index–guided hemodynamic therapy improved outcomes in high-risk patients undergoing elective major abdominal surgery.",
+      "source": "JAMA",
+      "authors": "",
+      "pub_types": [],
+      "date": "2026 Dec 22",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855712",
       "category": "Clinical Trial",
       "highlighted": false
     }
