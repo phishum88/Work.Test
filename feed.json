@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-24T12:57:04.227236+00:00",
-  "count": 95,
+  "generated": "2026-12-27T12:20:49.560746+00:00",
+  "count": 87,
   "digest": null,
   "oe_query_count": 0,
   "oe_error": null,
@@ -34,6 +34,186 @@
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43228707/",
       "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43216976",
+      "title": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures.",
+      "abstract": "To summarize recent advances in intensive care management of cardiopulmonary bypass patients, focusing on hemodynamic optimization, organ protection, and enhanced recovery protocols. Recent evidence supports AI-assisted hemodynamic monitoring, biomarker-guided acute kidney injury prevention, and a paradigm shift toward ultra-fast-track extubation and early mobilization. Novel anti-inflammatory strategies and preemptive mechanical circulatory support are redefining clinical stratification. Modern ICU care after cardiac surgery emphasizes proactive, multiorgan protection through personalized hemodynamic management, refined anticoagulation, and structured rehabilitation. Future integration of machine learning and biomarker-driven protocols may further improve outcomes.",
+      "source": "Current opinion in critical care",
+      "authors": "Luo Zhe, Tu Guo-Wei, Li Xin, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216976/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43186161",
+      "title": "Pearls and pitfalls in abdominal transplantation: a critical care perspective.",
+      "abstract": "To review practical perioperative critical care for liver, kidney, and pancreas transplant recipients, emphasizing bedside decisions that preserve graft function and improve recovery. Perioperative care emphasizes individualized hemodynamic optimization, appropriate organ support, and early recognition of complications. Drawing on experience at the University of Florida transplant program and contemporary evidence, this review highlights practical principles and common pitfalls before and after transplantation. Key considerations include maintaining graft perfusion while avoiding fluid overload, assessing cardiopulmonary risk, managing neurologic and renal dysfunction, and promptly investigating signs of graft compromise. These approaches are adaptable to ICUs with different resources. Nurses, rehabilitation specialists, and other allied health professionals play essential roles through continuous assessment, early intervention, mobilization, and support for functional recovery. Successful abdominal transplantation requires vigilant bedside care and close coordination throughout the perioperative course. Across all three organs, priorities include individualized management, organ-s",
+      "source": "Current opinion in critical care",
+      "authors": "Lazzarotto-da-Silva Gabriel, Hong Philip, Beduschi Thiago",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186161/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43186160",
+      "title": "Advances in burn intensive care: a review of the resuscitation, respiratory, infection, metabolic, renal, and prognostic literature from the past 12-18 months.",
+      "abstract": "Patients with major burns are critically ill trauma patients requiring specialized care. This review summarizes what the past 12-18 months have added across burn critical care: resuscitation, respiratory support, infection control, metabolic and renal management, prognostication, and long-term outcomes. Particular weight is given to findings specific enough to change practice, or to findings that instead clarify where current practice remains unsupported. ABRUPT2, comparing lactated Ringer's alone against lactated Ringer's with 5% albumin in major burns, closed at 99 patients after enrollment failed at most centers; two meta-analyses of albumin reached opposing conclusions. Controlled data argue against nebulized heparin and N -acetylcysteine in bronchoscopically graded inhalation injury. Venovenous extracorporeal membrane oxygenation has moved from case reports toward protocol, including for intraoperative care. Sepsis recognition is shifting from systemic inflammatory response criteria toward serial organ dysfunction and lactate triggers, while extracellular vesicle and transcriptomic biomarker programs mature without reaching the bedside. An updated meta-analysis of oxandrolone ",
+      "source": "Current opinion in critical care",
+      "authors": "Elloso Margarita, Shahrokhi Shahriar, Jeschke Marc G",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186160/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43177820",
+      "title": "Update on lung transplantation: plethora of consensus statements, new insights and innovations but persisting challenges in primary graft dysfunction and postoperative complications.",
+      "abstract": "In 2021, a comprehensive, multisociety, and multidisciplinary consensus on the anesthesia and intensive care management of lung transplantation (LTx) established a holistic framework for perioperative care and addressed major clinical dilemmas across the patient pathway. This updated review evaluates subsequent progress in these areas. The lung transplant community has recently published numerous consensus statements under the auspices of major international societies. These documents aim to standardize many critical aspects of LTx practice, including organ procurement and preservation, surgical approaches, frailty assessment, prehabilitation, and extracorporeal life support. Innovative strategies, such as ex-vivo lung perfusion for graft evaluation and reconditioning, have expanded and led to the establishment of regional organ recovery centers. Allograft protection is now widely practiced using protective mechanical ventilation and hemodynamic optimization. Furthermore, innovations such as flow-controlled ventilation and holistic hemodynamic monitoring - including artificial intelligence-enabled central and regional blood flow assessments - are increasingly integrated into LTx ma",
+      "source": "Current opinion in anaesthesiology",
+      "authors": "Marczin Nandor, Lenartova Katarina, Mehta Sachin, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43177820/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43168437",
+      "title": "Delirium in the critically ill older adult: bridging current practice and future standards of care.",
+      "abstract": "Delirium is common among critically ill older adults and is associated with mortality, prolonged hospitalization, functional decline, and persistent cognitive impairment. This review integrates current evidence and evolving standards for identifying, preventing, and managing delirium in older adults in the ICU. Older adults have interacting predisposing and precipitating risks, including dementia, frailty, polypharmacy, severe illness, immobility, sensory impairment, sleep deprivation, and metabolic disturbances. Routine assessment with validated instruments improves detection, including in mechanically ventilated patients. Prevention and management center on multicomponent nonpharmacologic care, frequent cognitive reassessment, and identification and treatment of underlying causes. No medication consistently prevents or treats delirium; antipsychotics have not demonstrated clear benefit, benzodiazepines should generally be avoided, and dexmedetomidine may be useful when light sedation is prioritized. Quality reporting may create a surveillance paradox in which better screening produces higher reported delirium rates. Care for critically ill older adults should prioritize systemati",
+      "source": "Current opinion in critical care",
+      "authors": "Chapin Benjamin A, Lindroth Heidi L, Austin C Adrian",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168437/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071773",
+      "title": "Lung ultrasound.",
+      "abstract": "Describe why this review is timely and relevant. With time, lung ultrasound is becoming a standard of care in all critical care disciplines. Others slowly follow. Lung ultrasound is a high precision tool, priceless in most urgent diagnoses. This review attempts at first to show the very basis, a mandatory step before opening to countless applications. Describe the main themes in the literature covered by the article. The main themes are the necessary reminder of the semiology of syndromes (the basis), followed by the prioritized approach of life-threatening clinical conditions. Describe the implications of the findings for clinical practice or research. The fast acquisition of urgent diagnoses is by far the main advantage. The BLUE-protocol (acute respiratory failure), FALLS-protocol (acute circulatory failure) and SESAME-protocol (cardiac arrest) provide answers to solve these questions. The translational power of lung ultrasound applies from medical to traumatic disorders, from urgent disciplines to others, from neonates to seniors, from wealthy countries to resource limited areas. Limiting the need for CT without impairing patient safety is one of the major advantages. Research ",
+      "source": "Current opinion in critical care",
+      "authors": "Lichtenstein Daniel A",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071773/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071729",
+      "title": "Postintensive care syndrome in surgical patients: from survival to restoration of homeostasis.",
+      "abstract": "Survival after major surgery and critical illness does not necessarily signify recovery. This review summarizes recent advances in postintensive care syndrome (PICS), with particular emphasis on incomplete restoration of biological and functional homeostasis in surgical patients. Recent studies demonstrate that cumulative organ dysfunction, premorbid vulnerability, and reduced physiological reserve are associated with long-term impairment after critical illness. Longitudinal studies further show that recovery is heterogeneous and dynamic, with distinct physical, cognitive, and health-related quality-of-life trajectories. Meanwhile, recent randomized trials of ICU liberation, early mobilization, and post-ICU rehabilitation have shown modest or inconsistent effects on long-term outcomes, highlighting limitations of uniform interventions in heterogeneous ICU survivor populations. Emerging risk phenotypes and biomarkers may enable earlier identification of unfavorable recovery trajectories. PICS should be considered not only as a collection of post-ICU impairments but also as a manifestation of incomplete recovery after critical illness. Future care should move toward precision recover",
+      "source": "Current opinion in critical care",
+      "authors": "Inoue Shigeaki",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071729/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071612",
+      "title": "Current opinions in critical care: severe pulmonary infections.",
+      "abstract": "This review summarizes recent developments in the diagnosis and management of severe pulmonary infections, with a focus on bacterial pneumonia. Rapid molecular diagnostics have improved pathogen identification, resistance detection, and antimicrobial de-escalation, particularly when integrated into stewardship programs. Ongoing debate remains regarding the optimal sampling strategy, although molecular testing has renewed interest in the role of bronchoscopy for selected patients. Biomarker development has expanded from traditional inflammatory markers toward host-response signatures that may better characterize infection severity and treatment response. In severe community-acquired pneumonia, recent randomized trials support corticosteroid use in selected patients and suggests that macrolides may provide benefits beyond antimicrobial activity alone. For hospital-acquired and ventilator-associated pneumonia, increasing evidence supports shorter, response-guided antibiotic courses and questions the routine continuation of empiric dual antipseudomonal therapy. The management of severe pneumonia is increasingly shifting toward individualized, stewardship-focused care. Improvements in p",
+      "source": "Current opinion in critical care",
+      "authors": "Pan Di, Dehazya Peter, Niederman Michael S",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071612/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071611",
+      "title": "Therapeutic positioning in respiratory support: a physiology-guided approach to individualized care.",
+      "abstract": "Body positioning is increasingly recognized as an integral component of respiratory management in critically ill patients. Beyond its effects on lung aeration and gas exchange, body position influences respiratory mechanics, inspiratory effort, and cardiopulmonary interactions. This review examines these physiological effects across clinical settings and proposes a physiology-based approach to selecting and reassessing therapeutic position. The physiological effects of positioning vary according to lung injury, recruitability, respiratory mechanics, inspiratory effort, and cardiovascular reserve, and no single position is universally beneficial. Clinical evidence is most robust for prone positioning in severe ARDS and increasingly supports awake prone positioning in acute hypoxaemic respiratory failure, particularly in COVID-19, whereas evidence for other positions remains predominantly physiological. Therapeutic positioning is an active component of respiratory support, with its effects determined by the interaction between body position and the patient's underlying physiology. The Vitruvian Model integrates these interactions into a bedside framework in which position is selected",
+      "source": "Current opinion in critical care",
+      "authors": "Merola Raffaele, Rocco Patricia R M, Battaglini Denise",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071611/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071603",
+      "title": "The use of predictive artificial intelligence in the perioperative period.",
+      "abstract": "Perioperative critical care is characterized by rapidly evolving physiology and high-dimensional, multimodal, longitudinal clinical data. Artificial intelligence (AI) offers opportunities to integrate these data and augment risk prediction toward augmented clinical decision-making. This narrative review examines recent evidence supporting predictive AI in perioperative critical care, with emphasis beyond predictive performance toward clinical utility, quality and certainty of evidence, and considerations for implementation and governance. Recent studies demonstrate promising predictive performance of AI-based models for critical care and postoperative outcomes, with some approaches outperforming conventional risk-prediction methods. However, improved predictive performance has not consistently translated into clinical benefit. External and prospective validation remain limited, certainty of evidence is variable, and relatively few studies have evaluated real-world implementation or patient-centered outcomes. Emerging evidence also underscores the importance of workflow integration, human factors, usability, and postdeployment model evaluation. AI has substantial potential to augmen",
+      "source": "Current opinion in critical care",
+      "authors": "Yoham Athina L, Mohr Alicia M, Loftus Tyler J",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071603/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071550",
+      "title": "Blood component therapy in critical care: recent advances and emerging evidence.",
+      "abstract": "Blood component therapy remains central to the management of hemorrhagic shock and coagulopathy. This review examines recent advances in whole blood, plasma, platelet transfusion, and fibrinogen replacement and their implications for critical care practice. The TOWAR and SWiFT randomized trials found that prehospital low-titer group O whole blood (LTOWB) did not improve survival compared with contemporary component therapy in civilian trauma, despite logistical advantages and mortality signals from observational studies and meta-analysis. Freeze-dried plasma offers promising hemostatic and logistical advantages, particularly where conventional plasma availability is limited, but clinical outcome data remain sparse. Updated AABB/ICTMG guidelines support restrictive, indication-specific platelet transfusion, while randomized evidence suggests that cold-stored and cryopreserved platelets are feasible alternatives in selected clinical settings. For fibrinogen replacement, CRYOSTAT-2 demonstrated no survival benefit from empiric high-dose cryoprecipitate in unselected bleeding trauma patients, supporting a more targeted approach to clinically significant hypofibrinogenemia. FIBRES furth",
+      "source": "Current opinion in critical care",
+      "authors": "Ferre Alexandra, Centeno Adrian Coleoglou, Moore Ernest",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071550/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43056389",
+      "title": "Respiratory management of critically ill patients with obesity.",
+      "abstract": "Obesity is increasingly prevalent among critically ill patients and substantially alters respiratory mechanics, gas exchange, and the interpretation of conventional ventilator variables. This review examines recent advances that support a more physiology-guided approach to respiratory management in patients with obesity. Recent studies highlight the importance of reduced end-expiratory lung volume, elevated and heterogeneous pleural pressure, and frequent airway closure in shaping respiratory mechanics. These features can make airway pressure and driving pressure poor surrogates of lung stress. Esophageal pressure monitoring and electrical impedance tomography may improve physiological assessment and support individualized positive end-expiratory pressure (PEEP) selection. Emerging evidence also informs the use of prone positioning, extracorporeal support, and preventive postextubation noninvasive ventilation. Experimental studies further suggest that obesity-related immunometabolic alterations may influence the biological response to acute lung injury. Lung-protective ventilation in patients with obesity should remain based on standard principles but interpreted through obesity-sp",
+      "source": "Current opinion in critical care",
+      "authors": "D'Albo Rosanna, Nocera Domenico, Tonetti Tommaso",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43056389/",
+      "category": "Review",
       "highlighted": false
     },
     {
@@ -199,183 +379,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42906290",
-      "title": "Exploring and strengthening day-to-day teamwork in critical care: a qualitative study.",
-      "abstract": "To examine how teamwork is enacted, constrained, and strengthened in the day-to-day practice of critical care units, and to identify participant suggested approaches to strengthen teamwork. This qualitative study used interpretive description to explore clinicians' experiences of teamwork in critical care. Thirty-five healthcare professionals from six Canadian provinces participated in semi-structured interviews. Participants represented diverse roles, including nurses, physicians, respiratory therapists, pharmacists, and allied health professionals. Interviews were analyzed using an inductive and interpretive process involving open coding, constant comparison, and iterative theme development. Reflexivity was integrated throughout data collection and analysis to support credibility and interpretive coherence. Teamwork in critical care was described as a multidimensional social process shaped by four interconnected themes: (1) relational practice built through familiarity, trust, and shared experience; (2) leadership, hierarchy, and unit culture, including the ways relational power shaped psychological safety and collaboration; (3) communication and coordination challenges; and (4) ",
-      "source": "Intensive & critical care nursing",
-      "authors": "Crowe Sarah, Howard A Fuchsia, Vanderspank-Wright Brandi, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42906290/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42887845",
-      "title": "Early nocturnal care disruption and the hazard of incident ICU delirium in critically ill adults: A target-trial emulation in MIMIC-IV.",
-      "abstract": "Nighttime care contacts fragment sleep and are often invoked as a contributor to intensive care delirium. Whether a higher intensity of those contacts early in the stay is associated with later incident delirium is unclear. Sicker, more sedated patients are monitored more often overnight and are also more likely to become delirious. We emulated a target trial in MIMIC-IV version 3.1. Adults were eligible if the first intensive care stay lasted at least 48 h and the delirium screen was negative at that landmark. High exposure was a nocturnal contact rate above the cohort median, built from vital-sign charting, laboratory draws, and bedside medication administrations between 22:00 and 05:59 and divided by 16 nocturnal hours. Follow-up for incident delirium began at the landmark. We estimated the hazard ratio with stabilized inverse-probability weights and a pooled-logistic survival model. Of 12,922 eligible stays, 2,862 developed incident delirium. High nocturnal care-contact intensity was associated with a higher hazard (adjusted hazard ratio 1.43, 95% confidence interval 1.27 to 1.60). The hazard rose across tertiles of the contact rate and was higher for vital-sign charting and ph",
-      "source": "The American journal of medicine",
-      "authors": "Msemakweli January G, Nyambod Fabrice T, Mbogo Alex J, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42887845/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42874286",
-      "title": "What every intensivist should know about dynamic left ventricular outflow tract obstruction.",
-      "abstract": "Dynamic left ventricular outflow tract obstruction (LVOTO) is an underrecognized, load dependent cause of hemodynamic instability in critically ill patients. Although classically associated with hypertrophic cardiomyopathy, it frequently occurs in the ICU in settings such as septic shock, hypovolemia, postoperative states, and right ventricular failure. Standard shock therapies, including inotropes and afterload reduction, may paradoxically worsen obstruction and lead to escalating hemodynamic instability. Bedside echocardiography is central to diagnosis, typically revealing a small hyperdynamic left ventricle and a late-peaking Doppler profile. Management focuses on restoring preload, increasing afterload, and reducing excessive contractility. In some patients, LVOTO is secondary to right ventricular failure, requiring targeted right ventricular support. Dynamic LVOTO is a reversible and often iatrogenic cause of shock. Early recognition and physiology-guided management can rapidly improve hemodynamics and prevent harmful therapeutic escalation.",
-      "source": "Journal of critical care",
-      "authors": "Rola Philippe, Augustin Katrina",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42874286/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42843127",
-      "title": "ICU onboarding, boot camp, and procedural readiness curricula as entry-phase competency development for residents and fellows entering adult critical care: A scoping review.",
-      "abstract": "Entry into an adult intensive care unit (ICU) requires adaptation to unstable physiology, invasive support, local workflows, team roles, and supervision practices. We mapped onboarding, orientation, boot camp, and procedural-readiness curricula for residents and fellows entering adult critical care. We conducted a prospectively registered scoping review (OSF DOI: 10.17605/OSF.IO/H2SN4). PubMed/MEDLINE, Web of Science Core Collection, Scopus, CINAHL Plus with Full Text, and ERIC were searched on April 25, 2026 and updated through September 10, 2026. Embase was searched on September 10, 2026 to address its omission from the initial search. Supplementary citation and gray-literature searches were conducted. Records were independently screened by two reviewers, with third-reviewer adjudication when required. Intervention and landscape/needs studies were synthesized separately. Following database updates, the corrective Embase search, and eligibility re-adjudication, 31 reports representing 26 independent studies and five linked reports were included. Twenty-three studies evaluated interventions and three were landscape/needs studies; 20 interventions were entry-window and three were en",
-      "source": "Journal of critical care",
-      "authors": "Li Kun, Pan Xuejia, Lin Baoyue, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42843127/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42805033",
-      "title": "Tracheal intubation in ICU: Past, present, and future.",
-      "abstract": "Tracheal intubation in the intensive care unit is a high-risk procedure, with hypoxemia, cardiovascular collapse, and cardiac arrest remaining frequent despite substantial progress. This narrative review outlines the evolution of ICU intubation from a primarily technical intervention to a physiologically complex procedure requiring systematic anticipation, optimization, and teamwork. Current evidence supports individualized respiratory preparation, including noninvasive ventilation and high-flow nasal oxygen in selected hypoxemic patients, head-up positioning, and cautious peri-induction ventilation. Hemodynamic management should account for the combined effects of critical illness, induction agents, and positive-pressure ventilation; routine fluid loading alone is insufficient, whereas early vasopressor support and avoidance of propofol in high-risk patients may improve safety. Videolaryngoscopy, routine use of a stylet or bougie, capnography, and structured rescue plans can improve first-pass success and reduce complications. Future advances will rely on personalized physiological phenotyping, implementation of existing evidence across diverse settings, and carefully validated in",
-      "source": "Journal of critical care",
-      "authors": "De Jong Audrey, Russotto Vincenzo, Monet Clément, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42805033/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42801872",
-      "title": "Enhanced nighttime and continuous critical care physician coverage in adult intensive care units: A systematic review and meta-analysis.",
-      "abstract": "The incremental benefit of extending attending-level critical-care coverage into nighttime hours remains uncertain, especially in ICUs with established daytime intensivist leadership. To estimate the incremental effect of strict physical/on-site nighttime or continuous attending-level critical-care physician coverage and evaluate clinically distinct staffing strategies separately. We conducted an updated review using PubMed/MEDLINE surveillance and citation tracking through August 9, 2026. Interventions were classified as physical/on-site coverage, continuous non-resident specialist availability, remote/tele-ICU or multicomponent programs, and enhanced-versus-enhanced models. Random-effects meta-analyses used risk ratios (RRs) for compatible binary outcomes and mean differences (MDs) for continuous outcomes. Risk of bias and certainty were assessed with RoB 2/ROBINS-I and GRADE. Twenty-two reports were retained. Four strict physical/on-site studies (13,276 patients) contributed to the primary hospital-mortality analysis, which showed no significant reduction in mortality (RR 0.92, 95% confidence interval [CI] 0.67-1.28; I Evidence is sparse and heterogeneous. Strict on-site coverag",
-      "source": "Journal of critical care",
-      "authors": "Razvi Kumail A, Irshad Umer, Abdullah Muhammad, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42801872/",
-      "category": "Systematic Review / Meta-Analysis",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42772206",
-      "title": "Nursing in adult critical care services - safe staffing evidence: A rapid review.",
-      "abstract": "This rapid review was conducted for the NHS England Safer Staffing Programme (2024) England (2024) [1] to evaluate the evidence base for adult critical care nurse staffing. The review addressed four objectives: 1) identifying current staffing decision-making processes; 2) evaluating the impact of staffing models on patient outcomes and service efficiency; 3) assessing effects on burnout and staff retention; 4) identifying effective staffing responses during the COVID-19 pandemic. A rapid systematic review following PRISMA guidelines was conducted across MEDLINE, CINAHL Plus, PsycINFO, and Scopus (2012-2024). Studies examining quantitative, qualitative, and mixed-methods research on registered nurse staffing in adult intensive care were included. Eighty-six studies met the inclusion criteria. Current staffing guidelines predominantly rely on expert consensus (Level 7 evidence) with day-to-day adaptation by senior nurse managers. Emerging empirical data (Level 4-5) suggest an association between nurse-to-patient ratios of 1:1 or higher and reduced mortality and nosocomial infections, though heterogeneity across studies precludes defining an optimal ratio. Workload intensity may be a ",
-      "source": "Intensive & critical care nursing",
-      "authors": "Greaves P Jane, Erfani Goran, Simpson Dominic, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42772206/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42763218",
-      "title": "Emergency management of extreme hyperbilirubinemia.",
-      "abstract": "Extreme hyperbilirubinemia is rare and considered a medical emergency. The American Academy of Pediatrics (AAP) recommends shortening any delay in the diagnosis and treatment of these cases. However, the critical care monitoring and management of these cases have not been described in detail. This may contribute to significant treatment delays (e.g., failure to recognize signs of bilirubin neurotoxicity or provide an efficient vascular access). Here, we offer guidance to provide accurate monitoring to recognize bilirubin neurotoxicity and prompt interventions by using modern techniques such as amplitude-integrated electroencephalography (aEEG) and point-of-care ultrasound to guide vascular access. We also review the literature regarding exchange-transfusions (EXT) in light of recently accumulated evidence and offer a classification of EXT based on the involved vessels, the type of catheter, and techniques, describing their advantages and disadvantages.",
-      "source": "Seminars in perinatology",
-      "authors": "De Luca Daniele, Centorrino Roberta",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42763218/",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42748758",
-      "title": "Acceptability of advanced monitoring for acute respiratory failure requiring non-invasive respiratory support: A qualitative study of perceptions from patients and critical care practitioners.",
-      "abstract": "Advanced monitoring instruments can provide detailed assessment of work of breathing in patients with acute hypoxaemic respiratory failure (AHRF) managed with non-invasive respiratory support (NRS). Despite increasing availability, uptake in routine clinical practice remains limited. Beyond technical performance, implementation depends on acceptability to both patients and healthcare practitioners. This study explored perceptions of acceptability to inform sustainable clinical implementation. We conducted a multicentre qualitative study across two hospitals. Semi-structured interviews were undertaken with former adult patients who experienced AHRF requiring non-invasive respiratory support (n = 10) and multidisciplinary critical care practitioners (n = 20). Data were analysed using reflexive thematic analysis and mapped to the Theoretical Framework of Acceptability. Patients described AHRF and non-invasive respiratory support as distressing experiences characterised by fear, sensory overload, loss of agency, and physical discomfort. Acceptability of advanced monitoring was highly conditional: non-invasive, non-restrictive instruments were favoured, particularly when visual feedback",
-      "source": "Intensive & critical care nursing",
-      "authors": "Fazzini Brigitta, Kelly Eileen, Mathieson Georgia, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Multicenter Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42748758/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42748755",
-      "title": "Exploring the acceptability of a lip-reading app in acute and critical care: Perspectives from patients with tracheostomies, relatives and healthcare professionals.",
-      "abstract": "Effective communication with patients with tracheostomies presents a significant clinical challenge. Speech Recognition Application for the Voice Impaired (SRAVI) is a digital lip-reading app that converts silent speech into text and audio, supporting communication between patients, relatives and healthcare professionals. Despite its potential, the acceptability of SRAVI among users remains unknown, limiting understanding of its real-world implementation. This study aimed to explore the acceptability of SRAVI among patients with tracheostomies, their relatives and staff in acute and critical care. A qualitative exploratory design was employed, using semi-structured interviews and focus groups with patients, relatives and healthcare professionals who had used SRAVI. Analysis was guided by the Theoretical Framework of Acceptability (TFA), which conceptualises acceptability across seven constructs- affective attitude, burden, ethicality, intervention coherence, opportunity costs, perceived effectiveness and self-efficacy. Saliency analysis was applied to weight constructs according to importance and recurrence. 49 participants (35 healthcare professionals, 9 patients, 5 relatives) con",
-      "source": "Intensive & critical care nursing",
-      "authors": "McClintock Carla, Connolly Bronwen, McAuley Daniel F, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42748755/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42721755",
-      "title": "Direct family participation in care in adult intensive care: A Walker and Avant concept analysis.",
-      "abstract": "Family participation is increasingly recognised in adult intensive care units (ICUs). However, family participation, involvement and engagement are often used as umbrella terms encompassing presence, emotional support, communication, shared decision-making and direct care. Consequently, the meaning and professional boundaries of direct family participation in care (DFPC) remain unclear. To clarify the defining attributes, antecedents, consequences, empirical referents and operational definition of DFPC in adult intensive care. Walker and Avant's method guided the analysis. Six databases were searched from inception to 7 March 2026 for publications relevant to DFPC in adult ICUs. Two researchers independently screened records, extracted and coded concept-relevant data, and cross-checked their findings. Disagreements were resolved through discussion, with unresolved discrepancies referred to the research team. Evidence units were synthesised using iterative qualitative content analysis. Ninety-two publications (1999-2026) were included. DFPC was conceptualised as a voluntary, professionally guided form of family participation in selected bedside care-related activities, enacted in ac",
-      "source": "Intensive & critical care nursing",
-      "authors": "Chen Xiangping, Yu Wei, Liu Peiqi, et al.",
-      "pub_types": [
-        "Journal Article"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42721755/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42705133",
-      "title": "Effective training and support of ICU teams: The cornerstone for improved patient and staff outcomes.",
-      "abstract": "ICU care is inherently multiprofessional, and communication failures and team dysfunction are implicated in a substantial proportion of preventable adverse events in critical care. However,et training frameworks remain fragmented, built around individual brilliance and siloed disciplines. To present an integrated, evidence-based framework for building, training, assessing, and sustaining high-performance ICU teams. Narrative review using a targeted, non-systematic search of the databases PubMed, Embase, Scopus, and Web of Science for manuscripts published between 2000 and June 2026. Grey literature from ESICM, SCCM, ANZICS was also searched. Data were synthesized by the authors from complex clinical scenarios and team behaviors, rather than by pooling empirical data. Themes, communication patterns, and organizational challenges emerged organically from the selected texts and case descriptions. ICU team effectiveness rests on four pillars: deliberate multiprofessional composition with explicit role delineation; multimodal training combining simulation, just-in-time training, and structured debriefing; rigorous measurement through structure, process, and outcome indicators; and organ",
-      "source": "Journal of critical care",
-      "authors": "Fernandes Susana M, Pinto Inês, Fernandes Gonçalo, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42705133/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43226727",
       "title": "Total superoxide dismutase and Intensive Care Unit length of stay in patients undergoing Coronary Artery Bypass surgery.",
       "abstract": "To investigate perioperative changes in oxidative stress biomarkers and their association with Intensive Care Unit length of stay in patients aged 60 years and older undergoing Coronary Artery Bypass Grafting. A prospective observational study was conducted in 27 patients aged 60 years and older undergoing Coronary Artery Bypass Grafting at the National Cardiovascular Center Harapan Kita. Blood samples were collected preoperatively, and at 24 and 96 hours postoperatively. Oxidative stress markers assessed included malondialdehyde, total superoxide dismutase, total antioxidant capacity, glutathione, catalase, and protein carbonyl, measured using standardized spectrophotometric methods. Temporal changes were analyzed, and correlations with Intensive Care Unit length of stay were evaluated using Spearman's rank correlation analysis. Significant perioperative changes were observed in catalase, glutathione, total antioxidant capacity, malondialdehyde, and protein carbonyl levels, with biomarker-specific differences across the postoperative time points ( Preoperative total superoxide dismutase may be relevant to postoperative recovery following Coronary Artery Bypass Grafting. However, g",
@@ -503,6 +506,20 @@
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43186321/",
+      "category": "Research Article",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43186043",
+      "title": "In-hospital mortality is lower in ICU patients receiving propofol with 50% dextrose: a retrospective cohort study.",
+      "abstract": "This retrospective cohort study examined whether coadministration of propofol with 5% dextrose (D5) or 50% dextrose (D50) was associated with in-hospital mortality. Adult ICU patients receiving propofol were identified in the Medical Information Mart for Intensive Care IV database (version 2.2). Two comparisons were matched separately: propofol with versus without D5, and propofol with versus without D50. The primary outcome was in-hospital mortality. Cox regression estimated hazard ratios after 1:1 propensity score matching. Among 17 674 patients, 14 035 received D5, 13 122 received D50 and at least 9483 received both. Matching yielded 1291 pairs for D5 and 1816 pairs for D50. D50 coadministration was associated with a lower hazard of in-hospital death (hazard ratio = 0.84, 95% confidence interval [CI] = 0.72-0.98, P  < 0.05); survival curves overlapped during the first 10 days and separated thereafter. D5 coadministration was not significantly associated with in-hospital mortality (hazard ratio = 1.20, 95% CI = 0.95-1.51, NS). In propofol-treated ICU patients, D50, but not D5, was associated with a lower hazard of in-hospital death, with the difference emerging after the first 10",
+      "source": "Behavioural pharmacology",
+      "authors": "Wang Xiaoli, Cong Peilin",
+      "pub_types": [
+        "Journal Article"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186043/",
       "category": "Research Article",
       "highlighted": false
     },
@@ -655,36 +672,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_43044164",
-      "title": "Health-care utilization, costs, and quality of life in patients with sepsis: Results from the SAGA trial in the Netherlands.",
-      "abstract": "Sepsis imposes a substantial clinical and economic burden, yet detailed patient-level data on long-term healthcare costs and quality of life (QoL) is mainly based on intensive care unit (ICU) survivors and relies on model-based projections for patients treated in general wards. To assess direct and indirect healthcare costs and QoL during the first year after community-onset sepsis. Data were obtained from a cluster-randomized trial of patients hospitalized with sepsis of urological, abdominal or unknown origin in the Netherlands. Mean direct hospitalization costs were collected from hospital data. Additional healthcare utilization and productivity losses were obtained through structured questionnaires in a subset of patients followed for 12 months. We used inverse probability weighting to adjust for differences between the subset and full cohort. QALYs were estimated using the EQ-5D-5L at months 0 (then-test), 2, 6, and 12, and the SF-36 was administered at 12 months. Among 472 patients, 91 (19%) required ICU admission. Mean direct hospitalization costs were €8858 (95% CI: 7988-9855) per patient: €6697 (95% CI: 6185-7251) for general ward-admitted patients and €18,155 (95% CI: 14,",
-      "source": "Journal of critical care",
-      "authors": "Koekenbier Eva L, van den Eijnde Sharon E J D, van der Linden Paul D, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Randomized Controlled Trial"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044164/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_43038894",
-      "title": "Capillary refill time at the admission of trauma patients: A prospective, observational study.",
-      "abstract": "The early identification of tissue perfusion is a significant challenge in the management of severe trauma cases. Capillary refill time (CRT) is a simple clinical marker of peripheral perfusion. The objective of this study was to ascertain the correlation between CRT and serum lactate levels in patients with severe trauma. A prospective, single-center observational study was conducted in a 20-bed intensive care unit (ICU) of a level 1 trauma center between April 2025 and January 2026. Adult patients who were directly admitted to the ICU from the scene of the accident for severe trauma, as defined by an injury severity score above 15, were included in the study. The CRT and serum lactate were measured on admission to the ICU. The primary endpoint was the association between admission serum lactate and admission CRT ≥ 3 s (abnormal CRT). Secondary analyses included the correlation between CRT and serum lactate at admission and the association between CRT and duration of vasopressor exposure during the first 3 days. Multivariate linear regression was performed on logarithmically transformed serum lactate, adjusted for age, core body temperature, prehospital weight-adjusted fluid admin",
-      "source": "Journal of critical care",
-      "authors": "Bianchi Antoine, Bodet Edwin, Duclos Gary, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Observational Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43038894/",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
       "id": "pmid_43169694",
       "title": "Effectiveness of pharmacological interventions for preventing adverse events in intensive care units: an overview of systematic reviews.",
       "abstract": "Pharmacological strategies are widely used to prevent adverse events (AEs) in intensive care units (ICUs), but the systematic-review (SR) evidence is heterogeneous and difficult to interpret across interventions and outcomes. This overview of SRs synthesised evidence on their effectiveness in critically ill adults. We searched Medline and Epistemonikos, from inception to 30 January 2025, for SRs assessing pharmacological interventions for preventing ICU-acquired AEs. We included SRs of pharmacological interventions intended to prevent ventilator-associated pneumonia (VAP), delirium, other healthcare-associated infections (HAI), gastrointestinal bleeding (GIB), thrombosis, or feeding intolerance in critically ill adults. We assessed methodological confidence using AMSTAR-2, extracted review-reported risk-of-bias and GRADE assessments, quantified primary-study overlap using the corrected covered area (CCA), and extracted information on sex/gender reporting. We narratively synthesised effect estimates as de novo meta-analysis was not feasible. We included 81 SRs: 29 addressed VAP, 29 delirium, 13 other HAI, seven GIB, two thrombosis, and one feeding intolerance. AMSTAR-2 confidence wa",
@@ -741,6 +728,81 @@
       ],
       "date": "2027 Feb",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110893/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071784",
+      "title": "Optimizing the right ventricle in acute respiratory distress syndrome: a physiology-based approach.",
+      "abstract": "Right ventricular (RV) injury is common in acute respiratory distress syndrome and is associated with increased mortality. Emerging evidence suggests that RV loading is modifiable, supporting its integration into acute respiratory distress syndrome (ARDS) management. This review proposes a physiology-based approach to RV protection. Recent studies support that positive end-expiratory pressure (PEEP)-induced recruitment decreases RV loading, while overdistension worsens it. Assessing recruitability is central to PEEP selection, and electrical impedance tomography and the recruitment-to-inflation ratio are promising bedside tools to inform individualized titration. Tidal inflation, hypercapnia, and excessive inspiratory effort may increase RV load, whereas prone positioning may improve both RV afterload and venous return. Emerging cardiovascular and inflammatory phenotypes highlight heterogeneity in fluid responses. Venovenous extracorporeal membrane oxygenation may unload the RV in selected patients with severe ARDS, while extracorporeal carbon dioxide removal remains investigational. RV protection should complement lung-protective ventilation through individualized assessment of ca",
+      "source": "Current opinion in critical care",
+      "authors": "Wang Shengyuan, Lai Christopher, Slobod Douglas",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071784/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071758",
+      "title": "High-flow nasal oxygen therapy and noninvasive ventilation in patients with chronic obstructive pulmonary disease.",
+      "abstract": "High-flow nasal therapy (HFNT) oxygen therapy and noninvasive ventilation (NIV) are complementary noninvasive respiratory support strategies for patients with chronic obstructive pulmonary disease (COPD). Acute exacerbations of COPD (AECOPD) remain a leading cause of hospitalization, readmission, and death worldwide, and are frequently complicated by hypercapnic respiratory failure arising from ventilation-perfusion mismatch and dynamic hyperinflation. As endorsed by multiple international guidelines, NIV remains first-line therapy for AECOPD complicated by acute respiratory acidosis, reducing mortality and the need for invasive mechanical ventilation, yet it continues to be underused relative to its evidence base. HFNT offers a better-tolerated alternative for patients with milder hypercapnia or contraindications to NIV, though recent head-to-head trials, including the large randomized RENOVATE trial, demonstrate noninferiority only within specific COPD subgroups and raise concern for delayed escalation in more severely acidotic patients and in those with comorbidities. HFNT, however, can serve a synergistic role during prolonged periods of NIV support. This review synthesizes epi",
+      "source": "Current opinion in critical care",
+      "authors": "Gangemi Andrew J, Criner Gerard J",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071758/",
+      "category": "Guideline / Consensus",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071727",
+      "title": "Perioperative hemodynamic optimization.",
+      "abstract": "Perioperative hemodynamic optimization using goal-directed therapy (GDT) reduces complications and mortality in high-risk surgery. This review synthesizes advances over the last few years, focusing on dynamic physiological targets, predictive artificial intelligence, microcirculatory and endothelial protection, individualized arterial pressure targets, volume stewardship and novel nonadrenergic rescue vasopressors for postcardiopulmonary bypass vasoplegia, and extracorporeal blood purification for refractory vasoplegia in surgical sepsis. Clinical practice has shifted from rigid volumetric protocols toward individualized physiological stewardship and endothelial glycocalyx preservation, framed within the four-phase dynamic continuum (ROSE concept: Resuscitation, Optimization, Stabilization, and Evacuation). Machine-learning algorithms, such as the Hypotension Prediction Index, effectively preempt intraoperative hypotension. Point-of-care ultrasound protocols, notably the venous excess ultrasound (VExUS) score, prevent backward venous congestion. Concurrently, dynamic arterial elastance ( Eadyn ) distinguishes between vasodilation and preload deficit. In cardiothoracic surgery, post",
+      "source": "Current opinion in critical care",
+      "authors": "Watanabe Eizo",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071727/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071673",
+      "title": "Preventing and treating diaphragm dysfunction during mechanical ventilation: emerging physiological and pharmacological strategies.",
+      "abstract": "Diaphragm dysfunction may contribute to prolonged mechanical ventilation and adverse patient outcomes. This review summarizes current understanding of the mechanisms underlying diaphragm injury and examines emerging diaphragm-protective interventions with a focus on advances in physiological and pharmacological strategies. Emerging physiological strategies, including diaphragm neurostimulation and inspiratory muscle training, show promise to prevent or treat diaphragm weakness. Strategies aimed at reducing load-induced injury such as partial neuromuscular blockade and CO 2 clearance strategies are also active areas of research. Novel pharmacological strategies targeting alterations in protein turnover, inflammatory pathways, mitochondrial dysfunction, and oxidative stress have also shown promise in preclinical studies, although clinical evidence remains limited. Advances in our understanding of both physiological and cellular mechanisms underlying diaphragm dysfunction have led to the development of promising strategies to mitigate diaphragm dysfunction. Translation to clinical practice requires further work to establish their effects on patient centered outcomes.",
+      "source": "Current opinion in critical care",
+      "authors": "Amaral Marcela, Plens Glauco M, Goligher Ewan C, et al.",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071673/",
+      "category": "Review",
+      "highlighted": false
+    },
+    {
+      "id": "pmid_43071633",
+      "title": "Extrapulmonary gas exchange in acute respiratory failure.",
+      "abstract": "This review examines the physiology, evidence, patient selection, and clinical management of extrapulmonary gas exchange, namely venovenous extracorporeal membrane oxygenation (VV-ECMO) and extracorporeal CO 2 removal (ECCO 2 R), in acute respiratory failure. Extracorporeal support is increasingly used not just to correct hypoxaemia/hypercapnia, but to reduce ventilatory intensity, ventilator-induced lung injury, and right ventricular afterload. Evidence for VV-ECMO has strengthened via randomized trials, individual-patient-data meta-analyses, and COVID-19 experience, though benefit depends heavily on patient selection and centre expertise. ECCO 2 R uses lower blood flows to remove a portion of CO 2 production without meaningful oxygenation, enabling ultraprotective ventilation. However, the REST trial showed no clinical benefit and higher bleeding-related complication rates. Research is now shifting toward better physiological patient selection, more protective ventilation during extracorporeal support, safer anticoagulation strategies, and more efficient devices and trial designs. VV-ECMO has a guideline-supported role in carefully selected patients with very severe ARDS, especia",
+      "source": "Current opinion in critical care",
+      "authors": "Saura Ouriel, Levy David, Combes Alain",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071633/",
       "category": "Guideline / Consensus",
       "highlighted": false
     },
@@ -821,6 +883,21 @@
       "highlighted": false
     },
     {
+      "id": "pmid_43001503",
+      "title": "Contemporary concepts in intraoperative ventilation during thoracic surgery.",
+      "abstract": "Thoracic surgery requiring one-lung ventilation (OLV) remains one of the most challenging settings in perioperative respiratory care. During OLV, anesthesiologists must continuously balance two frequently competing goals: maintaining adequate gas exchange despite a markedly reduced ventilated lung volume while simultaneously minimizing ventilator-induced lung injury (VILI) through lung-protective ventilation. Despite widespread adoption of lower tidal volume ventilation, postoperative pulmonary complications (PPCs) remain frequent. This review summarizes contemporary concepts in mechanical ventilation during noncardiac thoracic surgery, focusing on ventilatory modes, individualized ventilator settings, mechanical and chemical power, and perioperative respiratory support strategies. Recent randomized trials and meta-analyses suggest that individualized approaches to positive end-expiratory pressure and driving pressure may improve intraoperative respiratory mechanics and oxygenation during OLV, although consistent reductions in PPCs remain unproven. Mechanical power has emerged as a potentially important determinant of VILI, whereas chemical power represents a novel framework integr",
+      "source": "Current opinion in anaesthesiology",
+      "authors": "Yurttas Timur, Wittenstein Jakob, Gama de Abreu Marcelo",
+      "pub_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "date": "2027 Feb 01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43001503/",
+      "category": "Clinical Trial",
+      "highlighted": false
+    },
+    {
       "id": "pmid_42981695",
       "title": "Remimazolam versus propofol for sedation in mechanically ventilated ICU patients: A systematic review and meta-analysis of randomized controlled trials.",
       "abstract": "Propofol is widely used for sedation in the intensive care unit (ICU), but its use may be limited by cardiovascular depression, hypertriglyceridemia, and propofol infusion syndrome. Remimazolam has emerged as a potential alternative to propofol, with rapid metabolism, predictable recovery, and flumazenil reversibility. However, evidence regarding its use in mechanically ventilated ICU patients remains limited. PubMed, Embase, Cochrane, and ClinicalTrial.gov databases were reviewed for randomized controlled trials (RCTs) comparing remimazolam with propofol in mechanically ventilated ICU patients. The primary outcome was percentage of time within the target sedation range. Secondary outcomes included sedation success rate, 28-day mortality, ICU mortality, length of ICU stay, and duration of mechanical ventilation. Safety outcomes including adverse events leading to dose reduction, hypotension, and delirium were evaluated. Continuous endpoints were reported using mean differences (MDs), and dichotomous outcomes were analyzed using risk ratios (RRs), with 95% confidence intervals (CIs). Six RCTs including 705 patients were analyzed. No statistically significant difference was detected ",
@@ -870,114 +947,6 @@
       "highlighted": false
     },
     {
-      "id": "pmid_42933245",
-      "title": "Mitral annular plane systolic excursion as a prognostic marker in critical illness: A systematic review and meta-analysis.",
-      "abstract": "Cardiac dysfunction is common in critical illness, yet conventional indices such as left ventricular ejection fraction (LVEF) may fail to detect early impairment. Mitral annular plane systolic excursion (MAPSE), a marker of longitudinal function, may provide prognostic information, but its role in critical illness remains uncertain. PubMed, Embase, and Cochrane Library were searched for studies evaluating MAPSE in critically ill adults. Studies were included if MAPSE could be dichotomized using prespecified cutoffs (10 or 12 mm). The primary outcome was in-hospital mortality; secondary outcomes included 28-30-day mortality and exploratory measures of cardiac function and organ support. Risk ratios (RRs) and mean differences (MDs) with 95% confidence intervals (CIs) were pooled. Risk of bias was assessed with QUIPS and certainty of evidence with GRADE. Ten observational studies including 1313 patients were analyzed; 414 (31.5%) had reduced MAPSE. Most patients had sepsis or septic shock. Reduced MAPSE was associated with higher in-hospital mortality (37.7% vs 11.7%; RR 4.81; 95% CI 1.28-18.04; p = 0.02; I Reduced MAPSE was associated with higher in-hospital mortality and may be a be",
-      "source": "Journal of critical care",
-      "authors": "Treml Ricardo Esper, Grillo Iago T C, Lima Vinicius Sepúlveda, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review",
-        "Meta-Analysis"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42933245/",
-      "category": "Systematic Review / Meta-Analysis",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42868959",
-      "title": "Risk factors and preventive strategies for pressure injury and medical device-related pressure injury in ICU patients receiving invasive mechanical ventilation: A scoping review.",
-      "abstract": "Adult ICU patients receiving invasive mechanical ventilation (IMV) are at risk of pressure injury (PI) and medical device-related pressure injury (MDRPI) due to immobility, impaired perfusion, and device contact. This scoping review synthesized evidence on PI and MDRPI risk factors and preventive strategies. This scoping review followed the Arksey and O'Malley framework and PRISMA-ScR guidelines. Five databases (PubMed, CINAHL, Scopus, MEDLINE, ScienceDirect) were searched from inception to April 2026. Studies of adult ICU patients receiving IMV reporting PI, MDRPI, risk factors, or preventive strategies were eligible. Forty-two studies from 14 countries (2009-2026) were included. PI incidence ranged from 10.3 to 36.3% (up to 88.7% when prone-positioned); MDRPI (oral mucosal injury) ranged from 25.9 to 43.1% (80.1% with a broader erythema criterion). Cutaneous PI mainly affected the sacrum, heels, occiput, face, and thorax (generally Stage 1-2); oral mucosal MDRPI, assessed using heterogeneous severity criteria, was typically mild-to-moderate. Onset was commonly reported on days 3-9. PI risk factors included immobility, impaired perfusion, vasopressor therapy, and poor nutrition; M",
-      "source": "Intensive & critical care nursing",
-      "authors": "Iryanidar Irma, Mukai Kanae, Nakajima Yukari, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42868959/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42849168",
-      "title": "Measurement properties of instruments for post-extubation dysphagia in critically ill patients: A systematic review.",
-      "abstract": "Post-extubation dysphagia (PED) is a common but often under-recognised complication in critically ill patients following invasive mechanical ventilation. Systematic assessment of PED in routine ICU practice is not common. This systematic review aimed to identify clinical instruments used to assess PED in critically ill adult patients and to evaluate their measurement properties. This review was conducted in accordance with the COSMIN methodology for systematic reviews of measurement instruments. A comprehensive evidence search was performed in multiple databases and other sources. Studies were included if they developed or applied standardised assessment instruments for the identification of PED in critically ill adults (≥18 years). Of 2769 abstracts reviewed, 22 studies met criteria for inclusion. Sixteen different instruments for the assessment of PED were identified. These were categorised into water swallow tests, multi-consistency tests, and assessments without a swallowing evaluation. For nine instruments, measurement properties were reported, focusing on content validity, criterion validity and reliability, and demonstrated mostly good measurement properties. The Post-Extuba",
-      "source": "Intensive & critical care nursing",
-      "authors": "Koppelkamm Lilly, Eicher Martin, Nydahl Peter, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42849168/",
-      "category": "Systematic Review / Meta-Analysis",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42844031",
-      "title": "Essential aspects of the prevention of ventilator-associated pneumonia: A State-of-the-Art Review.",
-      "abstract": "Ventilator-associated pneumonia (VAP) is a major cause of morbidity and mortality in the ICU and is associated with high antibiotic consumption and increased healthcare resource utilization. This review provides an updated overview of current strategies for VAP prevention. A narrative review of the literature was conducted, including randomized controlled trials, systematic reviews, meta-analyses, and recent international guidelines and position papers on VAP prevention. Successful VAP prevention depends on both effective implementation strategies and evidence-based clinical interventions. Current preventive measures target the main mechanisms involved in VAP pathogenesis, including prolonged mechanical ventilation, microaspiration, endotracheal tube biofilm formation, and colonization of the aerodigestive tract. Routine preventive measures with the strongest supporting evidence include minimizing the duration of mechanical ventilation and sedation, avoiding unnecessary intubation and re-intubation, semi-recumbent positioning, oral care with toothbrushing rather than chlorhexidine, early enteral nutrition, and the use of structured prevention bundles. Additional interventions, such",
-      "source": "Intensive & critical care nursing",
-      "authors": "Tsigou Evdoxia, Papathanakos Georgios, Conoscenti Elena, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42844031/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42828950",
-      "title": "Protocolised analgosedation in mechanically ventilated adult patients: A scoping review.",
-      "abstract": "Our objectives were to assess structure and content of analgosedation protocols used for mechanically ventilated adult patients, including those receiving extracorporeal membrane oxygenation (ECMO), against current international sedation guidelines, and to explore reported barriers and facilitators to their implementation. Scoping review searching five databases (December 1999 to September 2026). We included all study types reporting on analgosedation protocol structure and content, and/or implementation barriers/facilitators. Two authors independently screened citations, extracted data, and coded reported barriers and facilitators using the Theoretical Domains Framework. We screened 18,457 citations with 81 studies meeting inclusion criteria. Of these, 35 (43%) were observational studies, 27 (33%) non-randomised interventional studies, and 19 (23%) randomised controlled trials. Few studies published between 2019 and 2026 included propofol or dexmedetomidine, multi-modal analgesia and delirium assessment in analgosedation protocols, and no studies in ECMO patients. The most frequently reported structure and content of protocol was use of a sedation score (77%), recommending opioid ",
-      "source": "Journal of critical care",
-      "authors": "Remmington Christopher, McKenzie Cathrine A, Camporota Luigi, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Scoping Review"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42828950/",
-      "category": "Guideline / Consensus",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42808211",
-      "title": "Utility and outcomes of prehospital vasopressors infusion in trauma patients: a systematic review.",
-      "abstract": "Background and importance Traumatic hemorrhagic shock (THS) remains a leading cause of potentially preventable mortality in the prehospital setting. The role of prehospital vasopressors (PhVP) before definitive hemorrhage control during prehospital trauma management remains uncertain. Objective To evaluate the utility and association between PhVP use and clinical outcomes in trauma patients presenting with hypotension or at risk of the THS.Design Systematic review of observational studies retrieved through MEDLINE/PubMed and CENTRAL databases search between 2015 and 2026.Settings and participants Adult trauma patients with hypotension or at risk of THS receiving continuous infusion of PhVP. Intervention or exposure Administration of PhVP compared to prehospital standard care alone.Outcome measures and analysis Outcomes included all-cause in-hospital mortality, massive blood transfusion (MT) use, and trauma-induced coagulopathy (TIC). Risk of bias, study selection, and certainty of evidence were independently evaluated, followed by qualitative synthesis. Main results Among 678 records identified, five retrospective studies (31 849 patients) were eligible. A total of 1443 patients re",
-      "source": "European journal of emergency medicine : official journal of the European Society for Emergency Medicine",
-      "authors": "El-Menyar Ayman, Spencer Netto Fernando, Al-Hassani Ibrahim, et al.",
-      "pub_types": [
-        "Journal Article",
-        "Systematic Review"
-      ],
-      "date": "2027 Feb 01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42808211/",
-      "category": "Systematic Review / Meta-Analysis",
-      "highlighted": false
-    },
-    {
-      "id": "pmid_42784878",
-      "title": "Comparative efficacy and safety of hydrocortisone-based regimens in septic shock: A network meta-analysis.",
-      "abstract": "The optimal corticosteroid regimen for septic shock, particularly the dosing and combination of hydrocortisone and fludrocortisone, remains uncertain due to inconsistent mortality findings across trials. We conducted a PRISMA-compliant systematic review and network meta-analysis of randomized controlled trials evaluating hydrocortisone and/or fludrocortisone in adults with septic shock (PubMed, Embase, CENTRAL; inception-May 1, 2025; PROSPERO CRD420251015672). Interventions were grouped into six regimens (including placebo), and outcomes were analyzed using a frequentist random-effects model; the primary outcome was 28-day mortality. A total of 21 trials involving 7908 patients were included. Hydrocortisone ≥300 mg/day and hydrocortisone 200-299 mg/day combined with fludrocortisone 50 μg/day were associated with reduced 28-day mortality compared with placebo (OR 0.53, 95% CI 0.29-0.96; OR 0.78, 95% CI 0.64-0.96, respectively), with higher fludrocortisone doses showing numerically greater point estimates of benefit, though estimates were not statistically significant. Higher hydrocortisone doses were associated with increased superinfection risk, while fludrocortisone appeared to at",
-      "source": "Journal of critical care",
-      "authors": "Kwon Sehyun, Kwak Sang Gyu, Hong Hyo-Lim",
-      "pub_types": [
-        "Journal Article",
-        "Network Meta-Analysis",
-        "Systematic Review",
-        "Comparative Study"
-      ],
-      "date": "2027 Feb",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42784878/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
       "id": "pmid_42927910",
       "title": "Swedish Consensus Recommendation for Follow-Up After ICU Stay.",
       "abstract": "A substantial proportion of intensive care unit (ICU) survivors experience long-term physical, psychological and cognitive impairments after critical illness. However, methods for identifying patients in need of post-ICU support vary widely. As a result, many patients are left without access to established rehabilitation pathways. This consensus recommendation provides a framework for the organisation and content of follow-up for adult ICU survivors in Sweden, informed by available evidence, stakeholder perspectives and expert consensus. The National System for Knowledge-Driven Healthcare Management (NPO) in Sweden commissioned the development of a practice recommendation for the follow-up of critically ill adults. Multidisciplinary experts in ICU survivorship formed a task force group. A systematic literature search in four databases was conducted in 2024 to identify pre-existing systematic reviews on the topic. The literature was reviewed, assessed for quality and recommendations were developed based on the literature evidence. The draft was discussed among multiprofessional groups involved in follow-up, in workshops with critical care nurses (n = 30) and professionals responsibl",
@@ -994,7 +963,7 @@
     },
     {
       "id": "pmid_43211834",
-      "title": "Beyond Propofol: The Multifactorial Puzzle of Severe Hypertriglyceridemia in Critical Illness.",
+      "title": "Beyond propofol: The multifactorial Puzzle of severe hypertriglyceridemia in critical illness.",
       "abstract": "Severe hypertriglyceridemia is a multifactorial metabolic complication of critical illness that may lead to acute pancreatitis and multiorgan failure. In the intensive care unit (ICU), triglyceride accumulation results from both illness-related metabolic derangements and common therapeutic exposures, yet no ICU-specific guidelines currently address its management. Drawing on an illustrative clinical case and the available evidence, we discuss the pathophysiology of ICU-acquired hypertriglyceridemia and propose a practical, stepwise, hypothesis-generating framework for its evaluation and management. Available therapeutic strategies include identification and modification of reversible causes, therapeutic plasma exchange as an individualized rescue option for rapid triglyceride reduction in selected cases, reduction of total energy intake and of intravenous lipid provision, and oral lipid-lowering therapy when enteral administration becomes feasible. A management algorithm is proposed to guide clinicians through these interventions in a stepwise manner; however, it should not be considered as a validated clinical decision rule or guideline. Given the limited high-quality evidence and",
       "source": "Clinical nutrition ESPEN",
       "authors": "Voinič Magdalena, Kutnik Paweł, Casaer Michael P, et al.",
@@ -1329,78 +1298,6 @@
       ],
       "date": "2026",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42871092/",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857209",
-      "title": "Review of Postural Orthostatic Tachycardia Syndrome",
-      "abstract": "To the Editor In their Review, Drs Chung and Raj provided a practical framework for managing postural orthostatic tachycardia syndrome (POTS). Figure 2 in the article recommends intake of more than 3 L/d of water, whereas Table 3 lists desmopressin among blood volume expanders at “0.2 mg/d or 0.1 mg 2/d” and states that it “can be used as a special-event drug on an as-needed basis or taken daily.” The Review does not specify how the high-fluid strategy should be modified when desmopressin is used regularly.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857209",
-      "category": "Review",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857199",
-      "title": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline",
-      "abstract": "Hospital delirium was associated with substantially higher risks of mild cognitive impairment, dementia, and faster cognitive decline, according to a study published in JAMA Neurology.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857199",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2857070",
-      "title": "Total Intravenous vs Volatile Inhalational Anesthesia and Recovery From Major Noncardiac Surgery",
-      "abstract": "To the Editor Dr Jhanji and colleagues conducted a large, pragmatic, multicenter randomized clinical trial comparing TIVA with inhalational anesthesia after major noncardiac surgery. Anesthetics are potent agents capable of quickly inducing coma. Animal studies have reported that both propofol and volatile agents have been associated with increased neuronal apoptosis, particularly at high doses. Assessing the effect of anesthetics on the human brain is also of importance, and processed electroencephalogram values are indicators of anesthetic depth. Many anesthesia societies, including the Association of Anaesthetists, recommend that processed electroencephalography be used systematically during intravenous anesthesia. Deeper anesthesia appears to carry greater risk of complications, including intraoperative burst suppression, a marker of excessive anesthetic depth associated with postoperative delirium. Because delirium can reasonably be viewed as organ injury to the brain, processed electroencephalogram monitoring is a practical way to know how the brain is responding to anesthetics.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2857070",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855714",
-      "title": "Incorrect Affiliation",
-      "abstract": "In the Research Letter titled “Characteristics of Patients Choosing Intravenous Moderate Sedation for IUD Placement,” published online September 17, 2026, the affiliation for Tanvi Mehta should have been The University of Minnesota Twin Cities, Minneapolis. This article was corrected online.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855714",
-      "category": "Research Article",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855713",
-      "title": "Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients",
-      "abstract": "This multicenter, single-blind, superiority randomized clinical trial compares the effects of individualized cardiac index–guided hemodynamic therapy vs routine hemodynamic therapy on outcomes in high-risk patients undergoing elective major abdominal surgery.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855713",
-      "category": "Clinical Trial",
-      "highlighted": false
-    },
-    {
-      "id": "rss_https___jamanetwork_com_journals_jama_fullarticle_2855712",
-      "title": "Individualized Cardiac Index–Guided Hemodynamic Therapy in High-Risk Patients Undergoing Elective Major Abdominal Surgery Research Summary",
-      "abstract": "This trial evaluated whether individualized cardiac index–guided hemodynamic therapy improved outcomes in high-risk patients undergoing elective major abdominal surgery.",
-      "source": "JAMA",
-      "authors": "",
-      "pub_types": [],
-      "date": "2026 Dec 22",
-      "url": "https://jamanetwork.com/journals/jama/fullarticle/2855712",
       "category": "Clinical Trial",
       "highlighted": false
     }
